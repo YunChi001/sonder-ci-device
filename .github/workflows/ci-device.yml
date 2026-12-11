@@ -1,0 +1,149 @@
+name: Sonder Android UI CI device
+
+# Purpose: disposable CI test device for the Sonder Android app.
+# Each run boots an emulator, installs the APK under test, runs automated
+# UI checks (launch, PIN unlock, page screenshots, swipe recording),
+# uploads the evidence as an artifact, then keeps the device reachable
+# for interactive inspection for the remaining session time.
+# Sessions are short (<=120 min job cap), low frequency, and hold no
+# real accounts or private data. The device is destroyed with the job.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "Direct URL of the x86_64 APK under test"
+        required: true
+        type: string
+      duration_minutes:
+        description: "Interactive session length after checks (10-100)"
+        required: false
+        default: "60"
+        type: string
+      android_version:
+        description: "Emulator Android version"
+        required: false
+        default: "13.0"
+        type: choice
+        options:
+          - "13.0"
+          - "14.0"
+
+permissions:
+  contents: read
+
+jobs:
+  ci-device:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout CI scripts
+        uses: actions/checkout@v4
+
+      - name: Validate inputs
+        run: |
+          D="${{ inputs.duration_minutes }}"
+          case "$D" in ''|*[!0-9]*) echo "duration must be a number"; exit 1;; esac
+          if [ "$D" -lt 10 ] || [ "$D" -gt 100 ]; then
+            echo "duration_minutes must be 10-100"; exit 1
+          fi
+          echo "session_minutes=$D" >> "$GITHUB_ENV"
+
+      - name: Free disk and check KVM
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+            /usr/local/share/boost /opt/hostedtoolcache/CodeQL || true
+          df -h /
+          ls -l /dev/kvm
+          sudo chmod 666 /dev/kvm
+
+      - name: Start Android emulator (docker-android)
+        run: |
+          docker pull "budtmo/docker-android:emulator_${{ inputs.android_version }}"
+          docker run -d --name android \
+            --device /dev/kvm \
+            -p 6080:6080 -p 5555:5555 \
+            -e EMULATOR_DEVICE="Samsung Galaxy S10" \
+            -e WEB_VNC=true \
+            "budtmo/docker-android:emulator_${{ inputs.android_version }}"
+          echo "waiting for emulator boot..."
+          for i in $(seq 1 60); do
+            BOOT=$(docker exec android adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            if [ "$BOOT" = "1" ]; then echo "booted after ~$((i*10))s"; break; fi
+            sleep 10
+          done
+          docker exec android adb shell getprop sys.boot_completed
+          docker exec android adb shell wm size
+
+      - name: Download and install APK under test
+        run: |
+          curl -fL --retry 3 -o /tmp/app.apk "${{ inputs.apk_url }}"
+          ls -lh /tmp/app.apk
+          docker cp /tmp/app.apk android:/tmp/app.apk
+          docker exec android adb install -r /tmp/app.apk
+
+      - name: Automated UI checks (launch, PIN, screenshots, swipe recording)
+        run: |
+          mkdir -p evidence
+          python3 scripts/ui_check.py evidence
+          ls -lh evidence
+
+      - name: Upload evidence artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sonder-ui-evidence-${{ github.run_number }}
+          path: evidence/
+          retention-days: 14
+
+      - name: Expose device for interactive inspection (tailscale preferred)
+        env:
+          TS_AUTHKEY: ${{ secrets.TS_AUTHKEY }}
+          VNC_PASSWORD: ${{ secrets.VNC_PASSWORD }}
+        run: |
+          if [ -n "$TS_AUTHKEY" ]; then
+            curl -fsSL https://tailscale.com/install.sh | sh
+            sudo tailscale up --authkey="$TS_AUTHKEY" \
+              --hostname="sonder-ci-${{ github.run_number }}" --accept-dns=false
+            IP=$(tailscale ip -4)
+            {
+              echo "## Interactive device (tailscale)"
+              echo "- noVNC: http://$IP:6080"
+              echo "- adb: adb connect $IP:5555"
+              echo "- session: ${session_minutes} minutes, then auto-destroyed"
+            } >> "$GITHUB_STEP_SUMMARY"
+          elif [ -n "$VNC_PASSWORD" ]; then
+            # Temporary fallback until tailscale is set up:
+            # cloudflared tunnel in front of a basic-auth reverse proxy.
+            # The password lives only in Secrets and is never printed.
+            sudo apt-get update -qq && sudo apt-get install -y -qq caddy >/dev/null
+            HASH=$(caddy hash-password --plaintext "$VNC_PASSWORD")
+            cat > /tmp/Caddyfile <<EOF
+          :18080 {
+              basicauth {
+                  sonder $HASH
+              }
+              reverse_proxy localhost:6080
+          }
+          EOF
+            caddy run --config /tmp/Caddyfile --adapter caddyfile > /tmp/caddy.log 2>&1 &
+            curl -fsSL -o /tmp/cloudflared \
+              https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
+            chmod +x /tmp/cloudflared
+            /tmp/cloudflared tunnel --url http://localhost:18080 > /tmp/cloudflared.log 2>&1 &
+            sleep 12
+            URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/cloudflared.log | head -1)
+            {
+              echo "## Interactive device (temporary tunnel + basic auth)"
+              echo "- noVNC: $URL (user: sonder, password from Secrets)"
+              echo "- session: ${session_minutes} minutes, then auto-destroyed"
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No TS_AUTHKEY or VNC_PASSWORD secret; device stays local to the runner." \
+              >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Hold session for interactive inspection
+        run: |
+          echo "Holding device for ${session_minutes} minutes."
+          sleep $((session_minutes * 60))
+          echo "Session over; runner and device are destroyed."
