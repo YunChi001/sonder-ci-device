@@ -207,7 +207,9 @@ def tap(x, y, wait=1.2):
 def find_label(nodes, label, match="exact", prefer_bottom=False):
     """Pick a semantics node for label.
 
-    match: exact | startswith | contains. prefer_bottom picks the
+    match: exact | startswith | contains | line (label equals one
+    newline-separated line of a merged semantics node, e.g. the
+    discover 动态 entry surfaces as "动\n动态\n2 条"). prefer_bottom picks the
     lowest node (dock entries share their label with page titles,
     e.g. 星尘集 title at top vs dock item at y~.94h).
     """
@@ -218,6 +220,8 @@ def find_label(nodes, label, match="exact", prefer_bottom=False):
         elif match == "startswith" and text.startswith(label):
             hits.append((cx, cy))
         elif match == "contains" and label in text:
+            hits.append((cx, cy))
+        elif match == "line" and label in [ln.strip() for ln in text.split("\n")]:
             hits.append((cx, cy))
     if not hits:
         return None
@@ -323,6 +327,13 @@ def tap_dock(label, w, h, wait=2.0):
 
 
 def unlock_pin(w, h):
+    for _ in range(20):
+        _, nodes = ui_dump()
+        if find_label(nodes, "1"):
+            break
+        time.sleep(1)
+    else:
+        note("PIN keypad semantics not seen within 20s; grid fallback")
     for digit in PIN:
         # PIN digits are exact single-char semantics labels.
         _, nodes = ui_dump()
@@ -443,14 +454,14 @@ def main():
             "-c", "android.intent.category.LAUNCHER", "1")
         # Cold start splash outlasts 6s on the emulator (run2 01 was
         # still the splash). Poll for the PIN page semantics.
-        for _ in range(30):
+        for _ in range(45):
             time.sleep(1)
             _, descs = ui_texts()
             if any("已锁定" in d for d in descs):
                 print("PIN page up")
                 break
         else:
-            note("PIN page semantics not seen within 30s of launch")
+            note("PIN page semantics not seen within 45s of launch")
         shot("01-launch-pin")
         expect_text("01-launch-pin", ["Sonder", "已锁定"])
         unlock_pin(w, h)
@@ -488,7 +499,7 @@ def main():
         shot("08-tab-discover")
         expect_text("08-tab-discover", ["发现", "动态"])
         # 动态 = moments entry on the discover page; label-only.
-        if tap_label("动态", w, h, wait=2.2):
+        if tap_label("动态", w, h, match="line", wait=2.2):
             shot("09-moments")
             expect_text("09-moments", ["动态"])
             back()
