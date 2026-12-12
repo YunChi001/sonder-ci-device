@@ -16,7 +16,7 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: "Interactive session length after checks (10-100)"
+        description: "Interactive session length after checks (0=checks only, no hold; max 100)"
         required: false
         default: "60"
         type: string
@@ -44,8 +44,8 @@ jobs:
         run: |
           D="${{ inputs.duration_minutes }}"
           case "$D" in ''|*[!0-9]*) echo "duration must be a number"; exit 1;; esac
-          if [ "$D" -lt 10 ] || [ "$D" -gt 100 ]; then
-            echo "duration_minutes must be 10-100"; exit 1
+          if [ "$D" -gt 100 ]; then
+            echo "duration_minutes must be 0-100"; exit 1
           fi
           echo "session_minutes=$D" >> "$GITHUB_ENV"
 
@@ -82,13 +82,22 @@ jobs:
           docker cp /tmp/app.apk android:/tmp/app.apk
           docker exec android adb install -r /tmp/app.apk
 
-      - name: Automated UI checks (launch, PIN, screenshots, swipe recording)
+      - name: Automated UI checks (full-walk segmented video, screenshots, MD5/logcat gates)
         run: |
           mkdir -p evidence
+          set +e
           python3 scripts/ui_check.py evidence
+          RC=$?
+          set -e
           ls -lh evidence
+          {
+            echo "## UI selfcheck (exit $RC)"
+            cat evidence/report.md 2>/dev/null || echo "no report.md produced"
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $RC
 
       - name: Upload evidence artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: sonder-ui-evidence-${{ github.run_number }}
@@ -96,6 +105,7 @@ jobs:
           retention-days: 14
 
       - name: Expose device for interactive inspection (tailscale preferred)
+        if: inputs.duration_minutes != '0'
         env:
           TS_AUTHKEY: ${{ secrets.TS_AUTHKEY }}
           VNC_PASSWORD: ${{ secrets.VNC_PASSWORD }}
@@ -143,6 +153,7 @@ jobs:
           fi
 
       - name: Hold session for interactive inspection
+        if: inputs.duration_minutes != '0'
         run: |
           echo "Holding device for ${session_minutes} minutes."
           sleep $((session_minutes * 60))
