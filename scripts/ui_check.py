@@ -146,10 +146,14 @@ def ui_dump():
     and leave a stale/empty dump; retry once after a short wait.
     """
     xml = ""
-    for attempt in range(2):
+    for attempt in range(3):
         adb("shell", "uiautomator", "dump", "/sdcard/ui.xml")
         xml = adb("shell", "cat", "/sdcard/ui.xml")
-        if 'bounds="' in xml:
+        # A dump with bounds but zero labelled nodes is a flaky
+        # mid-transition capture (mirror run2: 01/02 empty, 设置
+        # missed while the page xml taken seconds later had it).
+        if 'content-desc="' in xml and any(
+                t.strip() for t in re.findall(r'content-desc="([^"]*)"', xml)):
             break
         time.sleep(1.5)
     # Parse per <node> chunk, attrs independently: a single regex
@@ -237,6 +241,10 @@ def tap_label(label, w, h, fallback=None, match="exact",
     """
     _, nodes = ui_dump()
     pos = find_label(nodes, label, match=match, prefer_bottom=prefer_bottom)
+    if not pos:  # one re-dump: semantics trees arrive late/flaky
+        time.sleep(1.5)
+        _, nodes = ui_dump()
+        pos = find_label(nodes, label, match=match, prefer_bottom=prefer_bottom)
     if pos:
         print(f"tap {label!r} via semantics bounds {pos}")
         TAPS.append((label, "bounds", pos[0], pos[1]))
