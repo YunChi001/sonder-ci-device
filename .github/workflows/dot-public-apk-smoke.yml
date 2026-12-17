@@ -1,0 +1,116 @@
+name: Public Sonder APK - one-off Android smoke
+on:
+  push:
+    branches: [dot/public-apk-smoke-1217]
+    paths: ['.github/workflows/dot-public-apk-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  public-apk:
+    if: github.repository == 'YunChi001/sonder-ci-device' && !github.event.repository.private && github.ref == 'refs/heads/dot/public-apk-smoke-1217' && github.event.before == 'e73ed3d91c50bee9f625ef1b216f6a56d1139cfd'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PUBLIC_APK_URL: https://github.com/YunChi001/sonder-ci-device/releases/download/v0.5.15-x64/sonder-0.5.15-flutter-release-x64.apk
+      PUBLIC_APK_SHA256: 000c4df72018748389b77fc57495b3f696bef0253381ac34ca15f461829c3bef
+      EMULATOR_IMAGE: budtmo/docker-android@sha256:73a9f5ee398c22121fa010e01ed6485a127c5162c026652ebcb8c29228576b38
+    steps:
+      - name: Checkout public QA script
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the already-public x86_64 release
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 \
+            -o "$RUNNER_TEMP/sonder-public.apk" "$PUBLIC_APK_URL"
+          printf '%s  %s\n' "$PUBLIC_APK_SHA256" "$RUNNER_TEMP/sonder-public.apk" | sha256sum --check --strict
+          echo 'Verified published Sonder v0.5.15 x86_64 release.'
+      - name: Start isolated emulator and finish assertions
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$RUNNER_ARCH" = X64
+          test -c /dev/kvm
+          test "$(stat -c %a /dev/kvm)" = 660 || test "$(stat -c %a /dev/kvm)" = 666
+          docker pull "$EMULATOR_IMAGE"
+          docker run -d --name android --device /dev/kvm \
+            --group-add "$(stat -c %g /dev/kvm)" \
+            -e 'EMULATOR_DEVICE=Samsung Galaxy S10' \
+            -e WEB_VNC=false "$EMULATOR_IMAGE"
+          trap 'docker rm -f android >/dev/null 2>&1 || true; rm -rf -- "$RUNNER_TEMP/sonder-public-evidence" "$RUNNER_TEMP/sonder-public.apk"' EXIT
+          for i in $(seq 1 45); do
+            BOOT=$(docker exec android adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            if [ "$BOOT" = 1 ]; then break; fi
+            sleep 8
+          done
+          test "$BOOT" = 1
+          test "$(docker exec android adb shell getprop ro.kernel.qemu | tr -d '\r')" = 1
+          test "$(docker exec android adb shell getprop ro.product.cpu.abi | tr -d '\r')" = x86_64
+          docker cp "$RUNNER_TEMP/sonder-public.apk" android:/tmp/sonder-public.apk
+          docker exec android adb install /tmp/sonder-public.apk
+          EVIDENCE="$RUNNER_TEMP/sonder-public-evidence"
+          mkdir -p "$EVIDENCE"
+          result=0
+          python3 scripts/ui_check.py "$EVIDENCE" || result=$?
+          if test -r "$EVIDENCE/summary.txt"; then
+            grep -E '^(verdict|screen|package|segments|screenshots|crash_markers|failures)=|^FAIL ' "$EVIDENCE/summary.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          test "$result" = 0
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import hashlib, re, subprocess, time
+          from xml.etree import ElementTree
+
+          def adb(*argv):
+              return subprocess.check_output(["docker", "exec", "android", "adb", *argv], timeout=20)
+
+          package = "com.yulan.sonder"
+          remote = "/data/local/tmp/sonder-public-profile.xml"
+
+          def verify_profile(require_settings):
+              adb("shell", "uiautomator", "dump", remote)
+              nodes = list(ElementTree.fromstring(adb("shell", "cat", remote)).iter("node"))
+              labels = "\n".join(
+                  (n.get("text", "") + "\n" + n.get("content-desc", ""))
+                  for n in nodes if n.get("package") == package
+              )
+              if "我的" not in labels or (require_settings and "设置" not in labels):
+                  raise RuntimeError("Public app did not show its expected profile anchors")
+
+          def snapshot():
+              png = adb("exec-out", "screencap", "-p")
+              assert png.startswith(b"\x89PNG\r\n\x1a\n"), "emulator did not provide PNG pixels"
+              return hashlib.sha256(png).hexdigest()[:12]
+
+          def touch(kind, x, y):
+              adb("shell", "input", "motionevent", kind, str(x), str(y))
+
+          verify_profile(True)
+          sizes = re.findall(rb"(\d+)x(\d+)", adb("shell", "wm", "size"))
+          w, h = map(int, sizes[-1])
+          assert 240 <= w < h <= 4000, "expected a portrait emulator"
+          x, first, last = round(w * .73), round(h * .70), round(h * .42)
+          before = snapshot()
+          touch("DOWN", x, first)
+          y = first
+          try:
+              for i in range(1, 13):
+                  y = round(first + (last - first) * i / 12)
+                  touch("MOVE", x, y)
+                  time.sleep(.03)
+              moved = snapshot()
+              time.sleep(.60)
+              held = snapshot()
+          finally:
+              touch("UP", x, y)
+          released = snapshot()
+          time.sleep(1)
+          rested = snapshot()
+          verify_profile(False)
+          assert len({before, moved, held, released, rested}) > 1, "no frame change during profile interaction"
+          print("Profile: open -> slow drag -> hold >= 0.60s -> release -> still in profile: PASS")
+          print(f"Sample hashes (not consecutive frames): before={before} move={moved} hold={held} release={released} rest={rested}")
+          print("Public x86_64 Android emulator only. This is a gesture smoke check, not a visual flicker verdict or OPPO result.")
+          PY
