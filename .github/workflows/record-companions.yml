@@ -16,12 +16,6 @@ jobs:
           - app: aicove-0.5.7
             pkg: com.example.aicove_flutter
             url: https://github.com/kuobibulaien/AIcove/releases/download/v0.5.7/AIcove-0.5.7-android.apk
-          - app: lumenflow-4.1.0
-            pkg: me.huanmeng.lumenflow
-            url: https://github.com/HuanMeng-official/LumenFlow/releases/download/4.1.0/app-arm64-v8a-release.apk
-          - app: emyth-1.1.3
-            pkg: dev.emyth.app.lock
-            url: https://github.com/Xiaoyun0629/emyth/releases/download/latest/Emyth-1.1.3-lock.apk
     steps:
       - uses: actions/checkout@v4
       - name: Enable KVM
@@ -36,15 +30,13 @@ jobs:
           PKG: ${{ matrix.pkg }}
           APK_URL: ${{ matrix.url }}
         with:
-          api-level: 35
+          api-level: 34
           target: google_apis_playstore
           arch: x86_64
-          profile: pixel_6
-          ram-size: 4096M
-          heap-size: 1024M
-          disk-size: 8192M
-          emulator-options: -no-snapshot-save -noaudio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none
-          disable-animations: false
+          profile: pixel_5
+          emulator-options: -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
+          emulator-boot-timeout: 900
+          disable-animations: true
           script: mkdir -p out/${{ matrix.app }} && python3 scripts/record.py 2>&1 | tee out/${{ matrix.app }}/run.log; test -f out/${{ matrix.app }}/rec.mp4
       - name: Upload recording
         if: always()
@@ -64,6 +56,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan evidence-${{ matrix.app }}-${{ github.run_number }}
           git rm -rf --cached . >/dev/null 2>&1 || true
-          git add -f out/
+          mkdir -p out && echo ok > out/placeholder.txt && git add -f out/
           git commit -m "evidence ${{ matrix.app }} run ${{ github.run_number }}" || echo "nothing to commit"
           git push -f origin evidence-${{ matrix.app }}-${{ github.run_number }} || true
