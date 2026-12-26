@@ -12,6 +12,7 @@ def run(cmd, timeout=120, check=False):
     return r
 def sh(cmd, timeout=60): return run(["adb","shell",cmd], timeout=timeout)
 def shot(name):
+    run(["adb","connect","localhost:5555"],timeout=20)
     run(["adb","shell","screencap","-p",f"/sdcard/{name}.png"],timeout=30)
     run(["adb","pull",f"/sdcard/{name}.png",str(OUT/f"{name}.png")],timeout=30)
     dump(name)
@@ -56,25 +57,34 @@ try:
                          stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
     time.sleep(1)
     r=sh(f"cmd package resolve-activity --brief {PKG}")
+    if "/" not in r.stdout:
+        rr=sh("pm list packages -3")
+        pkgs=[l.replace("package:","").strip() for l in rr.stdout.splitlines() if l.startswith("package:")]
+        print("third-party packages",pkgs)
+        cand=[x for x in pkgs if x not in ("com.google.android.gms",)]
+        if cand:
+            globals()["PKG"]=cand[-1]; status["pkg_detected"]=PKG; print("detected pkg",PKG)
+            r=sh(f"cmd package resolve-activity --brief {PKG}")
     act=[l.strip() for l in r.stdout.splitlines() if "/" in l]
     if act: sh(f"am start -n {act[-1]}")
     else: sh(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1")
     time.sleep(9); shot("01-launch")
     # onboarding: tap by visible text only
-    pats=[r"同意并继续",r"同意",r"允许",r"开始使用",r"开始",r"继续",r"跳过",r"下一步",r"进入应用",r"进入",r"我知道了",r"完成",
+    pats=[r"同意并进入",r"同意并继续",r"我已阅读并同意",r"同意",r"允许",r"开始使用",r"开始",r"继续",r"跳过",r"下一步",r"进入应用",r"进入",r"我知道了",r"完成",
           r"Agree",r"Allow",r"Get started",r"Start",r"Continue",r"Skip",r"Next",r"Done",r"OK"]
-    avoid=re.compile(r"登录|注册|API|Key|密钥|付费|购买|Login|Sign in|Sign up",re.I)
+    avoid=re.compile(r"不同意|登录|注册|API|Key|密钥|付费|购买|Login|Sign in|Sign up",re.I)
+    tapped=set()
     for i in range(5):
         ns=nodes(f"0{i+1}-launch" if i==0 else f"02-onboard{i}")
         hit=None
         for pat in pats:
             for n in ns:
                 t=(n["text"]+" "+n["desc"]).strip()
-                if t and re.search(pat,t,re.I) and not avoid.search(t) and n["y"]>H*0.25:
+                if t and t not in tapped and re.search(pat,t,re.I) and not avoid.search(t) and n["y"]>H*0.25:
                     hit=(n,t); break
             if hit: break
         if not hit: break
-        tap(hit[0]["x"],hit[0]["y"],f"onboard:{hit[1]}")
+        tapped.add(hit[1]); tap(hit[0]["x"],hit[0]["y"],f"onboard:{hit[1]}")
         shot(f"02-onboard{i+1}")
     shot("03-home")
     # scroll main content
