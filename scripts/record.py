@@ -53,9 +53,6 @@ try:
     for p in ["android.permission.POST_NOTIFICATIONS","android.permission.RECORD_AUDIO","android.permission.CAMERA"]:
         sh(f"pm grant {PKG} {p}")
     # start recording
-    rec=subprocess.Popen(["adb","shell","screenrecord","--bit-rate","8000000","--time-limit","240","/sdcard/rec.mp4"],
-                         stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
-    time.sleep(1)
     r=sh(f"cmd package resolve-activity --brief {PKG}")
     if "/" not in r.stdout:
         rr=sh("pm list packages -3")
@@ -69,6 +66,9 @@ try:
     if act: sh(f"am start -n {act[-1]}")
     else: sh(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1")
     time.sleep(9); shot("01-launch")
+    rec=subprocess.Popen(["adb","shell","screenrecord","--bit-rate","8000000","--time-limit","240","/sdcard/rec.mp4"],
+                         stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+    time.sleep(1)
     # onboarding: tap by visible text only
     pats=[r"我已阅读并同意",r"同意并进入",r"同意并继续",r"同意",r"允许",r"开始使用",r"开始",r"继续",r"跳过",r"下一步",r"进入应用",r"进入",r"我知道了",r"完成",
           r"Agree",r"Allow",r"Get started",r"Start",r"Continue",r"Skip",r"Next",r"Done",r"OK"]
@@ -84,7 +84,9 @@ try:
                     hit=(n,t); break
             if hit: break
         if not hit: break
-        tapped.add(hit[1]); tap(hit[0]["x"],hit[0]["y"],f"onboard:{hit[1]}")
+        if hit[1] not in ("Next","下一步","Continue","继续"): tapped.add(hit[1])
+        tx=hit[0]["x1"]+40 if "我已阅读" in hit[1] else hit[0]["x"]
+        tap(tx,hit[0]["y"],f"onboard:{hit[1]}")
         shot(f"02-onboard{i+1}")
     shot("03-home")
     # scroll main content
