@@ -1,0 +1,35 @@
+{
+  "app": "lumenflow-4.1.0",
+  "pkg": "me.huanmeng.lumenflow",
+  "steps": [
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "tap bottom-right-arrow 961,1776",
+    "swipe scroll-up0",
+    "swipe scroll-up1",
+    "swipe scroll-up2",
+    "swipe scroll-down0",
+    "swipe scroll-down1",
+    "tap bottom-input-fallback 540,1795",
+    "tap nav-fallback0 108,1843",
+    "tap nav-fallback1 324,1843",
+    "tap nav-fallback2 540,1843",
+    "tap nav-fallback3 756,1843",
+    "tap nav-fallback4 972,1843"
+  ],
+  "apk_bytes": 57526188,
+  "install_rc": 0,
+  "install_out": "Performing Streamed Install\nSuccess\n",
+  "screen": [
+    1080,
+    1920
+  ],
+  "ok": true
+}

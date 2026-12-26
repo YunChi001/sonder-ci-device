@@ -1,0 +1,518 @@
++ curl -L --fail -o app.apk https://github.com/HuanMeng-official/LumenFlow/releases/download/4.1.0/app-x86_64-release.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+ 33 54.8M   33 18.4M    0     0  23.0M      0  0:00:02 --:--:--  0:00:02 23.0M
+ 92 54.8M   92 50.9M    0     0  28.3M      0  0:00:01  0:00:01 --:--:-- 32.4M
+100 54.8M  100 54.8M    0     0  29.6M      0  0:00:01  0:00:01 --:--:-- 34.6M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+Success
+ 
++ adb shell wm size
+Physical size: 1080x1920
+ 
++ adb shell pm grant me.huanmeng.lumenflow android.permission.POST_NOTIFICATIONS
+ 
+Exception occurred while executing 'grant':
+java.lang.IllegalArgumentException: Unknown permission: android.permission.POST_NOTIFICATIONS
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermissionInternal(PermissionManagerService.java:1478)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:1436)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:378)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2384)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:260)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:24779)
+	at android.os.Binder.shellCommand(Binder.java:950)
+	at android.os.Binder.onTransact(Binder.java:834)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4818)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:8839)
+	at android.os.Binder.execTransactInternal(Binder.java:1184)
+	at android.os.Binder.execTransact(Binder.java:1143)
+
++ adb shell pm grant me.huanmeng.lumenflow android.permission.RECORD_AUDIO
+ 
+Exception occurred while executing 'grant':
+java.lang.SecurityException: Package me.huanmeng.lumenflow has not requested permission android.permission.RECORD_AUDIO
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermissionInternal(PermissionManagerService.java:1520)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:1436)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:378)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2384)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:260)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:24779)
+	at android.os.Binder.shellCommand(Binder.java:950)
+	at android.os.Binder.onTransact(Binder.java:834)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4818)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:8839)
+	at android.os.Binder.execTransactInternal(Binder.java:1184)
+	at android.os.Binder.execTransact(Binder.java:1143)
+
++ adb shell pm grant me.huanmeng.lumenflow android.permission.CAMERA
+ 
+Exception occurred while executing 'grant':
+java.lang.SecurityException: Package me.huanmeng.lumenflow has not requested permission android.permission.CAMERA
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermissionInternal(PermissionManagerService.java:1520)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:1436)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:378)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2384)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:260)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:24779)
+	at android.os.Binder.shellCommand(Binder.java:950)
+	at android.os.Binder.onTransact(Binder.java:834)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4818)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:8839)
+	at android.os.Binder.execTransactInternal(Binder.java:1184)
+	at android.os.Binder.execTransact(Binder.java:1143)
+
++ adb shell setprop debug.hwui.renderer skiagl
+ 
++ adb shell setprop debug.egl.hw 0
+ 
++ adb shell cmd package resolve-activity --brief me.huanmeng.lumenflow
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+me.huanmeng.lumenflow/.MainActivity
+ 
++ adb shell cmd package resolve-activity --brief me.huanmeng.lumenflow
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+me.huanmeng.lumenflow/.MainActivity
+ 
++ adb shell am start -n me.huanmeng.lumenflow/.MainActivity
+Starting: Intent { cmp=me.huanmeng.lumenflow/.MainActivity }
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/01-launch.png
+ error: closed
+
++ adb pull /sdcard/01-launch.png out/lumenflow-4.1.0/01-launch.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/01-launch.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard1.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard1.png out/lumenflow-4.1.0/02-onboard1.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard1.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard2.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard2.png out/lumenflow-4.1.0/02-onboard2.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard2.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard3.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard3.png out/lumenflow-4.1.0/02-onboard3.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard3.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard4.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard4.png out/lumenflow-4.1.0/02-onboard4.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard4.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard5.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard5.png out/lumenflow-4.1.0/02-onboard5.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard5.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard6.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard6.png out/lumenflow-4.1.0/02-onboard6.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard6.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard7.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard7.png out/lumenflow-4.1.0/02-onboard7.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard7.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard8.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard8.png out/lumenflow-4.1.0/02-onboard8.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard8.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard9.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard9.png out/lumenflow-4.1.0/02-onboard9.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard9.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard10.png
+ error: device offline
+
++ adb pull /sdcard/02-onboard10.png out/lumenflow-4.1.0/02-onboard10.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/02-onboard10.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/03-home.png
+ error: device offline
+
++ adb pull /sdcard/03-home.png out/lumenflow-4.1.0/03-home.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/03-home.xml
+adb: error: failed to get feature set: device offline
+ 
+SWIPE scroll-up0
++ adb shell input swipe 540 1382 540 614 450
+ error: device offline
+
+SWIPE scroll-up1
++ adb shell input swipe 540 1382 540 614 450
+ error: device offline
+
+SWIPE scroll-up2
++ adb shell input swipe 540 1382 540 614 450
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/04-scrolled.png
+ error: device offline
+
++ adb pull /sdcard/04-scrolled.png out/lumenflow-4.1.0/04-scrolled.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/04-scrolled.xml
+adb: error: failed to get feature set: device offline
+ 
+SWIPE scroll-down0
++ adb shell input swipe 540 614 540 1382 450
+ error: device offline
+
+SWIPE scroll-down1
++ adb shell input swipe 540 614 540 1382 450
+ error: device offline
+
+TAP bottom-input-fallback 540,1795
++ adb shell input tap 540 1795
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/07-keyboard.png
+ error: device offline
+
++ adb pull /sdcard/07-keyboard.png out/lumenflow-4.1.0/07-keyboard.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/07-keyboard.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb shell input text hello
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/08-typed.png
+ error: device offline
+
++ adb pull /sdcard/08-typed.png out/lumenflow-4.1.0/08-typed.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/08-typed.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb shell input keyevent 4
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/09-before-nav.png
+ error: device offline
+
++ adb pull /sdcard/09-before-nav.png out/lumenflow-4.1.0/09-before-nav.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/09-before-nav.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback0 108,1843
++ adb shell input tap 108 1843
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav0.png
+ error: device offline
+
++ adb pull /sdcard/10-nav0.png out/lumenflow-4.1.0/10-nav0.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/10-nav0.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback1 324,1843
++ adb shell input tap 324 1843
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav1.png
+ error: device offline
+
++ adb pull /sdcard/10-nav1.png out/lumenflow-4.1.0/10-nav1.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/10-nav1.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback2 540,1843
++ adb shell input tap 540 1843
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav2.png
+ error: device offline
+
++ adb pull /sdcard/10-nav2.png out/lumenflow-4.1.0/10-nav2.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/10-nav2.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback3 756,1843
++ adb shell input tap 756 1843
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav3.png
+ error: device offline
+
++ adb pull /sdcard/10-nav3.png out/lumenflow-4.1.0/10-nav3.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/10-nav3.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback4 972,1843
++ adb shell input tap 972 1843
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav4.png
+ error: device offline
+
++ adb pull /sdcard/10-nav4.png out/lumenflow-4.1.0/10-nav4.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/10-nav4.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/11-final.png
+ error: device offline
+
++ adb pull /sdcard/11-final.png out/lumenflow-4.1.0/11-final.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/lumenflow-4.1.0/11-final.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb shell killall -2 screenrecord
+ error: device offline
+
++ adb pull /sdcard/rec.mp4 out/lumenflow-4.1.0/rec.mp4
+adb: error: failed to get feature set: device offline
+ 
++ adb logcat -d -t 300
+{"app": "lumenflow-4.1.0", "pkg": "me.huanmeng.lumenflow", "steps": ["tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "swipe scroll-up0", "swipe scroll-up1", "swipe scroll-up2", "swipe scroll-down0", "swipe scroll-down1", "tap bottom-input-fallback 540,1795", "tap nav-fallback0 108,1843", "tap nav-fallback1 324,1843", "tap nav-fallback2 540,1843", "tap nav-fallback3 756,1843", "tap nav-fallback4 972,1843"], "apk_bytes": 57526188, "install_rc": 0, "install_out": "Performing Streamed Install\nSuccess\n", "screen": [1080, 1920], "ok": true}
