@@ -45,6 +45,7 @@ jobs:
           APP_NAME: ${{ matrix.app }}
           PKG: ${{ matrix.pkg }}
           APK_URL: ${{ matrix.url }}
+          ANDROID_SERIAL: localhost:5555
         run: |
           which adb || (sudo apt-get update -qq && sudo apt-get install -y -qq adb)
           adb connect localhost:5555
