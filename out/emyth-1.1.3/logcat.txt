@@ -1,0 +1,376 @@
+--------- beginning of main
+12-26 08:34:46.353   525   629 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-26 08:34:46.356  1038  1038 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-26 08:34:46.357  1038  1038 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-26 08:34:46.357  1065  1065 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-26 08:34:46.359   525   555 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-26 08:34:46.359   525   555 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-26 08:34:46.359  1065  1065 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 08:34:46.360   848   921 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-26 08:34:46.361   848   921 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-26 08:34:46.362   848   848 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-26 08:34:46.364   848   921 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-26 08:34:46.364   848   921 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-26 08:34:46.364   848   921 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-26 08:34:46.364   848   921 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-26 08:34:46.364   848   921 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-26 08:34:46.365   848   921 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-26 08:34:46.365   848   921 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-26 08:34:46.366   848   921 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-26 08:34:46.367   848   921 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-26 08:34:46.372  1553  1553 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-26 08:34:46.374  1553  3635 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-26 08:34:46.374  1553  3635 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-26 08:34:46.379  1065  1363 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-26 08:34:46.869  5362  5461 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-26 08:34:46.874  5362  5695 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-26 08:34:46.875  5362  5695 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-26 08:34:46.880  5362  5695 I Icing   : Indexing done com.google.android.gms-apps
+12-26 08:34:46.881  5276  6524 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 08:34:46.882  5362  5695 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-26 08:34:46.885  5276  5338 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-26 08:34:46.886  5276  6527 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-26 08:34:46.888  5276  5338 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-26 08:34:46.890  5362  5695 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-26 08:34:47.070  1138  1138 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=720.0, y[0]=2128.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=201238, downTime=201238, deviceId=-1, source=0x1002, displayId=0, eventId=-605996398 }
+12-26 08:34:47.088  1742  2335 D EGL_emulation: app_time_stats: avg=2650.70ms min=157.81ms max=5143.60ms count=2
+12-26 08:34:47.520  1138  1138 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=720.0, y[0]=1216.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=201689, downTime=201238, deviceId=-1, source=0x1002, displayId=0, eventId=-865262748 }
+12-26 08:34:47.943  1742  1742 V ClearcutMetricXmitter: Transmission is done.
+12-26 08:34:47.954  5362  5695 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-26 08:34:48.317  5362  5362 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+--------- beginning of system
+12-26 08:34:48.416   525   766 D OomAdjuster: Not killing cached processes
+12-26 08:34:49.481   414  6544 I adbd    : host-31: write thread spawning
+12-26 08:34:49.481   414  6543 I adbd    : host-31: read thread spawning
+12-26 08:34:49.481   414  6543 I adbd    : host-31: read failed: Success
+12-26 08:34:49.481   414  6543 I adbd    : host-31: connection terminated: read failed
+12-26 08:34:49.481   414   414 I adbd    : host-31: already offline
+12-26 08:34:49.481   414   414 I adbd    : destroying transport host-31
+12-26 08:34:49.481   414   414 I adbd    : BlockingConnectionAdapter(host-31): stopping
+12-26 08:34:49.481   414   414 I adbd    : BlockingConnectionAdapter(host-31): stopped
+12-26 08:34:49.481   414   414 I adbd    : BlockingConnectionAdapter(host-31): destructing
+12-26 08:34:49.481   414   414 I adbd    : BlockingConnectionAdapter(host-31): already stopped
+12-26 08:34:49.550  6545  6545 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-26 08:34:49.552  1560  4609 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 08:34:49.554  6545  6545 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-26 08:34:49.608  5276  5348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+12-26 08:34:49.612   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-26 08:34:49.612  6545  6547 I Gralloc4: mapper 4.x is not supported
+12-26 08:34:49.613  5276  6395 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+--------- beginning of kernel
+12-26 08:34:49.919     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-26 08:34:49.637  1560  1838 D PickerSyncController: syncAllMedia
+12-26 08:34:49.637  1560  1838 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-26 08:34:49.638  1560  1838 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-26 08:34:49.639  1560  1838 D PickerSyncController:    Latest ID/Gen=1407:880d046d-dead-4499-9e64-74bdc7dd98c1:external_primary/95
+12-26 08:34:49.639  1560  1838 D PickerSyncController:    Cached ID/Gen=1407:880d046d-dead-4499-9e64-74bdc7dd98c1:external_primary/88
+12-26 08:34:49.640  1560  1838 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=88, latest=Bundle[{last_media_sync_generation=95, media_collection_id=1407:880d046d-dead-4499-9e64-74bdc7dd98c1:external_primary}]}
+12-26 08:34:49.640  1560  1838 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: Failed to insert picker db media. ContentValues: standard_mime_type_extension=0 size_bytes=0 orientation=0 height=3040 date_taken_ms=1798274084000 duration_ms=0 sync_generation=95 mime_type=image/png width=1440 is_favorite=0 local_id=1000000031 is_visible=1
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: android.database.sqlite.SQLiteConstraintException: CHECK constraint failed: size_bytes > 0 (code 275 SQLITE_CONSTRAINT_CHECK)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.database.DatabaseUtils.executeInsert(DatabaseUtils.java:199)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:629)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.insertMedia(PickerDbFacade.java:476)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.upsertMedia(PickerDbFacade.java:490)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.executeInternal(PickerDbFacade.java:450)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$DbWriteOperation.execute(PickerDbFacade.java:335)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.executePagedSync(PickerSyncController.java:987)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.executeSyncAdd(PickerSyncController.java:719)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMediaFromProvider(PickerSyncController.java:643)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMediaFromLocalProvider(PickerSyncController.java:213)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMedia(PickerSyncController.java:197)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.os.Looper.loop(Looper.java:294)
+12-26 08:34:49.641  1560  1838 V PickerDbFacade: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: Retrying failed insert as update. ContentValues: standard_mime_type_extension=0 size_bytes=0 orientation=0 height=3040 date_taken_ms=1798274084000 duration_ms=0 sync_generation=95 mime_type=image/png width=1440 is_favorite=0 local_id=1000000031 is_visible=1
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: Failed to update picker db media. ContentValues: standard_mime_type_extension=0 size_bytes=0 orientation=0 height=3040 date_taken_ms=1798274084000 duration_ms=0 sync_generation=95 mime_type=image/png width=1440 is_favorite=0 local_id=1000000031 is_visible=1
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: Failed to insert picker db media. ContentValues: standard_mime_type_extension=0 size_bytes=0 orientation=0 height=3040 date_taken_ms=1798274084000 duration_ms=0 sync_generation=95 mime_type=image/png width=1440 is_favorite=0 local_id=1000000031 is_visible=1
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: android.database.sqlite.SQLiteConstraintException: CHECK constraint failed: size_bytes > 0 (code 275 SQLITE_CONSTRAINT_CHECK)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.database.DatabaseUtils.executeInsert(DatabaseUtils.java:199)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:629)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.insertMedia(PickerDbFacade.java:476)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.upsertMedia(PickerDbFacade.java:490)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.executeInternal(PickerDbFacade.java:467)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$DbWriteOperation.execute(PickerDbFacade.java:335)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.executePagedSync(PickerSyncController.java:987)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.executeSyncAdd(PickerSyncController.java:719)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMediaFromProvider(PickerSyncController.java:643)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMediaFromLocalProvider(PickerSyncController.java:213)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMedia(PickerSyncController.java:197)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.os.Looper.loop(Looper.java:294)
+12-26 08:34:49.646  1560  1838 V PickerDbFacade: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-26 08:34:49.654  1560  1838 V PickerDbFacade: Retrying failed insert as update. ContentValues: standard_mime_type_extension=0 size_bytes=0 orientation=0 height=3040 date_taken_ms=1798274084000 duration_ms=0 sync_generation=95 mime_type=image/png width=1440 is_favorite=0 local_id=1000000031 is_visible=1
+12-26 08:34:49.654  1560  1838 V PickerDbFacade: Failed to update picker db media. ContentValues: standard_mime_type_extension=0 size_bytes=0 orientation=0 height=3040 date_taken_ms=1798274084000 duration_ms=0 sync_generation=95 mime_type=image/png width=1440 is_favorite=0 local_id=1000000031 is_visible=1
+12-26 08:34:49.654  1560  1838 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=88}]. Result count: 0. Cursor count: 1
+12-26 08:34:49.654  1560  1838 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-26 08:34:49.654  1560  1838 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=88}]. Result count: 0. Cursor count: 0
+12-26 08:34:49.655  1560  1838 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-26 08:34:49.655  1560  1838 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-26 08:34:49.655  1560  1838 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-26 08:34:49.655  1560  1838 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-26 08:34:49.655  1560  1838 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-26 08:34:49.655  1560  1838 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-26 08:34:49.655  1560  1838 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-26 08:34:49.655  1560  1838 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-26 08:34:49.655  1560  1838 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-26 08:34:49.655  1560  1838 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-26 08:34:49.902   525   766 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-26 08:34:49.902   525   766 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-26 08:34:49.906   525   545 I ActivityManager: Broadcast completed: result=0
+12-26 08:34:49.907  1560  2299 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:34:49.912  1560  2299 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:34:49.936  5276  5348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 204 [CONTEXT service_id=218 ]
+12-26 08:34:49.939  5276  5510 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 204 [CONTEXT service_id=218 ]
+12-26 08:34:50.241  6553  6553 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 08:34:50.245  6553  6553 I AndroidRuntime: Using default boot image
+12-26 08:34:50.245  6553  6553 I AndroidRuntime: Leaving lock profiling enabled
+12-26 08:34:50.246  6553  6553 I app_process: Core platform API reporting enabled, enforcing=false
+12-26 08:34:50.247  6553  6553 I app_process: Using CollectorTypeCC GC.
+12-26 08:34:50.312  6553  6553 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-26 08:34:50.320  6553  6553 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-26 08:34:50.320  6553  6553 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-26 08:34:50.324  6553  6553 W app_process: Unexpected CPU variant for x86: x86_64.
+12-26 08:34:50.324  6553  6553 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-26 08:34:50.325  6553  6553 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+12-26 08:34:50.326  6553  6553 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+12-26 08:34:50.338  6553  6553 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-26 08:34:50.339  6553  6553 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-26 08:34:50.339  6553  6553 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-26 08:34:50.340  6553  6553 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-26 08:34:50.342  6553  6553 D UiAutomationConnection: Created on user UserHandle{0}
+12-26 08:34:50.342  6553  6553 I UiAutomation: Initialized for user 0 on display 0
+12-26 08:34:50.342  6553  6553 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-26 08:34:50.338  6553  6553 W main    : type=1400 audit(0.0:76): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:34:50.343   525  2422 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-26 08:34:50.343   525  2422 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+12-26 08:34:50.338  6553  6553 W main    : type=1400 audit(0.0:77): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:34:50.350   525  2422 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:34:50.351  1553  2303 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:34:50.351  6553  6567 V UiAutomation: Init UiAutomation@3d0b251[id=13, displayId=0, flags=0]
+12-26 08:34:50.338  6553  6553 W main    : type=1400 audit(0.0:78): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:34:50.358  1553  1895 I AiAiEcho: Predicting[0]: 
+12-26 08:34:50.358  1553  1895 I AiAiEcho: EchoTargets: 
+12-26 08:34:50.358  1553  1895 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:34:50.359  1553  1895 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:34:50.361  1553  1895 I AiAiEcho: Predicting[0]: 
+12-26 08:34:50.361   525   525 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-26 08:34:50.361  1553  1895 I AiAiEcho: EchoTargets: 
+12-26 08:34:50.361  1553  1895 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:34:50.361  1553  1895 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:34:50.362  1553  1895 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:34:50.363  1553  1895 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:34:50.365   525  1552 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:34:50.365  1553  2303 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:34:50.366  1553  1895 I AiAiEcho: Predicting[0]: 
+12-26 08:34:50.366  1553  1895 I AiAiEcho: EchoTargets: 
+12-26 08:34:50.366  1553  1895 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:34:50.366  1553  1895 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:34:50.367  1553  1895 I AiAiEcho: Predicting[0]: 
+12-26 08:34:50.367  1553  1895 I AiAiEcho: EchoTargets: 
+12-26 08:34:50.367  1553  1895 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:34:50.367  1553  1895 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:34:50.367  1553  1895 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:34:50.368  1553  1895 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:34:50.371   848   848 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:34:50.372   848   848 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:34:50.374  1742  2217 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-26 08:34:50.374  1742  2217 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+12-26 08:34:50.377  1557  2863 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-26 08:34:50.379  1557  2863 I A       : [Memory] eligibility: StashEligibility{4}
+12-26 08:34:50.380  1557  2061 I A       : Unsubscribed to apa or classic variant change.
+12-26 08:34:50.388   525  1781 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+12-26 08:34:50.564   483  4606 D BufferPoolAccessor2.0: bufferpool2 0x7450aca04788 : 2(2764800 size) total buffers - 1(1382400 size) used buffers - 175/182 (recycle/alloc) - 8/181 (fetch/transfer)
+12-26 08:34:51.379  6553  6553 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3ee5c; boundsInParent: Rect(0, 0 - 1440, 0); boundsInScreen: Rect(0, 0 - 1440, 0); boundsInWindow: Rect(0, 0 - 1440, 0); packageName: com.google.android.googlequicksearchbox; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.googlequicksearchbox:id/googleapp_incognito_topbar_container; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-26 08:34:51.379  6553  6553 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a6c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(64, 112 - 64, 112); boundsInWindow: Rect(64, 112 - 64, 112); packageName: com.google.android.googlequicksearchbox; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.googlequicksearchbox:id/googleapp_weather_container; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-26 08:34:51.379  6553  6553 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42e2d; boundsInParent: Rect(0, 0 - 1440, 0); boundsInScreen: Rect(0, 800 - 1440, 800); boundsInWindow: Rect(0, 800 - 1440, 800); packageName: com.google.android.googlequicksearchbox; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.googlequicksearchbox:id/googleapp_broadqueries_container; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-26 08:34:51.380  6553  6553 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@4fca4; boundsInParent: Rect(0, 0 - 1440, 0); boundsInScreen: Rect(0, 0 - 1440, 0); boundsInWindow: Rect(0, 0 - 1440, 0); packageName: com.google.android.googlequicksearchbox; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.googlequicksearchbox:id/googleapp_discover_toolbar_container; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-26 08:34:51.387  6553  6553 W AccessibilityNodeInfoDumper: Fetch time: 11ms
+12-26 08:34:51.389  1553  2303 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:34:51.389   525  2422 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:34:51.389   525  2422 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-26 08:34:51.389  1553  1895 I AiAiEcho: Predicting[0]: 
+12-26 08:34:51.389  1553  1895 I AiAiEcho: EchoTargets: 
+12-26 08:34:51.389  1553  1895 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:34:51.389  1553  1895 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:34:51.391  1553  1895 I AiAiEcho: Predicting[0]: 
+12-26 08:34:51.391  1553  1895 I AiAiEcho: EchoTargets: 
+12-26 08:34:51.391  1553  1895 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:34:51.391  1553  1895 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:34:51.392  1553  1895 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:34:51.392  6553  6553 D AndroidRuntime: Shutting down VM
+12-26 08:34:51.392  1553  1895 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:34:51.393   525   525 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 08:34:51.395  1742  2217 I A       : NGA enabled in interactor.
+12-26 08:34:51.396  1742  2217 I A       : Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+12-26 08:34:51.398   848   848 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:34:51.399  1557  2061 I A       : on opa visibility changed false
+12-26 08:34:51.400  1557  2061 I A       : on opa visibility changed false
+12-26 08:34:51.402  1557  5793 I A       : Initializing all components
+12-26 08:34:51.402  1557  5793 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-26 08:34:51.403  1557  5793 I A       : [Memory] eligibility: StashEligibility{6}
+12-26 08:34:51.419  1557  2061 I A       : onIsEnabledChanged, isEnabled: false
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 I A       : onOpaVisibilityChanged: false
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.419  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 I A       : Setting session to type: NO_SESSION
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.420  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.423  1557  2061 I A       : setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+12-26 08:34:51.424  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.424  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.424  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.424  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.424  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.424  1557  2061 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 08:34:51.424  1557  2061 I A       : onDisabled. Registered: false
+12-26 08:34:51.425  1557  2061 I A       : State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+12-26 08:34:51.425  1557  2061 I A       : Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+12-26 08:34:51.426  1557  2071 I NgaEntryPointEventSendr: setupConnection
+12-26 08:34:51.433  1557  2061 I A       : onActiveStateChangeEvent: IDLE => IDLE
+12-26 08:34:51.433  1557  2061 I A       : #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+12-26 08:34:51.440  1557  2061 I A       : Initialize
+12-26 08:34:51.444  1557  2061 I A       : stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+12-26 08:34:51.455  1557  2071 I NgaEntryPointEventSendr: State changed: Disconnected => Connecting
+12-26 08:34:51.463  1557  2071 I A       : Successfully initialized all components
+12-26 08:34:51.478  1742  1742 I A       : Creating pss binder().
+12-26 08:34:51.480  1557  2071 I NgaEntryPointEventSendr: onServiceConnected
+12-26 08:34:51.480  1742  5174 I A       : Calling beginBinderSession().
+12-26 08:34:51.480  1742  5174 I A       : beginBinderSession(): calling binder
+12-26 08:34:51.485  1557  2071 I NgaEntryPointEventSendr: State changed: Connecting => Ready
+12-26 08:34:51.488   525  2402 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-26 08:34:51.560  1742  2302 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 241] task was not run. Callback from Service received after client was disposed.
+12-26 08:34:51.561  1557  2071 I NgaEntryPointEventSendr: State changed: Ready => Disconnected (onOpaDisconnected)
+12-26 08:34:51.561  1742  2302 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 241] task was not run. Callback from Service received after client was disposed.
+12-26 08:34:51.567  1742  2302 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+12-26 08:34:51.572  1742  2302 W SearchServiceCore: Abort, client detached.
+12-26 08:34:51.583  1742  2722 I PBSessionCacheImpl: Deleted sessionId[7663195296268972] from persistence.
+12-26 08:34:52.518  4583  4629 I MPEG4Writer: setStartTimestampUs: 89400970
+12-26 08:34:52.518  4583  4630 I MPEG4Writer: setStartTimestampUs: 89400970
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: reset()
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Video track stopping. Stop source
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Video track source stopping
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Video track source stopped
+12-26 08:34:52.518  4583  4630 V MediaWriter: Track event err/info msg:101, trackId:3, type:1000,val:-1011
+12-26 08:34:52.518  4583  4630 W MPEG4Writer: 0-duration samples found: 1
+12-26 08:34:52.518  4583  4630 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-26 08:34:52.518  4583  4628 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-26 08:34:52.518  4583  4628 I MPEG4Writer: Received total/0-length (184/0) buffers and encoded 184 frames. - Video
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-26 08:34:52.518  4583  4629 V MediaWriter: Track event err/info msg:101, trackId:2, type:1000,val:-1011
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track stopping. Stop source
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track source stopping
+12-26 08:34:52.518  4583  4629 W MPEG4Writer: 0-duration samples found: 1
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track source stopped
+12-26 08:34:52.518  4583  4629 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track stopping. Stop source
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track source stopping
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track source stopped
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-26 08:34:52.518  4583  4583 D MPEG4Writer: Duration from tracks range is [0, 116628774] us
+12-26 08:34:52.518  4583  4625 D MPEG4Writer: 0 chunks are written in the last batch
+12-26 08:34:52.519  4583  4583 D MPEG4Writer: WriterThread stopped. Status:0
+12-26 08:34:52.519  4583  4583 I MPEG4Writer: Adjust the moov start time from 89400970 us -> 89400970 us
+12-26 08:34:52.519  4583  4583 I MPEG4Writer: The mp4 file will not be streamable.
+12-26 08:34:52.519  4583  4583 I MPEG4Writer: MOOV atom was written to the file
+12-26 08:34:52.519  4583  4583 D MPEG4Writer: release()
+12-26 08:34:52.519  4583  4583 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:2125232 mOffset:2123814 mMdatEndOffset:2119048 diff:1418
+12-26 08:34:52.521  4583  4583 D MPEG4Writer: final fsync() takes 1 ms, file size 2123814
+12-26 08:34:52.521  4583  4583 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-26 08:34:52.521  4583  4583 D MPEG4Writer: Top 5 write durations(microseconds): #1:57 #2:65 #3:83 #4:3183 #5:312626
+12-26 08:34:52.523  4583  4605 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-26 08:34:52.523   483  4602 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-26 08:34:52.523   483  4602 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-26 08:34:52.524  4583  4583 D MediaCodec: flushMediametrics
+12-26 08:34:52.538   525  1707 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-26 08:34:52.539   525  1707 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-26 08:34:52.580  1560  2299 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:34:52.590   525   545 I ActivityManager: Broadcast completed: result=0
+12-26 08:34:52.606  4583  4583 D ScreenRecord: success
+12-26 08:34:52.607  4583  4583 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 08:34:52.610  4583  4583 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 08:34:52.618   483  4607 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7450aca04788 cached: 0/0M, 0/0% in use; allocs: 184, 96% recycled; transfers: 184, 96% unfetched
+12-26 08:34:52.945     0     0 I binder  : send failed reply for transaction 694057 to 401:401
+12-26 08:34:52.653  1560  2299 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:34:52.669  5276  5383 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 206 [CONTEXT service_id=218 ]
+12-26 08:34:52.672  5276  5348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 206 [CONTEXT service_id=218 ]
+12-26 08:34:53.889   525   914 D OomAdjuster: Not killing cached processes
+12-26 08:34:54.926  1560  1838 D PickerSyncController: syncAllMedia
+12-26 08:34:54.926  1560  1838 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-26 08:34:54.926  1560  1838 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-26 08:34:54.927  1560  1838 D PickerSyncController:    Latest ID/Gen=1407:880d046d-dead-4499-9e64-74bdc7dd98c1:external_primary/105
+12-26 08:34:54.927  1560  1838 D PickerSyncController:    Cached ID/Gen=1407:880d046d-dead-4499-9e64-74bdc7dd98c1:external_primary/95
+12-26 08:34:54.927  1560  1838 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=95, latest=Bundle[{last_media_sync_generation=105, media_collection_id=1407:880d046d-dead-4499-9e64-74bdc7dd98c1:external_primary}]}
+12-26 08:34:54.927  1560  1838 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: Failed to insert picker db media. ContentValues: standard_mime_type_extension=0 size_bytes=2123814 orientation=0 height=1280 date_taken_ms=1798274092000 duration_ms=116629 sync_generation=105 mime_type=video/mp4 width=720 is_favorite=0 local_id=1000000015 is_visible=1
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: media.local_id, media.is_visible (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.database.DatabaseUtils.executeInsert(DatabaseUtils.java:199)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.database.sqlite.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:629)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.insertMedia(PickerDbFacade.java:476)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.upsertMedia(PickerDbFacade.java:490)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$AddMediaOperation.executeInternal(PickerDbFacade.java:450)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.data.PickerDbFacade$DbWriteOperation.execute(PickerDbFacade.java:335)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.executePagedSync(PickerSyncController.java:987)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.executeSyncAdd(PickerSyncController.java:719)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMediaFromProvider(PickerSyncController.java:643)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMediaFromLocalProvider(PickerSyncController.java:213)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController.syncAllMedia(PickerSyncController.java:197)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at com.android.providers.media.photopicker.PickerSyncController$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.os.Looper.loop(Looper.java:294)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-26 08:34:54.928  1560  1838 V PickerDbFacade: Retrying failed insert as update. ContentValues: standard_mime_type_extension=0 size_bytes=2123814 orientation=0 height=1280 date_taken_ms=1798274092000 duration_ms=116629 sync_generation=105 mime_type=video/mp4 width=720 is_favorite=0 local_id=1000000015 is_visible=1
+12-26 08:34:54.929  1560  1838 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=95}]. Result count: 2. Cursor count: 2
+12-26 08:34:54.931  1560  1838 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-26 08:34:54.932  1560  1838 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=95}]. Result count: 0. Cursor count: 0
+12-26 08:34:54.932  1560  1838 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-26 08:34:54.932  1560  1838 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-26 08:34:54.932  1560  1838 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-26 08:34:54.932  1560  1838 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-26 08:34:54.933  1560  1838 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-26 08:34:54.933  1560  1838 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-26 08:34:54.933  1560  1838 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-26 08:34:54.933  1560  1838 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-26 08:34:54.933  1560  1838 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-26 08:34:54.933  1560  1838 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
