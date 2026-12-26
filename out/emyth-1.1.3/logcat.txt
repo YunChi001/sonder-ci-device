@@ -1,0 +1,499 @@
+45.413  3407  3479 D StrictMode: 	at bcpp.a(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.d(PG:8)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at bdmz.b(PG:12)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.tryToInstallCronetProvider(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.isEnabled(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:5)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:2)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at uwo.d(PG:68)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at uwo.b(PG:220)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at uwq.m(Unknown Source:4983)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at uwq.b(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at ulf.b(PG:3)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at ule.get(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at cagp.get(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at ulf.a(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at alhm.b(PG:4)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at alhm.a(PG:2)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at alhm.c(PG:4)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at alhg.a(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at alhw.b(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at altx.n(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at altx.d(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at akyi.a(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at byyh.a(PG:3)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at cdxi.d(PG:2)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at cdxk.run(PG:9)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:45.413  3407  3479 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:45.413  3407  3479 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-26 08:27:45.413  3407  3479 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-26 08:27:45.414  3407  3479 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.io.UnixFileSystem.getBooleanAttributes(UnixFileSystem.java:250)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.io.File.isDirectory(File.java:843)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList$Element.<init>(DexPathList.java:681)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList.makeDexElements(DexPathList.java:412)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList.<init>(DexPathList.java:166)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:160)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:105)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.PathClassLoader.<init>(PathClassLoader.java:71)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DelegateLastClassLoader.<init>(DelegateLastClassLoader.java:106)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DelegateLastClassLoader.<init>(DelegateLastClassLoader.java:56)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.b(PG:17)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bcpo.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bcpp.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.d(PG:8)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bdmz.b(PG:12)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.tryToInstallCronetProvider(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.isEnabled(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:5)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwo.d(PG:68)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwo.b(PG:220)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwq.m(Unknown Source:4983)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwq.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ulf.b(PG:3)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ule.get(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cagp.get(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ulf.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.b(PG:4)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.a(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.c(PG:4)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhg.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhw.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at altx.n(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at altx.d(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at akyi.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at byyh.a(PG:3)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cdxi.d(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cdxk.run(PG:9)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:45.414  3407  3479 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at android.app.ActivityThread$AndroidOs.stat(ActivityThread.java:7824)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList.splitPaths(DexPathList.java:319)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList.<init>(DexPathList.java:181)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:160)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:105)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.PathClassLoader.<init>(PathClassLoader.java:71)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DelegateLastClassLoader.<init>(DelegateLastClassLoader.java:106)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DelegateLastClassLoader.<init>(DelegateLastClassLoader.java:56)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.b(PG:17)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bcpo.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bcpp.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.d(PG:8)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bdmz.b(PG:12)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.tryToInstallCronetProvider(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.isEnabled(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:5)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwo.d(PG:68)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwo.b(PG:220)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwq.m(Unknown Source:4983)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwq.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ulf.b(PG:3)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ule.get(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cagp.get(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ulf.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.b(PG:4)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.a(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.c(PG:4)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhg.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhw.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at altx.n(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at altx.d(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at akyi.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at byyh.a(PG:3)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cdxi.d(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cdxk.run(PG:9)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:45.414  3407  3479 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.io.UnixFileSystem.getBooleanAttributes(UnixFileSystem.java:250)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.io.File.isDirectory(File.java:843)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList.makePathElements(DexPathList.java:507)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DexPathList.<init>(DexPathList.java:182)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:160)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.BaseDexClassLoader.<init>(BaseDexClassLoader.java:105)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.PathClassLoader.<init>(PathClassLoader.java:71)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DelegateLastClassLoader.<init>(DelegateLastClassLoader.java:106)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at dalvik.system.DelegateLastClassLoader.<init>(DelegateLastClassLoader.java:56)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.b(PG:17)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bcpo.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bcpp.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.dynamite.DynamiteModule.d(PG:8)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bdmz.b(PG:12)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.tryToInstallCronetProvider(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at com.google.android.gms.net.PlayServicesCronetProvider.isEnabled(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:5)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwo.d(PG:68)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwo.b(PG:220)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwq.m(Unknown Source:4983)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at uwq.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ulf.b(PG:3)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ule.get(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cagp.get(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at ulf.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.b(PG:4)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.a(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhm.c(PG:4)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhg.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at alhw.b(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at altx.n(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at altx.d(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at akyi.a(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at byyh.a(PG:3)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cdxi.d(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at cdxk.run(PG:9)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:45.414  3407  3479 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:45.416  3407  3479 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
+12-26 08:27:45.416  3407  3479 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 2411
+12-26 08:27:45.416  3407  3479 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-26 08:27:45.428  3407  3479 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-26 08:27:45.428  3407  3479 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-26 08:27:45.432  1013  1013 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.docs
+12-26 08:27:45.432  1013  1013 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 08:27:45.432  1013  1013 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.docs
+12-26 08:27:45.433  1071  3333 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService finished executing. cause:9 result: 3 elapsed_millis: 154 uptime_millis: 154 exec_start_elapsed_seconds: 95 [CONTEXT service_id=218 ]
+12-26 08:27:45.436  3407  3479 D nativeloader: Configuring classloader-namespace for other apk . target_sdk_version=33, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-26 08:27:45.442   483  2289 D ConnectivityService: requestNetwork for uid/pid:10111/3407 activeRequest: null callbackRequest: 120 [NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:27:45.442   483   725 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-26 08:27:45.443   483   725 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-26 08:27:45.443   483   732 D ConnectivityService: NetReassign [121 : null → 100] [c 0] [a 1] [i 0]
+12-26 08:27:45.443  3407  3479 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-26 08:27:45.447  1084  1851 D EGL_emulation: app_time_stats: avg=3091.67ms min=3091.67ms max=3091.67ms count=1
+12-26 08:27:45.449   483   725 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-26 08:27:45.449   483   725 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=121, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10111 RequestorUid: 10111 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-26 08:27:45.459   483   538 E system_server: No package ID 7f found for ID 0x7f08069b.
+12-26 08:27:45.459   483   538 E system_server: No package ID 7f found for ID 0x7f140c6e.
+12-26 08:27:45.460   483   538 E system_server: No package ID 7f found for ID 0x7f080729.
+12-26 08:27:45.460   483   538 E system_server: No package ID 7f found for ID 0x7f142028.
+12-26 08:27:45.463   483   732 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-26 08:27:45.470  3407  3479 I BugleNetwork: Creating gRPC Managed channel with Cronet: instantmessaging-pa.googleapis.com:443
+12-26 08:27:45.514  1275  2966 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-26 08:27:45.531  1275  2966 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-26 08:27:45.531  1275  2966 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-26 08:27:45.535  1275  2966 I Icing   : Indexing done com.google.android.gms-apps
+12-26 08:27:45.549  1613  1613 V ClearcutMetricXmitter: Transmission is done.
+12-26 08:27:45.574   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.suggestion.SuggestionAppWidgetProvider} won't be persisted.
+12-26 08:27:45.574   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.CakemixAppWidgetProvider} won't be persisted.
+12-26 08:27:45.574   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.people.WidgetProviderPeoplePets} won't be persisted.
+12-26 08:27:45.574   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.WidgetProvider} won't be persisted.
+12-26 08:27:45.574   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider} won't be persisted.
+12-26 08:27:45.574   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.google.android.calendar.widgetmonth.MonthViewWidgetProvider} won't be persisted.
+12-26 08:27:45.608  1572  2906 I SP.AiAi : Download stopped: kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090, failed (retriable) paused, size: 0
+12-26 08:27:45.620   282   877 I netd    : tetherGetStats() -> {[]} <0.38ms>
+12-26 08:27:45.672   282  4290 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10111 0}
+12-26 08:27:45.687   282  4292 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 08:27:45.687   282  4291 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:27:45.705   282  4292 I resolv  : res_nsend: used send_dg 180 terrno: 0
+12-26 08:27:45.705   282  4292 I resolv  : doQuery: rcode=0, ancount=8, return value=180
+12-26 08:27:45.705  1572  2906 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: manifests:spelling_correction-21080420 {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea {W:b:u:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 {W:b:u:l, bg}, actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 @ {W:b:u:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}
+12-26 08:27:45.705  1572  2906 I SP.AiAi : Download for actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 was canceled
+12-26 08:27:45.705  1572  2906 I SP.AiAi : Download stopped: actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848, failed (retriable) paused, size: 0
+12-26 08:27:45.722   282  4291 I resolv  : res_nsend: used send_dg 276 terrno: 0
+12-26 08:27:45.722   282  4291 I resolv  : doQuery: rcode=0, ancount=8, return value=276
+--------- beginning of kernel
+12-26 08:27:46.052     0     0 I logd    : start watching /data/system/packages.list ...
+12-26 08:27:46.056     0     0 I logd    : ReadPackageList, total packages: 181
+12-26 08:27:45.765   282   877 I netd    : bandwidthSetGlobalAlert(2097152) <0.17ms>
+12-26 08:27:45.774  1071  1125 E GmsTaskScheduler: sendWakeUpEvent called on SchedulerClientBroadcastStrategy
+12-26 08:27:45.789  1275  2966 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-26 08:27:45.791  3463  3501 I RemoteProvisioningService: Notify key generated ping for secLevel: 1
+12-26 08:27:45.792  3463  3501 I RemoteProvisioner: Pool status 6, 5, 0, 6
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService: Pool status.
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService: Total: 6
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService: Attested: 6
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService: Unassigned: 5
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService: Expiring: 0
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService.KeyPoolStats: Sufficient keys are available, no CSR needed.
+12-26 08:27:45.792  3463  3501 I RemoteProvisioningService: No provisioning needed.
+12-26 08:27:45.877  3407  4284 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@62aa49c
+12-26 08:27:45.895  3407  3524 W BugleNetwork: RegistrationProvider: Failed to register with Tachyon
+12-26 08:27:45.895  3407  3524 W BugleNetwork: cnkq: INVALID_ARGUMENT: Request contains an invalid argument.
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at io.grpc.Status.g(PG:1)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at cogc.a(PG:6)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at cnps.a(PG:3)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at cnqp.run(PG:2)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at cnzq.run(PG:2)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:45.895  3407  3524 W BugleNetwork: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: RegistrationProvider: Got error in StatusRuntimeException. Notifying tachyon registration error listeners, error: 1, status: INVALID_ARGUMENT
+12-26 08:27:45.896  3407  3524 W BugleNetwork: cnkq: INVALID_ARGUMENT: Request contains an invalid argument.
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at io.grpc.Status.g(PG:1)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at cogc.a(PG:6)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at cnps.a(PG:3)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at cnqp.run(PG:2)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at cnzq.run(PG:2)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:45.896  3407  3524 W BugleNetwork: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:45.927  3407  3486 I Bugle   : VerifiedSmsEnabledCheckerImpl: VSMS is disabled via Phenotype flag.
+12-26 08:27:45.929  1572  2906 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: manifests:spelling_correction-21080420 {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea {W:b:u:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 {W:b:u:l, bg}, actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 {W:b:u:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}
+12-26 08:27:45.944  1275  2966 I Icing   : Indexing done com.google.android.gms-apps
+12-26 08:27:45.986  1275  2966 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-26 08:27:46.015  3407  3443 I Bugle   : VerifiedSmsStartupTask: Checking if Verified SMS tasks should be enqueued. feature supported: false, feature enabled: false, eligible / has registered key: false, C11N: false
+12-26 08:27:46.015  3407  3443 I Bugle   : VerifiedSmsStartupTask: Not enqueuing VSMS periodic task, VSMS is disabled or not supported.
+12-26 08:27:46.015  3407  3479 I Bugle   : VerifiedSmsStartupTask: Not calling C11N to get phone numbers.
+12-26 08:27:46.032   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.suggestion.SuggestionAppWidgetProvider} won't be persisted.
+12-26 08:27:46.034  1275  2966 I Icing   : Indexing done com.google.android.gms-apps
+12-26 08:27:46.048  1572  1969 I SP.AiAi : Registering text-classifier-annotator.272525175, url: https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip, constraints: *:*:*:*, flags: *, requested: 272525175, current: 1687347939
+12-26 08:27:46.075   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.CakemixAppWidgetProvider} won't be persisted.
+12-26 08:27:46.076   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.people.WidgetProviderPeoplePets} won't be persisted.
+12-26 08:27:46.079   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.WidgetProvider} won't be persisted.
+12-26 08:27:46.079   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider} won't be persisted.
+12-26 08:27:46.079   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.google.android.calendar.widgetmonth.MonthViewWidgetProvider} won't be persisted.
+12-26 08:27:46.108  1572  1969 I SP.AiAi : Scheduling: download registered, 0 started, 0 paused, 0 scheduled, 8 pending: manifests:spelling_correction-21080420 {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea {W:b:u:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 {W:b:u:l, bg}, actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 {W:b:u:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}, manifests:text-classifier-annotator-272525175 {W:b:u:l, bg}
+12-26 08:27:46.127   483   538 E system_server: No package ID 7f found for ID 0x7f0801ef.
+12-26 08:27:46.133   483   538 E system_server: No package ID 7f found for ID 0x7f140400.
+12-26 08:27:46.134   483   538 E system_server: No package ID 7f found for ID 0x7f140401.
+12-26 08:27:46.135   483   538 E system_server: No package ID 7f found for ID 0x7f0801f0.
+12-26 08:27:46.140  1071  1071 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-26 08:27:46.142   483   863 D OomAdjuster: Not killing cached processes
+12-26 08:27:46.146   483   538 E system_server: No package ID 7f found for ID 0x7f140402.
+12-26 08:27:46.146   483   538 E system_server: No package ID 7f found for ID 0x7f140403.
+12-26 08:27:46.183   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.suggestion.SuggestionAppWidgetProvider} won't be persisted.
+12-26 08:27:46.183   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.CakemixAppWidgetProvider} won't be persisted.
+12-26 08:27:46.183   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.people.WidgetProviderPeoplePets} won't be persisted.
+12-26 08:27:46.183   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.WidgetProvider} won't be persisted.
+12-26 08:27:46.187   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider} won't be persisted.
+12-26 08:27:46.187   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.google.android.calendar.widgetmonth.MonthViewWidgetProvider} won't be persisted.
+12-26 08:27:46.222  1275  1275 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.asterism.service.START pkg=com.google.android.gms }
+12-26 08:27:46.321  2325  2325 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10153; state: ENABLED
+12-26 08:27:46.409  2325  3013 D ThemeSanitizerReceiver: No config existed, skipping theme sanitizer
+12-26 08:27:46.490   483   538 E system_server: No package ID 7f found for ID 0x7f080292.
+12-26 08:27:46.490   483   538 E system_server: No package ID 7f found for ID 0x7f130588.
+12-26 08:27:46.490   483   538 E system_server: No package ID 7f found for ID 0x7f130588.
+12-26 08:27:46.490   483   538 E system_server: No package ID 7f found for ID 0x7f08028e.
+12-26 08:27:46.490   483   538 E system_server: No package ID 7f found for ID 0x7f130586.
+12-26 08:27:46.490   483   538 E system_server: No package ID 7f found for ID 0x7f130586.
+12-26 08:27:46.491   483   538 E system_server: No package ID 7f found for ID 0x7f080290.
+12-26 08:27:46.491   483   538 E system_server: No package ID 7f found for ID 0x7f130587.
+12-26 08:27:46.491   483   538 E system_server: No package ID 7f found for ID 0x7f130587.
+12-26 08:27:46.491   483   538 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-26 08:27:46.491   483   538 E ShortcutService: Ignoring excessive intent tag.
+12-26 08:27:46.491   483   538 W ShortcutService: Invalid tag 'parameter' found at depth 4
+12-26 08:27:46.491   483   538 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-26 08:27:46.491   483   538 W ShortcutService: Invalid tag 'slice' found at depth 3
+12-26 08:27:46.491   483   538 W ShortcutService: Invalid tag 'url-template' found at depth 4
+12-26 08:27:46.494   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.suggestion.SuggestionAppWidgetProvider} won't be persisted.
+12-26 08:27:46.494   483   538 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.CakemixAppWidgetProvider} won't be persisted.
+12-26 08:27:46.665  1084  1851 D EGL_emulation: app_time_stats: avg=304.49ms min=259.90ms max=338.65ms count=4
+12-26 08:27:46.722  2615  3683 W SystemServiceRegistry: No service published for: persistent_data_block
+12-26 08:27:46.915  1071  1071 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.usagereporting.service.START pkg=com.google.android.gms }
+12-26 08:27:47.005  1071  3333 W SystemServiceRegistry: No service published for: contexthub
+12-26 08:27:47.007  1071  3333 W ctxmgr  : [UpdateFenceRegistrationOperation] Gesture nano app is not available. [CONTEXT service_id=47 ]
+12-26 08:27:47.098  2615  3683 D EGL_emulation: eglCreateContext: 0x73a1a4dec190: maj 3 min 1 rcv 4
+12-26 08:27:47.225   483  1439 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.226   483  1439 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.227   483  1576 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.227   483  1576 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.232   483   594 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.233   483   594 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.234  1534  1678 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=9eabd87f-5ef3-473d-859f-db318df56fe0, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.google.android.apps.wellbeing.autodnd.SettingsInjectionWorker } ]
+12-26 08:27:47.276   483   521 I system_server: Background young concurrent copying GC freed 522566(17MB) AllocSpace objects, 29(772KB) LOS objects, 39% free, 25MB/41MB, paused 65us,54us total 521.593ms
+12-26 08:27:47.311   282  4300 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10120 0}
+12-26 08:27:47.311  2615  3683 D TrafficStats: tagSocket(109) with statsTag=0x1809, statsUid=-1
+12-26 08:27:47.312  2615  3683 D TrafficStats: tagSocket(109) with statsTag=0x1809, statsUid=-1
+12-26 08:27:47.313  2615  3683 D TrafficStats: tagSocket(109) with statsTag=0x1809, statsUid=-1
+12-26 08:27:47.314  2615  3683 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 08:27:47.314  2615  3683 W libc    : Access denied finding property "service.adb.tls.port"
+12-26 08:27:47.311  2615  2615 W binder:2615_6: type=1400 audit(0.0:22): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=269 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-26 08:27:47.330  1275  3835 I Checkin : [CheckinOperation] Starting Checkin: Default Task Reason : 1 Force : false UserId : 0 Start time : 97303
+12-26 08:27:47.331  1275  3835 I CheckinUtil: Classify the device as Phone. [CONTEXT service_id=130 ]
+12-26 08:27:47.311  2615  2615 W binder:2615_6: type=1400 audit(0.0:23): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=61 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-26 08:27:47.374   789   789 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.focusmode.quicksettings.FocusModeTileService}
+12-26 08:27:47.394  1923  4144 D DownloadManager: [1] Finished with status SUCCESS
+12-26 08:27:47.411  3463  3492 I RemoteProvisioningService: Notify key generated ping for secLevel: 1
+12-26 08:27:47.412  3463  3492 I RemoteProvisioner: Pool status 6, 5, 0, 6
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService: Pool status.
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService: Total: 6
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService: Attested: 6
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService: Unassigned: 5
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService: Expiring: 0
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService.KeyPoolStats: Sufficient keys are available, no CSR needed.
+12-26 08:27:47.412  3463  3492 I RemoteProvisioningService: No provisioning needed.
+12-26 08:27:47.426  1534  1809 W fxb     : Unsupported: feature flag disabled.
+12-26 08:27:47.474   483  1727 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.474   483  1727 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.479   483  1727 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.479   483  1727 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.480  1534  1680 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=820aacc5-0eaf-4a41-a6c8-bdf9fddce45f, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.google.android.apps.wellbeing.widget.WidgetFlagCheckWorker } ]
+12-26 08:27:47.511   483   870 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10122; state: DISABLED
+12-26 08:27:47.511   483   870 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10122; state: DISABLED
+12-26 08:27:47.512  1660  1660 W YT.MDX.yxq: CastAppId for type 0 not found. Defaulting to mainCastAppId.
+12-26 08:27:47.512  1660  1660 W YT.MDX.yxq: CastAppId for type 0 not found. Defaulting to mainCastAppId.
+12-26 08:27:47.515  2615  3683 D TrafficStats: tagSocket(109) with statsTag=0x1809, statsUid=-1
+12-26 08:27:47.531   483   719 D ConnectivityService: requestNetwork for uid/pid:10122/1660 activeRequest: null callbackRequest: 123 [NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:27:47.533  1660  2287 W YouTubeMusic: Unknown task tag mdx_background_scanner; aborting...
+12-26 08:27:47.535   483   732 D ConnectivityService: NetReassign [124 : null → 100] [c 0] [a 3] [i 1]
+12-26 08:27:47.535   483   725 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-26 08:27:47.535   483   725 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-26 08:27:47.535   483   725 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-26 08:27:47.535   483   725 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10122 RequestorUid: 10122 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-26 08:27:47.544  1275  3835 I Checkin : [AndroidCheckinProtoModule] Checkin reason type: 1 attempt count: 1.
+12-26 08:27:47.547  2615  3683 D TrafficStats: tagSocket(109) with statsTag=0x1809, statsUid=-1
+12-26 08:27:47.549  2615  3683 D TrafficStats: tagSocket(109) with statsTag=0x1809, statsUid=-1
+12-26 08:27:47.553  3818  3818 W GnpSdk  : Failed to get GrowthKitJobScheduler in GrowthKitBootCompletedBroadcastReceiver So GrowthKit failed to schedule jobs after package replaced / boot completed.
+12-26 08:27:47.553  3818  3818 W GnpSdk  : java.lang.NullPointerException: Unable to get GrowthKit Component from host app: com.google.android.calendar
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at cal.ufr.a(PG:15)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at com.google.android.libraries.internal.growth.growthkit.inject.GrowthKitBootCompletedBroadcastReceiver.onReceive(PG:1)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.app.ActivityThread.handleReceiver(ActivityThread.java:4307)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.app.ActivityThread.-$$Nest$mhandleReceiver(Unknown Source:0)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2153)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.os.Looper.loop(Looper.java:288)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at android.app.ActivityThread.main(ActivityThread.java:7924)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 08:27:47.553  3818  3818 W GnpSdk  : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-26 08:27:47.587   483  1727 D ConnectivityService: requestNetwork for uid/pid:1000/483 asUid: 10124 activeRequest: null callbackRequest: 125 [NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:27:47.589   483   732 D ConnectivityService: NetReassign [126 : null → 100] [c 0] [a 0] [i 0]
+12-26 08:27:47.592   483   725 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:47.592   483   725 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:47.592   483   725 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:47.592   483   725 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10124 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:47.595   483   719 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10171; state: DISABLED
+12-26 08:27:47.595   483   719 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10171; state: DISABLED
+12-26 08:27:47.597  1419  1419 D CellBroadcastReceiver: onReceive Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver (has extras) }
+12-26 08:27:47.602   483   594 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10105; state: DISABLED
+12-26 08:27:47.603   483   594 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10105; state: DISABLED
+12-26 08:27:47.603   483   594 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10105; state: DISABLED
+12-26 08:27:47.603  1419  4308 D CellBroadcastContentProvider: database changed: notifying observers...
+12-26 08:27:47.604   483   594 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10105; state: ENABLED
+12-26 08:27:47.604   483   540 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10105; state: ENABLED
+12-26 08:27:47.610   286   286 D Zygote  : Forked child process 4311
+12-26 08:27:47.612   483   540 I ActivityManager: Start proc 4311:com.google.android.configupdater/u0a105 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+12-26 08:27:47.623  4311  4311 I d.configupdater: Using CollectorTypeCC GC.
+12-26 08:27:47.624  4311  4311 W d.configupdater: Unexpected CPU variant for x86: x86_64.
+12-26 08:27:47.624  4311  4311 W d.configupdater: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-26 08:27:47.627   383   403 I adbd    : jdwp connection from 4311
+12-26 08:27:47.635   483   594 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10105; state: DISABLED
+12-26 08:27:47.635   483   594 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10105; state: DISABLED
+12-26 08:27:47.655  4311  4311 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10105; state: ENABLED
+12-26 08:27:47.659  4311  4311 D nativeloader: Configuring vendor-classloader-namespace for unbundled product apk /product/priv-app/ConfigUpdater/ConfigUpdater.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/ConfigUpdater/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.configupdater:/product/lib64:/system/product/lib64
+12-26 08:27:47.694  4311  4311 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.configupdater' set to: 'default'
+12-26 08:27:47.694  4311  4311 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.configupdater: false
+12-26 08:27:47.694  4311  4311 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-26 08:27:47.709  4311  4311 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:27:47.709  4311  4311 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:27:47.720  1018  4329 I SetupWizard: [ClearcutLogsUploaderService] User did not optin for usage reporting.
+12-26 08:27:47.720  1018  4329 I SetupWizard: [ceq] Deleting metrics of sessionType = 0
+12-26 08:27:47.735  4311  4311 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10105; state: ENABLED
+12-26 08:27:47.735   483   594 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10105; state: ENABLED
+12-26 08:27:47.758  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.759  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.760  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.762  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.763  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.767  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.769  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.770  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.779  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.780  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.781  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.783  4311  4311 E ConfigUpdater: ignoring update request
+12-26 08:27:47.787  4311  4311 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10105; state: ENABLED
+12-26 08:27:47.797   483   525 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10135; state: DISABLED
+12-26 08:27:47.797   483   525 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10135; state: DISABLED
+12-26 08:27:47.797  2791  2791 V ActivityThread: getPackageInfo() caused update to cached ApplicationInfo for package com.google.android.deskclock
+12-26 08:27:47.798  2791  2791 I AlarmClock: AlarmInitReceiver android.intent.action.BOOT_COMPLETED
+12-26 08:27:47.804  2791  2791 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10135; state: ENABLED
+12-26 08:27:47.805   483   525 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10135; state: ENABLED
+12-26 08:27:47.810  2990  3108 I GnpSdk  : [GrowthKitBootCompletedListener] GrowthKit disabled by flag. Aborting GrowthKitBootCompletedBroadcastReceiver
+12-26 08:27:47.830   483  1576 D ConnectivityService: requestNetwork for uid/pid:10110/2990 activeRequest: null callbackRequest: 127 [NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:27:47.832  2990  3107 I DialerRestartCompletedReceiver: com.android.dialer.businessvoice.verifiedcall.impl.registration.RestartCompletedReceiver.lambda$enqueueWorker$2:116 Enqueued worker: CONSTELLATION_SYNC
+12-26 08:27:47.833  2990  2990 I DialerVoicemailPowerCycleReceiver: com.android.voicemail.VoicemailPowerCycleReceiver.onReceive:42 onReceive with intent action: android.intent.action.BOOT_COMPLETED
+12-26 08:27:47.834  2990  2990 I DialerDialerVisualVoicemailService: com.android.voicemail.impl.DialerVisualVoicemailService.onBoot:258 onBoot [CONTEXT enable_persistent_logger=true ]
+12-26 08:27:47.836   483   732 D ConnectivityService: NetReassign [128 : null → 100] [c 0] [a 0] [i 1]
+12-26 08:27:47.836   483   725 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-26 08:27:47.836   483   725 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-26 08:27:47.836   483   725 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-26 08:27:47.836   483   725 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10110 RequestorUid: 10110 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-26 08:27:47.839  2791  4356 V AlarmClock: AppSearchController: Removed all documents from the database
+12-26 08:27:47.841  2990  2990 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+12-26 08:27:47.842  2990  3118 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+12-26 08:27:47.842  2791  4356 V AlarmClock: AppSearchController: Put 2 documents in the alarms namespace
+12-26 08:27:47.843  2990  3118 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+12-26 08:27:47.848  2791  4356 V AlarmClock: AppSearchController: Put 1 document in the stopwatches namespace
+12-26 08:27:47.854  2990  2990 I DialerVvmDailyWorker: com.android.dialer.voicemail.service.receivers.VvmDailyWorker.startWork:85 startWork
+12-26 08:27:47.868  2990  3107 W DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.getVvmCarrierName:114 PhoneAccountHandle doesn't match to any carrier in carrier list, maybe phoneAccountHandle was corrupted.
+12-26 08:27:47.869   483   594 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.869   483   594 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.869  2990  3107 W DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.findCarrierNameForExtraCarriers:176 PhoneAccountHandle does not match to any carrier.
+12-26 08:27:47.869  2990  3107 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES" ]
+12-26 08:27:47.871  2990  3107 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES" ]
+12-26 08:27:47.875   483  1915 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.875   483  1915 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.876  2990  3107 W DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.getVvmCarrierName:114 PhoneAccountHandle doesn't match to any carrier in carrier list, maybe phoneAccountHandle was corrupted.
+12-26 08:27:47.877   483  1915 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.877   483  1915 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.885  2990  3107 W DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.findCarrierNameForExtraCarriers:176 PhoneAccountHandle does not match to any carrier.
+12-26 08:27:47.888  2990  3107 W DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.getVvmCarrierName:114 PhoneAccountHandle doesn't match to any carrier in carrier list, maybe phoneAccountHandle was corrupted.
+12-26 08:27:47.890  2990  3107 W DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.findCarrierNameForExtraCarriers:176 PhoneAccountHandle does not match to any carrier.
+12-26 08:27:47.891  3123  3123 W iss     : [Gmail] ExchangeUpgradeReceiver: ExchangeUpgradeReceiver: action=android.intent.action.BOOT_COMPLETED data=null [CONTEXT android_log_tag="EasBundling" ]
+12-26 08:27:47.897  3123  3123 W iss     : [Gmail] ExchangeUpgradeUtils: ExchangeUpgradeUtils: isExchangeLegacy=false [CONTEXT android_log_tag="EasBundling" ]
+12-26 08:27:47.899  2990  3106 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=645703fe-5c6f-4a3d-bad8-c59687e002a0, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, VvmDailyWorkerTag, TikTokWorker#com.android.dialer.voicemail.service.receivers.VvmDailyWorker } ]
+12-26 08:27:47.902   483  1915 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.902   483  1915 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.906   483   525 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.906   483   525 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.908   483  1915 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.908   483  1915 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.911   483  1882 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.912   483  1882 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.913   483  1882 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.913   483  1882 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.915   483  1915 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:47.915   483  1915 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:47.921   483   562 I ActivityManager: Killing 3123:com.google.android.gm/u0a144 (adj 0): change com.google.android.gm
+12-26 08:27:47.921   483   562 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.MigrateDaJob$MigrateDaJobService in 1000ms for connection
+12-26 08:27:47.921   483   562 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.UpgradeJob$UpgradeJobService in 11000ms for connection
+12-26 08:27:47.924   483   539 W ActivityManager: ProcessRecord{509da51 0:com.google.android.gm/u0a144} is attached to a previous process 3123
+12-26 08:27:47.926   968   968 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-26 08:27:47.926   968   968 D MediaPlayerList: Name of package changed: com.google.android.gm
+12-26 08:27:47.928   483   483 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.google.android.dialer: DDC.oR@AI8
+12-26 08:27:47.930   483  1727 W ActivityManager: ProcessRecord{509da51 0:com.google.android.gm/u0a144} is attached to a previous process 3123
+12-26 08:27:47.934   483   614 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-26 08:27:47.937  3407  3524 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@97233bb

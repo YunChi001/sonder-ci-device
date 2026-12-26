@@ -1,0 +1,10 @@
+{
+  "app": "emyth-1.1.3",
+  "pkg": "dev.emyth.app.lock",
+  "steps": [],
+  "apk_bytes": 85340044,
+  "install_rc": 1,
+  "install_out": "Performing Streamed Install\nadb: failed to install app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]\n",
+  "ok": false,
+  "error": "RuntimeError('install failed')"
+}
