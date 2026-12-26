@@ -30,10 +30,10 @@ jobs:
       - name: Start docker-android emulator
         run: |
           ls -l /dev/kvm; sudo chmod 666 /dev/kvm
-          docker pull budtmo/docker-android:emulator_13.0
+          docker pull budtmo/docker-android:emulator_14.0
           docker run -d --name android --device /dev/kvm -p 5555:5555 \
             -e EMULATOR_DEVICE="Samsung Galaxy S10" -e WEB_VNC=false \
-            budtmo/docker-android:emulator_13.0
+            budtmo/docker-android:emulator_14.0
           for i in $(seq 1 60); do
             BOOT=$(docker exec android adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
             echo "boot check $i: $BOOT"
