@@ -1,0 +1,371 @@
+--------- beginning of main
+12-26 08:28:05.181  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.181  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.190  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/config_update_certificate
+12-26 08:28:05.190  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.191  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.191  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.191  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.191  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.192  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.192  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.193  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.207  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/print_service_search_uri
+12-26 08:28:05.207  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.207  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.208  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.208  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.208  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.209  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.210  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.210  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.217  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/autofill_service_search_uri
+12-26 08:28:05.218  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.218  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.218  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.218  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.219  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.219  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.219  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.219  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.227  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/facelock_detection_threshold
+12-26 08:28:05.228  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.228  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.229  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.229  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.229  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.229  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.230  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.230  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.247  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/pubkey_blacklist
+12-26 08:28:05.248  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.248  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.248  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.248  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.249  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.249  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.250  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.250  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.253  4388  4435 W ogle.android.gm: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+12-26 08:28:05.254  4388  4435 W ogle.android.gm: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-26 08:28:05.254  4388  4435 W ogle.android.gm: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+--------- beginning of system
+12-26 08:28:05.259   483  4437 I CertBlacklister: Certificate blacklist changed, updating...
+12-26 08:28:05.261  1332  1332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
+12-26 08:28:05.263  1073  1083 I .gms.persistent: Background young concurrent copying GC freed 424815(18MB) AllocSpace objects, 21(1292KB) LOS objects, 54% free, 16MB/36MB, paused 60us,19us total 296.215ms
+12-26 08:28:05.273   283  3171 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-26 08:28:05.274   483   515 E system_server: No package ID 7f found for ID 0x7f0802b0.
+12-26 08:28:05.276   483   515 E system_server: No package ID 7f found for ID 0x7f150a40.
+12-26 08:28:05.276   483   515 E system_server: No package ID 7f found for ID 0x7f150a40.
+12-26 08:28:05.276   483   515 E system_server: No package ID 7f found for ID 0x7f150a3f.
+12-26 08:28:05.278   483  1053 W system_server: Long monitor contention with owner android.bg (515) at void com.android.server.pm.ShortcutService.injectPostToHandlerDebounced(java.lang.Object, java.lang.Runnable)(ShortcutService.java:1762) waiters=0 in java.util.List com.android.server.pm.ShortcutService$LocalService.getShortcuts(int, java.lang.String, long, java.lang.String, java.util.List, java.util.List, android.content.ComponentName, int, int, int, int) for 175ms
+12-26 08:28:05.285   483  4437 I CertBlacklister: Certificate blacklist updated
+12-26 08:28:05.289  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/serial_blacklist
+12-26 08:28:05.290  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.290  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.290   283  3171 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-26 08:28:05.291  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.291  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.293  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.294  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.294  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.295  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.308   483  4442 I CertBlacklister: Certificate blacklist changed, updating...
+12-26 08:28:05.310  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/facelock_liveliness_recognition_threshold
+12-26 08:28:05.310   483  4442 I CertBlacklister: Certificate blacklist updated
+12-26 08:28:05.310  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.311  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.311  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.311  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.312  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.312  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.312  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.313  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.320  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/autofill_field_classification
+12-26 08:28:05.320  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.320  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.321  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.321  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.321  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.322  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.322  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.322  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.325  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/dropbox:data_app_crash
+12-26 08:28:05.325  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.325  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.325  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.325  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.326  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.326  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.326  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.327  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.331  1332  1332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.asterism.service.START pkg=com.google.android.gms }
+12-26 08:28:05.335  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/lockscreen.options
+12-26 08:28:05.335  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.335  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.335  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.336  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.336  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.337  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.337  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.338  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.340  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/ssl_session_cache
+12-26 08:28:05.340  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.340  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.340  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.341  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.341  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.342  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.342  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.343  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.351  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/dropbox:data_app_wtf
+12-26 08:28:05.351  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.351  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.351  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.351  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.352  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.354  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.354  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.355  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.365  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/masterLocationPackagePrefixBlacklist
+12-26 08:28:05.366  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.366  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.366  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.366  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.367  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.368  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.368  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.369  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.380  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/send_action_app_error
+12-26 08:28:05.380  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.380  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.381  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.381  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.382  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.382  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.383  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.383  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.389  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/masterLocationPackagePrefixWhitelist
+12-26 08:28:05.390  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.390  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.390  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.390  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.391  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.392  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.394  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.394  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.401  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/dropbox:data_app_anr
+12-26 08:28:05.401  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.401  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.401  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.401  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.403  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.403  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.404  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.404  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.409  1542  2026 I AiAiEcho: Settings cha with uri: content://settings/secure/facelock_max_center_movement
+12-26 08:28:05.409  2581  2686 W SystemServiceRegistry: No service published for: persistent_data_block
+12-26 08:28:05.409  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.410  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.410  1542  1975 I AiAiEcho: Predicting[0]: 
+12-26 08:28:05.410  1542  1975 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:28:05.411  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.411  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.411  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 08:28:05.412  1542  1975 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 08:28:05.421  1332  1374 I Icing   : Indexing com.google.android.deskclock-internal.3p:Alarm_cross_device from com.google.android.deskclock
+12-26 08:28:05.410  2581  2581 W binder:2581_4: type=1400 audit(0.0:18): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=269 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-26 08:28:05.431  1332  1374 E SQLiteLog: (1) no such table: Alarm_cross_device_com.google.android.deskclock_seq_table in "SELECT * FROM [Alarm_cross_device_com.google.android.deskclock_seq_table] WHERE seqno>0 AND tag IS NULL ORDER BY seqno LIMIT 20"
+12-26 08:28:05.431  1332  1374 E Icing   : Cursor call threw an exception: no such table: Alarm_cross_device_com.google.android.deskclock_seq_table (code 1 SQLITE_ERROR): , while compiling: SELECT * FROM [Alarm_cross_device_com.google.android.deskclock_seq_table] WHERE seqno>0 AND tag IS NULL ORDER BY seqno LIMIT 20
+12-26 08:28:05.431  1332  1374 I Icing   : Indexing done com.google.android.deskclock-internal.3p:Alarm_cross_device
+12-26 08:28:05.431  1332  1374 E Icing   : Aborting indexing of corpus internal.3p:Alarm_cross_device
+12-26 08:28:05.431  1332  1374 I Icing   : Indexing com.google.android.deskclock-internal.3p:Stopwatch_cross_device from com.google.android.deskclock
+12-26 08:28:05.433  2581  2686 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-26 08:28:05.430  2581  2581 W binder:2581_4: type=1400 audit(0.0:19): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=61 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-26 08:28:05.441  2581  2686 W libc    : Access denied finding property "service.adb.tls.port"
+12-26 08:28:05.444  1332  1374 E SQLiteLog: (1) no such table: Stopwatch_cross_device_com.google.android.deskclock_seq_table in "SELECT * FROM [Stopwatch_cross_device_com.google.android.deskclock_seq_table] WHERE seqno>0 AND tag IS NULL ORDER BY seqno LIMIT
+12-26 08:28:05.445  1332  1374 E Icing   : Cursor call threw an exception: no such table: Stopwatch_cross_device_com.google.android.deskclock_seq_table (code 1 SQLITE_ERROR): , while compiling: SELECT * FROM [Stopwatch_cross_device_com.google.android.deskclock_seq_table] WHERE seqno>0 AND tag IS NULL ORDER BY seqno LIMIT 20
+12-26 08:28:05.445  1332  1374 I Icing   : Indexing done com.google.android.deskclock-internal.3p:Stopwatch_cross_device
+12-26 08:28:05.445  1332  1374 E Icing   : Aborting indexing of corpus internal.3p:Stopwatch_cross_device
+12-26 08:28:05.461  1471  1503 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10114; state: ENABLED
+12-26 08:28:05.461  2125  2139 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10126; state: ENABLED
+12-26 08:28:05.462  3425  4316 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10111; state: ENABLED
+12-26 08:28:05.462  1671  3192 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10122; state: ENABLED
+12-26 08:28:05.462  3349  3688 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10113; state: ENABLED
+12-26 08:28:05.462  2911  2969 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10112; state: ENABLED
+12-26 08:28:05.462  1993  2008 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10121; state: ENABLED
+12-26 08:28:05.462  2581  3689 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10120; state: ENABLED
+12-26 08:28:05.463  1442  3753 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10135; state: ENABLED
+12-26 08:28:05.463  1005  1364 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10116; state: ENABLED
+12-26 08:28:05.463  1712  2670 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10119; state: ENABLED
+12-26 08:28:05.463  3757  3781 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10124; state: ENABLED
+12-26 08:28:05.464  1584  1604 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10119; state: ENABLED
+12-26 08:28:05.464  3460  3471 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10106; state: ENABLED
+12-26 08:28:05.464  2590  2638 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10140; state: ENABLED
+12-26 08:28:05.464  4039  4055 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10143; state: ENABLED
+12-26 08:28:05.465  1713  1812 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10138; state: ENABLED
+12-26 08:28:05.465  1519  1626 I GservicesProvider: main update completed
+12-26 08:28:05.479  3425  3520 I BugleRcsProvisioning: RcsProvisioningTrigger: onGservicesUpdated
+12-26 08:28:05.479  3425  3520 I BugleRcsProvisioning: RcsProvisioningTrigger: updateRcsAvailability : hint = GSERVICE_UPDATE
+12-26 08:28:05.484   483  1828 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10144; state: DISABLED
+12-26 08:28:05.490  3425  3520 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: GSERVICE_UPDATE
+12-26 08:28:05.490  3425  3520 I BugleRcs: RcsAvailabilityUpdaterRemote: postUpdateRcsAvailability, hint: GSERVICE_UPDATE
+12-26 08:28:05.491  3425  4468 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailability, hint: GSERVICE_UPDATE
+12-26 08:28:05.503  3425  3425 I RcsClientLib: Connecting SignupService
+12-26 08:28:05.504  3425  3425 I RcsClientLib: shouldUseCarrierServicesJibeService: true, CarrierServices rcs service found: true
+12-26 08:28:05.504  1332  3431 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-26 08:28:05.505  3349  3397 D CarrierServices: log_saver already enabled
+12-26 08:28:05.506  3425  3533 I RcsClientLib: com.google.android.rcs.client.signup.SignupService connected
+12-26 08:28:05.507  3349  3723 I CarrierServices: [56] EventHubProxy.unsubscribe: Removing event listener 234898010 for category 8 for hub ENGINE
+12-26 08:28:05.507  3349  3688 I CarrierServices: [51] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-26 08:28:05.508  3425  3598 D BugleRcsEngine: log_saver already enabled
+12-26 08:28:05.509  3349  3723 I CarrierServices: [56] EventHubProxy.subscribe: Adding event listener fit@25bd0a0 for category 8 with key 39571616 for hub ENGINE
+12-26 08:28:05.511  3349  3723 I CarrierServices: [56] fiu.a: KEY_CONFIG_IMS_PACKAGE_OVERRIDE_STRING: 
+12-26 08:28:05.528  1332  3431 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 105035.
+12-26 08:28:05.529  3349  3688 I CarrierServices: [51] fjp.y: Bugle is default SMS app: true
+12-26 08:28:05.529  3349  3688 I CarrierServices: [51] fhf.b: Bugle has minimum required RCS permissions: true
+12-26 08:28:05.530  3349  3688 I CarrierServices: [51] fjp.x: Rcs is enabled from user settings: true
+12-26 08:28:05.534  3349  3688 I CarrierServices: [51] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-26 08:28:05.534  3349  3688 I CarrierServices: [51] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+12-26 08:28:05.535  3425  4468 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailabilityPostProcess, Get Updated RcsAvailability, RcsAvailability: DISABLED_SIM_ABSENT, SimId: redacted-pii[0-chars]
+12-26 08:28:05.535  3425  3425 I RcsClientLib: Disconnecting SignupService
+12-26 08:28:05.535  3425  3518 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled due to SIM absent, lastAvailability is null, simId hash = 5953061237178832698, isPev3Enabled = false
+12-26 08:28:05.566  1332  3431 I Checkin : [EventLogChimeraService] Opted in for usage reporting: false
+12-26 08:28:05.571  1332  3431 W GmsTaskScheduler: ScheduledCheckinGmsTaskService is not available. This may cause the task to be lost.
+12-26 08:28:05.572  1332  3431 I Checkin : [EventLogChimeraService] Accumulating logs since 1798273670851
+12-26 08:28:05.598  4388  4449 I org.webrtc.Logging: CrashStartupListener: Checking conference crashes for 0 account(s).
+12-26 08:28:05.600  4388  4388 W iss     : AccountUtils: For b/73513912, load account content://com.google.android.gm.sapi/account.-2137146394 from MailAppProvider. Is account valid result: 1. [CONTEXT android_log_tag="AccountUtils" ]
+12-26 08:28:05.602  4388  4388 W iss     : AccountUtils: For b/73513912, load account content://com.google.android.gm.email.provider/account.-437561172?suppress_combined%3Dtrue from MailAppProvider. Is account valid result: 1. [CONTEXT android_log_tag="AccountUtils" ]
+12-26 08:28:05.603  4388  4388 W iss     : [Gmail] PhenotypeManagerImpl: Account is null, skip calling setAccount.
+12-26 08:28:05.607  1332  1332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+--------- beginning of kernel
+12-26 08:28:05.937     0     0 I logd    : logdr: UID=10120 GID=10120 PID=1332 n tail=0 logMask=4 pid=0 start=0ns deadline=0ns
+12-26 08:28:05.630  1332  3431 W Checkin : [SimHelper] SIM IDs not available by subscription
+12-26 08:28:05.651  4388  4406 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10144; state: ENABLED
+12-26 08:28:05.658  1073  1088 E AuthPII : [GoogleAccountDataServiceImpl] getToken() -> BAD_AUTHENTICATION. App: com.google.android.gms, Service: oauth2:https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/account.capabilities https://www.googleapis.com/auth/account.service_flags
+12-26 08:28:05.658  1073  1088 E AuthPII : abcp: Long live credential not available.
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mbt.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mca.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lzx.m(:com.google.android.gms@231818047@23.18.18 (190800-535401451):48)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lyz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lze.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mcs.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mcs.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lye.hasFeatures(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.hasFeatures(AbstractAccountAuthenticator.java:313)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:288)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-26 08:28:05.658  1073  1088 E AuthPII : Message is Long live credential not available.
+12-26 08:28:05.658  1073  1088 E AuthPII : abcp: Long live credential not available.
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mbt.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mca.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lzx.m(:com.google.android.gms@231818047@23.18.18 (190800-535401451):48)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lyz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lze.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mcs.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at mcs.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at lye.hasFeatures(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.hasFeatures(AbstractAccountAuthenticator.java:313)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:288)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-26 08:28:05.658  1073  1088 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-26 08:28:05.659  1073  1088 W Auth    : [AccountStateSyncher] Unable to look up account state from server: couldn't fetch accessToken [CONTEXT service_id=153 ]
+12-26 08:28:05.660  1073  1088 W Auth    : [GaiaServicesFlagManager] Services not available! [CONTEXT service_id=153 ]
+12-26 08:28:05.675  1073  1088 E AuthPII : [GoogleAccountDataServiceImpl] getToken() -> BAD_AUTHENTICATION. App: com.google.android.gms, Service: oauth2:https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/account.capabilities https://www.googleapis.com/auth/account.service_flags
+12-26 08:28:05.675  1073  1088 E AuthPII : abcp: Long live credential not available.
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at mbt.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at mca.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at lzx.m(:com.google.android.gms@231818047@23.18.18 (190800-535401451):48)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at lyz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at lze.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at mcs.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at mcs.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at lye.hasFeatures(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.hasFeatures(AbstractAccountAuthenticator.java:313)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:288)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-26 08:28:05.675  1073  1088 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-26 08:28:05.676  1073  1088 E AuthPII : Message is Long live credential not available.
+12-26 08:28:05.676  1073  1088 E AuthPII : abcp: Long live credential not available.
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at mbt.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at mca.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at lzx.m(:com.google.android.gms@231818047@23.18.18 (190800-535401451):48)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at lyz.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at lze.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at mcs.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at mcs.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at lye.hasFeatures(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.hasFeatures(AbstractAccountAuthenticator.java:313)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:288)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at aumo.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at android.os.Binder.transact(Binder.java:1164)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at aoey.onTransact(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-26 08:28:05.676  1073  1088 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-26 08:28:05.676  1073  1088 W Auth    : [AccountStateSyncher] Unable to look up account state from server: couldn't fetch accessToken [CONTEXT service_id=153 ]
+12-26 08:28:05.677  1073  1088 W Auth    : [GaiaServicesFlagManager] Services not available! [CONTEXT service_id=153 ]
+12-26 08:28:05.685  3755  3789 I RemoteProvisioningService: Generated 10 keys. 3 keys were also available for signing previous to generation.
+12-26 08:28:05.685  3755  3789 I RemoteProvisioningService: All signed keys are currently in use, provisioning more.
+12-26 08:28:05.695  4388  4448 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10144; state: ENABLED
+12-26 08:28:05.701  4388  4444 W DynamiteModule: Local module descriptor class for com.google.android.gms.providerinstaller.dynamite not found.
+12-26 08:28:05.704  3755  3789 I RemoteProvisioningService: Requesting 13 keys to be provisioned.
+12-26 08:28:05.704  3755  3789 I RemoteProvisioningService: Request for 13 keys to be provisioned.
+12-26 08:28:05.704  3755  3789 I RemoteProvisioner: Packaging 13 keys into a CSR. Test: false
+12-26 08:28:05.713   483   515 E system_server: No package ID 7f found for ID 0x7f0805a7.
+12-26 08:28:05.717  1332  1339 I gle.android.gms: Background young concurrent copying GC freed 80920(3962KB) AllocSpace objects, 77(3632KB) LOS objects, 35% free, 13MB/21MB, paused 27us,16us total 138.569ms
+12-26 08:28:05.733   483   515 E system_server: No package ID 7f found for ID 0x7f150421.
+12-26 08:28:05.743  1073  3403 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService started execution. cause:9 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-26 08:28:05.746  1542  2193 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 4 pending: manifests:spelling_correction-21080420 {W:b:I:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 {W:b:u:l, bg}
+12-26 08:28:05.762  1022  1793 D EGL_emulation: app_time_stats: avg=2242.38ms min=269.69ms max=5825.99ms count=3
+12-26 08:28:05.772  1073  2825 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-26 08:28:05.774  4388  4444 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module com.google.android.gms.providerinstaller.dynamite found. Local version is 0 and remote version is 0.
+12-26 08:28:05.777   483  2775 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:28:05.777   483  2775 D PackageManager: Clear ephemeral installer activity
+12-26 08:28:05.784   483   591 I RoleService: Granting default roles...
+12-26 08:28:05.789   775   939 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-26 08:28:05.850   483  2775 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:28:05.850   483  2775 D PackageManager: Clear ephemeral installer activity
+12-26 08:28:05.856  1332  1332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-26 08:28:05.856  1332  1332 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.listener.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-26 08:28:05.870  1542  2246 W ogle.android.as: Long monitor contention with owner aiai-sp-0 (2193) at void jam.e(jas, iuu, jap, long, java.lang.String)(PG:72) waiters=0 in lty jam.b(jas, iuu, iur, long) for 633ms
+12-26 08:28:05.872  3755  3789 I RemoteProvisioningService: Received 6 certificate chains from the server.
+12-26 08:28:05.967  1542  2246 I SP.AiAi : Scheduling: download registered, 0 started, 0 paused, 0 scheduled, 5 pending: manifests:spelling_correction-21080420 {W:b:I:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea {W:b:u:l, bg}
+12-26 08:28:05.971  3755  3789 I RemoteProvisioningService: In provisionCerts: Requested 13 keys. 6 were provisioned.
+12-26 08:28:06.057   483   483 W Looper  : Slow dispatch took 187ms main h=android.app.PropertyInvalidatedCache$AutoCorker$1 c=null m=0
+12-26 08:28:06.057   483   483 W Looper  : Slow delivery took 214ms main h=com.android.server.power.Notifier$NotifierHandler c=null m=7
+12-26 08:28:06.060  4388  4447 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10144; state: ENABLED
+12-26 08:28:06.079   774   859 D EGL_emulation: app_time_stats: avg=2765.45ms min=2765.45ms max=2765.45ms count=1
+12-26 08:28:06.092  1073  1517 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService finished executing. cause:9 result: 3 elapsed_millis: 204 uptime_millis: 204 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.suggestion.SuggestionAppWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.CakemixAppWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.people.WidgetProviderPeoplePets} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.widget.WidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.widget.screentime.ScreenTimeWidgetProviderReceiver_Receiver} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.google.android.calendar.widgetmonth.MonthViewWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.gm/com.google.android.gm.widget.GmailWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.searchwidget.GoogleSearchWidgetProvider} won't be persisted.
+12-26 08:28:06.094   483   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.smartspace.widget.SmartspaceWidgetProvider} won't be persisted.
+12-26 08:28:06.095  4388  4444 D nativeloader: Configuring classloader-namespace for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-26 08:28:06.100   483   483 W Looper  : Drained
+12-26 08:28:06.266  1542  2246 I SP.AiAi : Sync for kg_collections_table succeeded in 12038 ms: {added: [collections_table_main_21980965fbd997111d89f86c16e9e090], metadata: false
+12-26 08:28:06.284   283  4507 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10120 0}
+12-26 08:28:06.286  1073  1517 W .gms.persistent: Long monitor contention with owner lowpool[10] (3457) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7213) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 193ms
+12-26 08:28:06.295  1073  1073 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 08:28:06.295  1073  1073 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 08:28:06.302  2581  2686 D TrafficStats: tagSocket(110) with statsTag=0x1809, statsUid=-1
