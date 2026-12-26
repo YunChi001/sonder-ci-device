@@ -1,0 +1,268 @@
++ curl -L --fail -o app.apk https://github.com/kuobibulaien/AIcove/releases/download/v0.5.7/AIcove-0.5.7-android.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+ 52 38.3M   52 20.0M    0     0  20.5M      0  0:00:01 --:--:--  0:00:01 20.5M
+100 38.3M  100 38.3M    0     0  25.5M      0  0:00:01  0:00:01 --:--:-- 34.9M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+Success
+ 
++ adb shell wm size
+Physical size: 1440x3040
+ 
++ adb shell pm grant com.example.aicove_flutter android.permission.POST_NOTIFICATIONS
+ 
++ adb shell pm grant com.example.aicove_flutter android.permission.RECORD_AUDIO
+ 
++ adb shell pm grant com.example.aicove_flutter android.permission.CAMERA
+ 
++ adb shell cmd package resolve-activity --brief com.example.aicove_flutter
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.example.aicove_flutter/.MainActivity
+ 
++ adb shell am start -n com.example.aicove_flutter/.MainActivity
+Starting: Intent { cmp=com.example.aicove_flutter/.MainActivity }
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/01-launch.png
+ error: closed
+
++ adb pull /sdcard/01-launch.png out/aicove-0.5.7/01-launch.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/01-launch.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/03-home.png
+ error: device offline
+
++ adb pull /sdcard/03-home.png out/aicove-0.5.7/03-home.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/03-home.xml
+adb: error: failed to get feature set: device offline
+ 
+SWIPE scroll-up0
++ adb shell input swipe 720 2188 720 972 450
+ error: device offline
+
+SWIPE scroll-up1
++ adb shell input swipe 720 2188 720 972 450
+ error: device offline
+
+SWIPE scroll-up2
++ adb shell input swipe 720 2188 720 972 450
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/04-scrolled.png
+ error: device offline
+
++ adb pull /sdcard/04-scrolled.png out/aicove-0.5.7/04-scrolled.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/04-scrolled.xml
+adb: error: failed to get feature set: device offline
+ 
+SWIPE scroll-down0
++ adb shell input swipe 720 972 720 2188 450
+ error: device offline
+
+SWIPE scroll-down1
++ adb shell input swipe 720 972 720 2188 450
+ error: device offline
+
+TAP bottom-input-fallback 720,2842
++ adb shell input tap 720 2842
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/07-keyboard.png
+ error: device offline
+
++ adb pull /sdcard/07-keyboard.png out/aicove-0.5.7/07-keyboard.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/07-keyboard.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb shell input text hello
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/08-typed.png
+ error: device offline
+
++ adb pull /sdcard/08-typed.png out/aicove-0.5.7/08-typed.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/08-typed.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb shell input keyevent 4
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/09-before-nav.png
+ error: device offline
+
++ adb pull /sdcard/09-before-nav.png out/aicove-0.5.7/09-before-nav.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/09-before-nav.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback0 144,2918
++ adb shell input tap 144 2918
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav0.png
+ error: device offline
+
++ adb pull /sdcard/10-nav0.png out/aicove-0.5.7/10-nav0.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav0.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback1 432,2918
++ adb shell input tap 432 2918
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav1.png
+ error: device offline
+
++ adb pull /sdcard/10-nav1.png out/aicove-0.5.7/10-nav1.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav1.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback2 720,2918
++ adb shell input tap 720 2918
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav2.png
+ error: device offline
+
++ adb pull /sdcard/10-nav2.png out/aicove-0.5.7/10-nav2.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav2.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback3 1007,2918
++ adb shell input tap 1007 2918
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav3.png
+ error: device offline
+
++ adb pull /sdcard/10-nav3.png out/aicove-0.5.7/10-nav3.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav3.xml
+adb: error: failed to get feature set: device offline
+ 
+TAP nav-fallback4 1296,2918
++ adb shell input tap 1296 2918
+ error: device offline
+
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav4.png
+ error: device offline
+
++ adb pull /sdcard/10-nav4.png out/aicove-0.5.7/10-nav4.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav4.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/11-final.png
+ error: device offline
+
++ adb pull /sdcard/11-final.png out/aicove-0.5.7/11-final.png
+adb: error: failed to get feature set: device offline
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+ error: device offline
+
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/11-final.xml
+adb: error: failed to get feature set: device offline
+ 
++ adb shell killall -2 screenrecord
+ error: device offline
+
++ adb pull /sdcard/rec.mp4 out/aicove-0.5.7/rec.mp4
+adb: error: failed to get feature set: device offline
+ 
++ adb logcat -d -t 300
+{"app": "aicove-0.5.7", "pkg": "com.example.aicove_flutter", "steps": ["swipe scroll-up0", "swipe scroll-up1", "swipe scroll-up2", "swipe scroll-down0", "swipe scroll-down1", "tap bottom-input-fallback 720,2842", "tap nav-fallback0 144,2918", "tap nav-fallback1 432,2918", "tap nav-fallback2 720,2918", "tap nav-fallback3 1007,2918", "tap nav-fallback4 1296,2918"], "apk_bytes": 40178808, "install_rc": 0, "install_out": "Performing Streamed Install\nSuccess\n", "screen": [1440, 3040], "ok": true}
