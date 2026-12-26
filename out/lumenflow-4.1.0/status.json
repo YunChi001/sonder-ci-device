@@ -1,0 +1,10 @@
+{
+  "app": "lumenflow-4.1.0",
+  "pkg": "me.huanmeng.lumenflow",
+  "steps": [],
+  "apk_bytes": 56129310,
+  "install_rc": 1,
+  "install_out": "Performing Streamed Install\nerror: more than one device/emulator\nerror: more than one device/emulator\nadb: connect error for write: more than one device/emulator\n",
+  "ok": false,
+  "error": "RuntimeError('install failed')"
+}
