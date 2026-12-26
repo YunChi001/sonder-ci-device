@@ -1,0 +1,441 @@
++ curl -L --fail -o app.apk https://github.com/AAswordman/Operit/releases/download/v1.12.2/app-release.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+ 28  385M   28  110M    0     0   140M      0  0:00:02 --:--:--  0:00:02  140M
+100  385M  100  385M    0     0   225M      0  0:00:01  0:00:01 --:--:--  297M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+Success
+ 
++ adb shell wm size
+Physical size: 1440x3040
+ 
++ adb shell pm grant com.ai.assistance.operit android.permission.POST_NOTIFICATIONS
+ 
++ adb shell pm grant com.ai.assistance.operit android.permission.RECORD_AUDIO
+ 
++ adb shell pm grant com.ai.assistance.operit android.permission.CAMERA
+ 
++ adb shell setprop debug.hwui.renderer skiagl
+ 
++ adb shell setprop debug.egl.hw 0
+ 
++ adb shell cmd package resolve-activity --brief com.ai.assistance.operit
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.ai.assistance.operit/.ui.main.MainActivity
+ 
++ adb shell cmd package resolve-activity --brief com.ai.assistance.operit
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.ai.assistance.operit/.ui.main.MainActivity
+ 
++ adb shell am start -n com.ai.assistance.operit/.ui.main.MainActivity
+Starting: Intent { cmp=com.ai.assistance.operit/.ui.main.MainActivity }
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/01-launch.png
+ 
++ adb pull /sdcard/01-launch.png out/operit-1.12.2/01-launch.png
+/sdcard/01-launch.png: 1 file pulled. 6.7 MB/s (326798 bytes in 0.047s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/01-launch.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (7602 bytes in 0.043s)
+ 
+TAP onboard:I have read and agree 720,2800
++ adb shell input tap 720 2800
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard1.png
+ 
++ adb pull /sdcard/02-onboard1.png out/operit-1.12.2/02-onboard1.png
+/sdcard/02-onboard1.png: 1 file pulled. 1.9 MB/s (171144 bytes in 0.086s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard1.xml
+/sdcard/ui.xml: 1 file pulled. 3.3 MB/s (7337 bytes in 0.002s)
+ 
+TAP onboard:Next 1280,2816
++ adb shell input tap 1280 2816
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard2.png
+ 
++ adb pull /sdcard/02-onboard2.png out/operit-1.12.2/02-onboard2.png
+/sdcard/02-onboard2.png: 1 file pulled. 4.0 MB/s (187253 bytes in 0.045s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard2.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (7357 bytes in 0.046s)
+ 
+TAP onboard:Next 1280,2816
++ adb shell input tap 1280 2816
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard3.png
+ 
++ adb pull /sdcard/02-onboard3.png out/operit-1.12.2/02-onboard3.png
+/sdcard/02-onboard3.png: 1 file pulled. 2.1 MB/s (187956 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard3.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (7350 bytes in 0.082s)
+ 
+TAP onboard:Next 1280,2816
++ adb shell input tap 1280 2816
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard4.png
+ 
++ adb pull /sdcard/02-onboard4.png out/operit-1.12.2/02-onboard4.png
+/sdcard/02-onboard4.png: 1 file pulled. 1.5 MB/s (136464 bytes in 0.084s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard4.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (7341 bytes in 0.044s)
+ 
+TAP onboard:Next 1280,2816
++ adb shell input tap 1280 2816
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard5.png
+ 
++ adb pull /sdcard/02-onboard5.png out/operit-1.12.2/02-onboard5.png
+/sdcard/02-onboard5.png: 1 file pulled. 4.8 MB/s (221534 bytes in 0.044s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard5.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (15100 bytes in 0.042s)
+ 
+TAP onboard:Allow the app to read and write files 603,823
++ adb shell input tap 603 823
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard6.png
+ 
++ adb pull /sdcard/02-onboard6.png out/operit-1.12.2/02-onboard6.png
+/sdcard/02-onboard6.png: 1 file pulled. 74.2 MB/s (221534 bytes in 0.003s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard6.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (6866 bytes in 0.042s)
+ 
+TAP onboard:Allow access to manage all files 600,1533
++ adb shell input tap 600 1533
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard7.png
+ 
++ adb pull /sdcard/02-onboard7.png out/operit-1.12.2/02-onboard7.png
+/sdcard/02-onboard7.png: 1 file pulled. 3.5 MB/s (159223 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard7.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6865 bytes in 0.083s)
+ 
++ adb shell input keyevent 4
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-back7.png
+ 
++ adb pull /sdcard/02-back7.png out/operit-1.12.2/02-back7.png
+/sdcard/02-back7.png: 1 file pulled. 4.8 MB/s (221534 bytes in 0.044s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-back7.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (15100 bytes in 0.042s)
+ 
+TAP onboard:Allow access to manage all files 600,1533
++ adb shell input tap 600 1533
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard8.png
+ 
++ adb pull /sdcard/02-onboard8.png out/operit-1.12.2/02-onboard8.png
+/sdcard/02-onboard8.png: 1 file pulled. 4.2 MB/s (221534 bytes in 0.051s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard8.xml
+/sdcard/ui.xml: 1 file pulled. 2.0 MB/s (15100 bytes in 0.007s)
+ 
++ adb shell input keyevent 4
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-back8.png
+ 
++ adb pull /sdcard/02-back8.png out/operit-1.12.2/02-back8.png
+/sdcard/02-back8.png: 1 file pulled. 4.8 MB/s (237661 bytes in 0.047s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-back8.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (15100 bytes in 0.084s)
+ 
+TAP onboard:Allow the app to display floating windows 668,1099
++ adb shell input tap 668 1099
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard9.png
+ 
++ adb pull /sdcard/02-onboard9.png out/operit-1.12.2/02-onboard9.png
+/sdcard/02-onboard9.png: 1 file pulled. 1.5 MB/s (68344 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard9.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (13304 bytes in 0.043s)
+ 
+TAP onboard:Not allowed 441,1170
++ adb shell input tap 441 1170
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard10.png
+ 
++ adb pull /sdcard/02-onboard10.png out/operit-1.12.2/02-onboard10.png
+/sdcard/02-onboard10.png: 1 file pulled. 3.6 MB/s (167647 bytes in 0.044s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/02-onboard10.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (6867 bytes in 0.043s)
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/03-home.png
+ 
++ adb pull /sdcard/03-home.png out/operit-1.12.2/03-home.png
+/sdcard/03-home.png: 1 file pulled. 61.6 MB/s (165955 bytes in 0.003s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/03-home.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (6867 bytes in 0.042s)
+ 
+SWIPE scroll-up0
++ adb shell input swipe 720 2188 720 972 450
+ 
+SWIPE scroll-up1
++ adb shell input swipe 720 2188 720 972 450
+ 
+SWIPE scroll-up2
++ adb shell input swipe 720 2188 720 972 450
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/04-scrolled.png
+ 
++ adb pull /sdcard/04-scrolled.png out/operit-1.12.2/04-scrolled.png
+/sdcard/04-scrolled.png: 1 file pulled. 3.2 MB/s (147901 bytes in 0.044s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/04-scrolled.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6539 bytes in 0.042s)
+ 
+SWIPE scroll-down0
++ adb shell input swipe 720 972 720 2188 450
+ 
+SWIPE scroll-down1
++ adb shell input swipe 720 972 720 2188 450
+ 
+TAP item: 720,1068
++ adb shell input tap 720 1068
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/05-item.png
+ 
++ adb pull /sdcard/05-item.png out/operit-1.12.2/05-item.png
+/sdcard/05-item.png: 1 file pulled. 3.7 MB/s (165955 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/05-item.xml
+/sdcard/ui.xml: 1 file pulled. 4.7 MB/s (6867 bytes in 0.001s)
+ 
+SWIPE chat-scroll
++ adb shell input swipe 720 2128 720 1064 450
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/06-chat-scroll.png
+ 
++ adb pull /sdcard/06-chat-scroll.png out/operit-1.12.2/06-chat-scroll.png
+/sdcard/06-chat-scroll.png: 1 file pulled. 1.7 MB/s (147901 bytes in 0.083s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/06-chat-scroll.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6539 bytes in 0.042s)
+ 
+TAP bottom-input-fallback 720,2842
++ adb shell input tap 720 2842
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/07-keyboard.png
+ 
++ adb pull /sdcard/07-keyboard.png out/operit-1.12.2/07-keyboard.png
+/sdcard/07-keyboard.png: 1 file pulled. 63.4 MB/s (147901 bytes in 0.002s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/07-keyboard.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6539 bytes in 0.042s)
+ 
++ adb shell input text hello
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/08-typed.png
+ 
++ adb pull /sdcard/08-typed.png out/operit-1.12.2/08-typed.png
+/sdcard/08-typed.png: 1 file pulled. 3.3 MB/s (147901 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/08-typed.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6539 bytes in 0.042s)
+ 
++ adb shell input keyevent 4
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/09-before-nav.png
+ 
++ adb pull /sdcard/09-before-nav.png out/operit-1.12.2/09-before-nav.png
+/sdcard/09-before-nav.png: 1 file pulled. 4.8 MB/s (214514 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/09-before-nav.xml
+/sdcard/ui.xml: 1 file pulled. 9.4 MB/s (13304 bytes in 0.001s)
+ 
+TAP nav0: 720,2933
++ adb shell input tap 720 2933
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav0.png
+ 
++ adb pull /sdcard/10-nav0.png out/operit-1.12.2/10-nav0.png
+/sdcard/10-nav0.png: 1 file pulled. 3.4 MB/s (154820 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/10-nav0.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (6855 bytes in 0.042s)
+ 
+SWIPE nav0-scroll
++ adb shell input swipe 720 2128 720 1216 400
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/11-final.png
+ 
++ adb pull /sdcard/11-final.png out/operit-1.12.2/11-final.png
+/sdcard/11-final.png: 1 file pulled. 1.6 MB/s (139667 bytes in 0.083s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/operit-1.12.2/11-final.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6527 bytes in 0.042s)
+ 
++ adb shell killall -2 screenrecord
+ 
++ adb pull /sdcard/rec.mp4 out/operit-1.12.2/rec.mp4
+/sdcard/rec.mp4: 1 file pulled. 32.9 MB/s (1889508 bytes in 0.055s)
+ 
++ adb logcat -d -t 300
+ms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 265 [CONTEXT service_id=218 ]
+12-26 09:00:59.359  5528  5536 W System  : A resource failed to call close. 
+12-26 09:00:59.360  5528  7004 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:9 result: 3 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 265 [CONTEXT service_id=218 ]
+12-26 09:00:59.604   841   841 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-26 09:00:59.759   519   608 D ActivityManager: freezing 1823 android.process.acore
+12-26 09:00:59.760   519   608 D ActivityManager: freezing 1489 com.google.android.apps.wellbeing
+12-26 09:01:00.034  1698  2051 I AiAiEcho: Predicting[0]: 
+12-26 09:01:00.034  1698  2051 I AiAiEcho: EchoTargets: 
+12-26 09:01:00.034  1698  2051 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:01:00.034  1698  2051 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 09:01:00.035  1698  2051 I AiAiEcho: Predicting[0]: 
+12-26 09:01:00.035  1698  2051 I AiAiEcho: EchoTargets: 
+12-26 09:01:00.035  1698  2051 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:01:00.035  1698  2051 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 09:01:00.036  1698  2051 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 09:01:00.036  1698  2051 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 09:01:00.039   841   915 D EGL_emulation: app_time_stats: avg=59978.39ms min=59978.39ms max=59978.39ms count=1
+12-26 09:01:00.044   841   841 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 09:01:00.044   841   841 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+ 
+{"app": "operit-1.12.2", "pkg": "com.ai.assistance.operit", "steps": ["tap onboard:I have read and agree 720,2800", "tap onboard:Next 1280,2816", "tap onboard:Next 1280,2816", "tap onboard:Next 1280,2816", "tap onboard:Next 1280,2816", "tap onboard:Allow the app to read and write files 603,823", "tap onboard:Allow access to manage all files 600,1533", "tap onboard:Allow access to manage all files 600,1533", "tap onboard:Allow the app to display floating windows 668,1099", "tap onboard:Not allowed 441,1170", "swipe scroll-up0", "swipe scroll-up1", "swipe scroll-up2", "swipe scroll-down0", "swipe scroll-down1", "tap item: 720,1068", "swipe chat-scroll", "tap bottom-input-fallback 720,2842", "tap nav0: 720,2933", "swipe nav0-scroll"], "apk_bytes": 404265417, "install_rc": 0, "install_out": "Performing Streamed Install\nSuccess\n", "screen": [1440, 3040], "ok": true}

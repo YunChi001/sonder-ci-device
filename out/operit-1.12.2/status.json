@@ -1,0 +1,34 @@
+{
+  "app": "operit-1.12.2",
+  "pkg": "com.ai.assistance.operit",
+  "steps": [
+    "tap onboard:I have read and agree 720,2800",
+    "tap onboard:Next 1280,2816",
+    "tap onboard:Next 1280,2816",
+    "tap onboard:Next 1280,2816",
+    "tap onboard:Next 1280,2816",
+    "tap onboard:Allow the app to read and write files 603,823",
+    "tap onboard:Allow access to manage all files 600,1533",
+    "tap onboard:Allow access to manage all files 600,1533",
+    "tap onboard:Allow the app to display floating windows 668,1099",
+    "tap onboard:Not allowed 441,1170",
+    "swipe scroll-up0",
+    "swipe scroll-up1",
+    "swipe scroll-up2",
+    "swipe scroll-down0",
+    "swipe scroll-down1",
+    "tap item: 720,1068",
+    "swipe chat-scroll",
+    "tap bottom-input-fallback 720,2842",
+    "tap nav0: 720,2933",
+    "swipe nav0-scroll"
+  ],
+  "apk_bytes": 404265417,
+  "install_rc": 0,
+  "install_out": "Performing Streamed Install\nSuccess\n",
+  "screen": [
+    1440,
+    3040
+  ],
+  "ok": true
+}
