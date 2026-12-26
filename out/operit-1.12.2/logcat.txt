@@ -1,0 +1,318 @@
+--------- beginning of main
+12-26 08:40:57.570  1545  3875 I GCM-GMS : Registering GMS for direct boot.
+12-26 08:40:57.574  1445  2348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+12-26 08:40:57.575  1545  3875 W GCM-GMS : Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+12-26 08:40:57.578  1445  2348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 17 uptime_millis: 17 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+12-26 08:40:57.777   518  1886 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+--------- beginning of system
+12-26 08:40:57.779   518  1886 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-26 08:40:57.782   518   541 I ActivityManager: Broadcast completed: result=0
+12-26 08:40:57.783  1625  2264 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:40:57.792  1625  2264 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:40:57.816  1445  3111 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+12-26 08:40:57.818  1445  4631 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+12-26 08:40:58.090  5565  5565 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 08:40:58.095  5565  5565 I AndroidRuntime: Using default boot image
+12-26 08:40:58.095  5565  5565 I AndroidRuntime: Leaving lock profiling enabled
+12-26 08:40:58.097  5565  5565 I app_process: Core platform API reporting enabled, enforcing=false
+12-26 08:40:58.097  5565  5565 I app_process: Using CollectorTypeCC GC.
+12-26 08:40:58.179  5565  5565 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-26 08:40:58.188  5565  5565 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-26 08:40:58.188  5565  5565 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-26 08:40:58.193  5565  5565 W app_process: Unexpected CPU variant for x86: x86_64.
+12-26 08:40:58.193  5565  5565 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-26 08:40:58.195  5565  5565 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+12-26 08:40:58.196  5565  5565 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+12-26 08:40:58.209  5565  5565 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-26 08:40:58.209  5565  5565 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-26 08:40:58.209  5565  5565 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-26 08:40:58.211  5565  5565 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-26 08:40:58.208  5565  5565 W main    : type=1400 audit(0.0:45): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:40:58.214  5565  5565 D UiAutomationConnection: Created on user UserHandle{0}
+12-26 08:40:58.214  5565  5565 I UiAutomation: Initialized for user 0 on display 0
+12-26 08:40:58.214  5565  5565 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-26 08:40:58.218   518  2419 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-26 08:40:58.208  5565  5565 W main    : type=1400 audit(0.0:46): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:40:58.218   518  2419 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+12-26 08:40:58.208  5565  5565 W main    : type=1400 audit(0.0:47): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:40:58.223   518  2419 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:40:58.224  1610  2743 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:40:58.224   518   518 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-26 08:40:58.225  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:40:58.225  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:40:58.225  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:40:58.225  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:40:58.225  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:40:58.225  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:40:58.225  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:40:58.226  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:40:58.228  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:40:58.228  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:40:58.230  5565  5579 V UiAutomation: Init UiAutomation@d8ea941[id=10, displayId=0, flags=0]
+12-26 08:40:58.236  1677  2256 I A       : NGA disabled due to not being eligible.
+12-26 08:40:58.237   518   923 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:40:58.239   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:40:58.241  1610  2743 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:40:58.242   518  2309 D SafetySourceDataValidator: No cert check requested for package com.google.android.permissioncontroller
+12-26 08:40:58.243  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:40:58.243  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:40:58.243  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:40:58.243  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:40:58.244  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:40:58.244  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:40:58.244  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:40:58.244  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:40:58.245  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:40:58.245   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:40:58.245  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:40:59.252  5565  5565 W AccessibilityNodeInfoDumper: Fetch time: 10ms
+12-26 08:40:59.254  1610  2743 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:40:59.255  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:40:59.255  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:40:59.256  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:40:59.256   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:40:59.256  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:40:59.258   518  2419 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:40:59.258   518  2419 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-26 08:40:59.262  5565  5565 D AndroidRuntime: Shutting down VM
+12-26 08:40:59.262  1677  2193 I A       : NGA disabled due to not being eligible.
+12-26 08:40:59.299   518   518 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 08:40:59.307  1489  1494 I putmethod.latin: JIT allocated 85KB for compiled code of boolean dsd.a(ikb, java.lang.Object[])
+12-26 08:40:59.308  1489  1494 I putmethod.latin: Compiler allocated 4232KB to compile boolean dsd.a(ikb, java.lang.Object[])
+12-26 08:41:00.039  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:00.039  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:00.039  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:00.040  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:00.040  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:41:00.043   850   921 D EGL_emulation: app_time_stats: avg=59667.07ms min=59667.07ms max=59667.07ms count=1
+12-26 08:41:00.048   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:41:00.175   478  4799 D BufferPoolAccessor2.0: bufferpool2 0x7d0bb1d934d8 : 1(1382400 size) total buffers - 1(1382400 size) used buffers - 93/97 (recycle/alloc) - 5/96 (fetch/transfer)
+12-26 08:41:00.403  1110  1110 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=720.0, y[0]=2128.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=173008, downTime=173008, deviceId=-1, source=0x1002, displayId=0, eventId=-909555222 }
+12-26 08:41:00.466   518  2419 D OomAdjuster: Not killing cached processes
+12-26 08:41:00.470   850   850 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-26 08:41:00.815  1110  1110 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=720.0, y[0]=1216.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=173420, downTime=173008, deviceId=-1, source=0x1002, displayId=0, eventId=-138352695 }
+12-26 08:41:01.513   518   616 D ActivityManager: freezing 855 com.google.android.permissioncontroller
+12-26 08:41:02.625   419  5594 I adbd    : host-31: write thread spawning
+12-26 08:41:02.626   419  5593 I adbd    : host-31: read thread spawning
+12-26 08:41:02.626   419  5593 I adbd    : host-31: read failed: Success
+12-26 08:41:02.626   419  5593 I adbd    : host-31: connection terminated: read failed
+12-26 08:41:02.626   419   419 I adbd    : host-31: already offline
+12-26 08:41:02.626   419   419 I adbd    : destroying transport host-31
+12-26 08:41:02.626   419   419 I adbd    : BlockingConnectionAdapter(host-31): stopping
+12-26 08:41:02.627   419   419 I adbd    : BlockingConnectionAdapter(host-31): stopped
+12-26 08:41:02.627   419   419 I adbd    : BlockingConnectionAdapter(host-31): destructing
+12-26 08:41:02.627   419   419 I adbd    : BlockingConnectionAdapter(host-31): already stopped
+12-26 08:41:02.701  5595  5595 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-26 08:41:02.703  1625  2559 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 08:41:02.705  5595  5595 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-26 08:41:02.752   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-26 08:41:02.752  5595  5597 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+12-26 08:41:03.068     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-26 08:41:02.766  1445  4631 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 175 [CONTEXT service_id=218 ]
+12-26 08:41:02.779  1445  4631 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 175 [CONTEXT service_id=218 ]
+12-26 08:41:02.800  1625  1927 D PickerSyncController: syncAllMedia
+12-26 08:41:02.800  1625  1927 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-26 08:41:02.800  1625  1927 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-26 08:41:02.801  1625  1927 D PickerSyncController:    Latest ID/Gen=1407:b36f8548-f6bb-42b8-a397-d475f02054c6:external_primary/72
+12-26 08:41:02.802  1625  1927 D PickerSyncController:    Cached ID/Gen=1407:b36f8548-f6bb-42b8-a397-d475f02054c6:external_primary/65
+12-26 08:41:02.802  1625  1927 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=65, latest=Bundle[{last_media_sync_generation=72, media_collection_id=1407:b36f8548-f6bb-42b8-a397-d475f02054c6:external_primary}]}
+12-26 08:41:02.802  1625  1927 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-26 08:41:02.802  1625  1927 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=65}]. Result count: 1. Cursor count: 1
+12-26 08:41:02.803  1625  1927 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-26 08:41:02.803  1625  1927 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=65}]. Result count: 0. Cursor count: 0
+12-26 08:41:02.803  1625  1927 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-26 08:41:02.803  1625  1927 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-26 08:41:02.803  1625  1927 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-26 08:41:02.803  1625  1927 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-26 08:41:02.804  1625  1927 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-26 08:41:02.804  1625  1927 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-26 08:41:02.804  1625  1927 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-26 08:41:02.804  1625  1927 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-26 08:41:02.804  1625  1927 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-26 08:41:02.804  1625  1927 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-26 08:41:03.010   518   923 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-26 08:41:03.010   518   923 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-26 08:41:03.015  1625  2264 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:41:03.015   518   541 I ActivityManager: Broadcast completed: result=0
+12-26 08:41:03.022  1625  2264 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:41:03.053  1445  3111 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 175 [CONTEXT service_id=218 ]
+12-26 08:41:03.056  1445  2348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 175 [CONTEXT service_id=218 ]
+12-26 08:41:03.266  1016  5606 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-26 08:41:03.266  1016  5607 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-26 08:41:03.267  1016  5607 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-26 08:41:03.267  1016  5606 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-26 08:41:03.268   335  5608 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-26 08:41:03.268   335  5608 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 08:41:03.269   335  5608 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.269   335  5608 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.272   335  5609 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-26 08:41:03.272   335  5609 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 08:41:03.275  1016  1016 W DnsResolver: resNetworkResult:android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-26 08:41:03.276  1016  5606 D NetworkMonitor/100: PROBE_DNS www.google.com 9ms FAIL in type ADDRCONFIG android.net.DnsResolver$DnsException: android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-26 08:41:03.276   335  5609 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.276   335  5609 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.276  1016  1016 W DnsResolver: resNetworkResult:android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-26 08:41:03.277  1016  5607 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 10ms FAIL in type ADDRCONFIG android.net.DnsResolver$DnsException: android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-26 08:41:03.278   335  5610 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-26 08:41:03.278   335  5612 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:41:03.278   335  5612 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 08:41:03.278   335  5612 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.278   335  5612 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.278   335  5612 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-26 08:41:03.279  1016  5606 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 Probe failed with exception java.net.UnknownHostException: Unable to resolve host "www.google.com": No address associated with hostname
+12-26 08:41:03.280   335  5611 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-26 08:41:03.280   335  5613 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:41:03.280   335  5613 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 08:41:03.280   335  5613 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.281   335  5613 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.281   335  5613 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-26 08:41:03.281  1016  5607 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.net.UnknownHostException: Unable to resolve host "connectivitycheck.gstatic.com": No address associated with hostname
+12-26 08:41:03.282   335  5614 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-26 08:41:03.282   335  5615 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:41:03.282   335  5615 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 08:41:03.282   335  5615 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.282   335  5615 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.282   335  5615 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-26 08:41:03.283  1016  5605 D NetworkMonitor/100: PROBE_FALLBACK http://play.googleapis.com/generate_204 Probe failed with exception java.net.UnknownHostException: Unable to resolve host "play.googleapis.com": No address associated with hostname
+12-26 08:41:03.283  1016  5605 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=false isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=19ms
+12-26 08:41:03.284   518   778 D ConnectivityService: [100 WIFI] validation failed
+12-26 08:41:03.331  5603  5603 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 08:41:03.336  5603  5603 I AndroidRuntime: Using default boot image
+12-26 08:41:03.336  5603  5603 I AndroidRuntime: Leaving lock profiling enabled
+12-26 08:41:03.338  5603  5603 I app_process: Core platform API reporting enabled, enforcing=false
+12-26 08:41:03.338  5603  5603 I app_process: Using CollectorTypeCC GC.
+12-26 08:41:03.416  5603  5603 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-26 08:41:03.426  5603  5603 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-26 08:41:03.426  5603  5603 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-26 08:41:03.431  5603  5603 W app_process: Unexpected CPU variant for x86: x86_64.
+12-26 08:41:03.431  5603  5603 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-26 08:41:03.433  5603  5603 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+12-26 08:41:03.434  5603  5603 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+12-26 08:41:03.446  5603  5603 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-26 08:41:03.446  5603  5603 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-26 08:41:03.446  5603  5603 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-26 08:41:03.447  5603  5603 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-26 08:41:03.444  5603  5603 W main    : type=1400 audit(0.0:48): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:41:03.450  5603  5603 D UiAutomationConnection: Created on user UserHandle{0}
+12-26 08:41:03.450  5603  5603 I UiAutomation: Initialized for user 0 on display 0
+12-26 08:41:03.450  5603  5603 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-26 08:41:03.451   518   923 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-26 08:41:03.451   518   923 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+12-26 08:41:03.453   518   923 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:41:03.454  1610  3445 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:41:03.444  5603  5603 W main    : type=1400 audit(0.0:49): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:41:03.454  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:03.454  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:03.454  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:03.455  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:03.455  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:03.458  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:03.458  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:03.444  5603  5603 W main    : type=1400 audit(0.0:50): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-26 08:41:03.460  5603  5628 V UiAutomation: Init UiAutomation@abbad4e[id=11, displayId=0, flags=0]
+12-26 08:41:03.462  1677  2256 I A       : NGA disabled due to not being eligible.
+12-26 08:41:03.462  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:03.480   518   518 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-26 08:41:03.481  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:41:03.481   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:41:03.482  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:41:03.493   850   850 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-26 08:41:03.493   335  5629 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+12-26 08:41:03.494   335  5630 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:41:03.494   335  5630 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 08:41:03.494   335  5630 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.494   335  5630 I resolv  : res_nsend: used send_dg 0 terrno: 101
+12-26 08:41:03.494   335  5630 I resolv  : doQuery: rcode=0, ancount=0, return value=-111
+12-26 08:41:03.494  1545  3067 W enyb    : [{0}] Failed to resolve name. status={1}
+12-26 08:41:03.509   518  1886 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:41:03.514  1610  3445 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:41:03.514  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:03.514  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:03.514  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:03.514  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:03.514  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:03.515  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:03.515  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:03.515  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:03.515  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:41:03.516   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:41:03.516  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:41:04.472  5603  5603 W AccessibilityNodeInfoDumper: Fetch time: 7ms
+12-26 08:41:04.473   518  2437 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 08:41:04.473   518  2437 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-26 08:41:04.474  1610  3445 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 08:41:04.474  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:04.474  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:04.474  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:04.475  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:04.475  1610  2037 I AiAiEcho: Predicting[0]: 
+12-26 08:41:04.475  1610  2037 I AiAiEcho: EchoTargets: 
+12-26 08:41:04.475  1610  2037 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 08:41:04.475  1610  2037 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 08:41:04.476  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 08:41:04.481  1610  2037 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 08:41:04.486   850   850 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 08:41:04.490  5603  5603 D AndroidRuntime: Shutting down VM
+12-26 08:41:04.491   518   518 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 08:41:04.503  1677  2193 I A       : NGA disabled due to not being eligible.
+12-26 08:41:05.580  4773  4836 I MPEG4Writer: setStartTimestampUs: 101744127
+12-26 08:41:05.580  4773  4837 I MPEG4Writer: setStartTimestampUs: 101744127
+12-26 08:41:05.580  4773  4836 V MediaWriter: Track event err/info msg:101, trackId:2, type:1000,val:-1011
+12-26 08:41:05.580  4773  4773 D MPEG4Writer: reset()
+12-26 08:41:05.580  4773  4773 D MPEG4Writer: Video track stopping. Stop source
+12-26 08:41:05.580  4773  4773 D MPEG4Writer: Video track source stopping
+12-26 08:41:05.580  4773  4773 D MPEG4Writer: Video track source stopped
+12-26 08:41:05.580  4773  4836 W MPEG4Writer: 0-duration samples found: 1
+12-26 08:41:05.580  4773  4835 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-26 08:41:05.580  4773  4836 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-26 08:41:05.580  4773  4835 I MPEG4Writer: Received total/0-length (101/0) buffers and encoded 101 frames. - Video
+12-26 08:41:05.581  4773  4837 V MediaWriter: Track event err/info msg:101, trackId:3, type:1000,val:-1011
+12-26 08:41:05.581  4773  4837 W MPEG4Writer: 0-duration samples found: 1
+12-26 08:41:05.581  4773  4837 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track stopping. Stop source
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track source stopping
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track source stopped
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track stopping. Stop source
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track source stopping
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track source stopped
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: Duration from tracks range is [0, 75791316] us
+12-26 08:41:05.581  4773  4833 D MPEG4Writer: 0 chunks are written in the last batch
+12-26 08:41:05.581  4773  4773 D MPEG4Writer: WriterThread stopped. Status:0
+12-26 08:41:05.581  4773  4773 I MPEG4Writer: Adjust the moov start time from 101744127 us -> 101744127 us
+12-26 08:41:05.582  4773  4773 I MPEG4Writer: The mp4 file will not be streamable.
+12-26 08:41:05.582  4773  4773 I MPEG4Writer: MOOV atom was written to the file
+12-26 08:41:05.582  4773  4773 D MPEG4Writer: release()
+12-26 08:41:05.582  4773  4773 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:570406 mOffset:568988 mMdatEndOffset:565602 diff:1418
+12-26 08:41:05.584  4773  4773 D MPEG4Writer: final fsync() takes 2 ms, file size 568988
+12-26 08:41:05.585  4773  4773 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-26 08:41:05.585  4773  4773 D MPEG4Writer: Top 5 write durations(microseconds): #1:35 #2:45 #3:51 #4:70 #5:95
+12-26 08:41:05.589  4773  4796 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-26 08:41:05.590   478  4792 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-26 08:41:05.590   478  4792 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-26 08:41:05.590   478  4792 D BufferPoolAccessor2.0: bufferpool2 0x7d0bb1d934d8 : 0(0 size) total buffers - 0(0 size) used buffers - 97/101 (recycle/alloc) - 5/101 (fetch/transfer)
+12-26 08:41:05.591  4773  4773 D MediaCodec: flushMediametrics
+12-26 08:41:05.640   518  2419 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-26 08:41:05.641   518   553 D OomAdjuster: Not killing cached processes
+12-26 08:41:05.641   518  2419 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-26 08:41:05.660   518   541 I ActivityManager: Broadcast completed: result=0
+12-26 08:41:05.668  1625  2264 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:41:05.685  4773  4773 D ScreenRecord: success
+12-26 08:41:05.696  4773  4773 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 08:41:05.698  4773  4773 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 08:41:05.709   478  4792 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7d0bb1d934d8 cached: 0/0M, 0/0% in use; allocs: 101, 96% recycled; transfers: 101, 95% unfetched
+12-26 08:41:06.030     0     0 W binder_debug: 8 callbacks suppressed
+12-26 08:41:06.030     0     0 I binder  : undelivered death notification, 00007efd05215fe0
+12-26 08:41:06.032     0     0 I binder  : send failed reply for transaction 372079 to 399:399
+12-26 08:41:05.741  1625  2264 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:41:05.761  1445  2348 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 178 [CONTEXT service_id=218 ]
+12-26 08:41:05.764  1445  4631 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 178 [CONTEXT service_id=218 ]

@@ -1,0 +1,26 @@
+{
+  "app": "operit-1.12.2",
+  "pkg": "com.ai.assistance.operit",
+  "steps": [
+    "tap onboard:I have read and agree 720,2800",
+    "tap onboard:Next 1280,2816",
+    "swipe scroll-up0",
+    "swipe scroll-up1",
+    "swipe scroll-up2",
+    "swipe scroll-down0",
+    "swipe scroll-down1",
+    "tap bottom-input-fallback 720,2842",
+    "tap nav0: 160,2816",
+    "swipe nav0-scroll",
+    "tap nav1: 1280,2816",
+    "swipe nav1-scroll"
+  ],
+  "apk_bytes": 404265417,
+  "install_rc": 0,
+  "install_out": "Performing Streamed Install\nSuccess\n",
+  "screen": [
+    1440,
+    3040
+  ],
+  "ok": true
+}
