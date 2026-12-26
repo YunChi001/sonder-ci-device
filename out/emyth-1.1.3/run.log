@@ -1,0 +1,28 @@
++ curl -L --fail -o app.apk https://github.com/Xiaoyun0629/emyth/releases/download/latest/Emyth-1.1.3-lock.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 81.3M  100 81.3M    0     0   137M      0 --:--:-- --:--:-- --:--:--  208M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+ error: more than one device/emulator
+error: more than one device/emulator
+adb: connect error for write: more than one device/emulator
+
+ERROR install failed
++ adb shell killall -2 screenrecord
+ error: more than one device/emulator
+
++ adb pull /sdcard/rec.mp4 out/emyth-1.1.3/rec.mp4
+adb: error: failed to get feature set: more than one device/emulator
+ 
++ adb logcat -d -t 300
+ - waiting for device -
+error: more than one device/emulator
+
+{"app": "emyth-1.1.3", "pkg": "dev.emyth.app.lock", "steps": [], "apk_bytes": 85340044, "install_rc": 1, "install_out": "Performing Streamed Install\nerror: more than one device/emulator\nerror: more than one device/emulator\nadb: connect error for write: more than one device/emulator\n", "ok": false, "error": "RuntimeError('install failed')"}
