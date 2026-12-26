@@ -1,0 +1,421 @@
+ 2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:463)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:28:09.548  1831  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-26 08:28:09.549  1831  2429 I NetworkRecognitionRnr: Using pair HTTP connection
+12-26 08:28:09.550  1831  2373 I A       : [Upload] Connected
+12-26 08:28:09.554  1831  1831 W A       : Failed to sync device settings.
+12-26 08:28:09.554  1831  1831 I A       : Retrying to sync device settings.
+12-26 08:28:09.555  1351  1402 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-26 08:28:09.563   487   947 W JobScheduler: Job didn't exist in JobStore: a91c275 #u0a119/-353 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-26 08:28:09.574  1585  1759 I SP.AiAi : Sync for captions_i18n_v0_mandatory succeeded in 12809 ms: {added: [sound_recognition_v1], metadata: false
+12-26 08:28:09.581  1585  1759 I SP.AiAi : GC for 'captions_i18n_v0_mandatory' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-26 08:28:09.581  1585  1759 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-26 08:28:09.582  1585  4174 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_mandatory' version 20210623.
+12-26 08:28:09.582  1585  2168 I AiAiFed : [Now Playing Recognitions FA] *** disabled *** [mode=FEDERATION population=aiai/sense/ambientmusic/]
+12-26 08:28:09.583  1082  4447 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 79 uptime_millis: 79 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:09.591  1585  2168 I TrainerClient: Preparing to schedule training for population:aiai/sense/ambientmusic/ session_name:ambientmusic
+12-26 08:28:09.731  1082  4894 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:09.732  1082  1376 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-26 08:28:09.734  1351  3385 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-26 08:28:09.734  1351  3385 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-26 08:28:09.752  1082  4447 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 60 uptime_millis: 60 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:09.804  1585  1598 I ogle.android.as: Background young concurrent copying GC freed 19297(1026KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 15MB/15MB, paused 49us,18us total 135.412ms
+12-26 08:28:09.841  1082  4894 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:09.904   284   340 I netd    : tetherGetStats() -> {[]} <0.44ms>
+12-26 08:28:09.910   284   340 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+12-26 08:28:09.964   487   520 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-26 08:28:09.964   487   520 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-26 08:28:09.980  1082  2482 E GmsTaskScheduler: sendWakeUpEvent called on SchedulerClientBroadcastStrategy
+12-26 08:28:09.988  1082  4447 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 115 uptime_millis: 115 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:10.038  1585  1598 I ogle.android.as: Background concurrent copying GC freed 14057(2974KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 14MB/29MB, paused 184us,17us total 227.449ms
+12-26 08:28:10.048  1585  1600 E native  : E0000 00:00:1798273690.048874    1600 mmap.cc:233] Error during Unmap / munmap: Invalid argument
+12-26 08:28:10.162  1082  4894 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:10.185  1082  4447 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:10.232   778   833 D EGL_emulation: app_time_stats: avg=3494.96ms min=3494.96ms max=3494.96ms count=1
+12-26 08:28:10.374   487   487 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10104; state: DISABLED
+12-26 08:28:10.374   487   487 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10104; state: DISABLED
+12-26 08:28:10.432  1082  4894 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:10.447  1082  1376 I TapAndPay: Disabling TapAndPay HCE service [CONTEXT service_id=79 ]
+12-26 08:28:10.449  1351  3385 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-26 08:28:10.449  1351  3385 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-26 08:28:10.461  1351  3385 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-26 08:28:10.470   487   947 W JobScheduler: Job didn't exist in JobStore: 119b064 #u0a104/1 com.google.android.configupdater/.MainJobService
+12-26 08:28:10.492  4240  4995 I ConfigUpdater: Update started
+12-26 08:28:10.794  1351  3385 I Pay     : Attempting migration; GP2 not installed. [CONTEXT service_id=198 ]
+12-26 08:28:10.800   487  3573 D ConnectivityService: requestNetwork for uid/pid:1000/487 asUid: 10104 activeRequest: null callbackRequest: 126 [NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:28:10.803   487   721 D ConnectivityService: NetReassign [127 : null → 100] [c 0] [a 1] [i 2]
+12-26 08:28:10.804   487   714 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:28:10.804   487   714 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:28:10.804   487   714 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:28:10.804   487   714 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=127, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10104 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:28:10.835  4240  4995 I ConfigUpdater: Update started
+12-26 08:28:10.843  2017  4997 D DownloadManager: [1] Starting
+12-26 08:28:10.849   487   500 I system_server: Background young concurrent copying GC freed 533783(15MB) AllocSpace objects, 15(300KB) LOS objects, 35% free, 27MB/42MB, paused 65us,44us total 424.202ms
+12-26 08:28:10.860  1351  3385 I Pay     : Attempting migration; GP2 not installed. [CONTEXT service_id=198 ]
+12-26 08:28:10.869  1351  3385 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-26 08:28:10.869  1351  3385 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-26 08:28:10.869  1351  3385 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-26 08:28:10.870  1351  3385 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-26 08:28:10.871  1351  3385 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-26 08:28:10.884  1351  3385 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-26 08:28:10.888  2017  2718 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10077; state: ENABLED
+12-26 08:28:10.896  1351  3385 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-26 08:28:10.899  2017  4997 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:10.900  2017  4997 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:10.904  1082  4894 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 636 uptime_millis: 636 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+12-26 08:28:10.971   284  4999 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10077 0}
+12-26 08:28:10.971   284  5001 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 08:28:10.971   284  5001 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7bc65e524df0
+12-26 08:28:10.971   284  5001 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-26 08:28:10.976   284  5000 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:28:10.976   284  5000 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7bc66e51b690
+12-26 08:28:10.976   284  5000 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-26 08:28:10.977  2017  4998 D DownloadManager: [2] Starting
+12-26 08:28:11.051  1351  1351 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.service.START pkg=com.google.android.gms }
+12-26 08:28:11.069  1082  1482 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:5 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+12-26 08:28:11.069  2017  4997 D TrafficStats: tagSocket(68) with statsTag=0xffffff01, statsUid=10104
+12-26 08:28:11.104   284   340 I netd    : tetherGetStats() -> {[]} <0.36ms>
+12-26 08:28:11.109  2017  4998 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:11.109  2017  4998 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:11.110   284   340 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-26 08:28:11.111  1082  1082 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-26 08:28:11.112  2017  4998 D TrafficStats: tagSocket(74) with statsTag=0xffffff01, statsUid=10104
+12-26 08:28:11.180  1082  4894 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 238 uptime_millis: 238 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+12-26 08:28:11.377  1585  1598 I ogle.android.as: Background young concurrent copying GC freed 32986(1246KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 31MB/31MB, paused 29us,19us total 241.869ms
+12-26 08:28:11.476  2017  4997 D DownloadManager: [1] Finished with status SUCCESS
+12-26 08:28:11.519  2017  4998 D DownloadManager: [2] Finished with status SUCCESS
+12-26 08:28:11.597  1585  1598 I ogle.android.as: Background concurrent copying GC freed 9713(722KB) AllocSpace objects, 0(0B) LOS objects, 41% free, 33MB/57MB, paused 39us,23us total 217.837ms
+12-26 08:28:11.670  2017  5007 D DownloadManager: [3] Starting
+12-26 08:28:11.676  2017  5007 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:11.682  2017  5007 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:11.699  2017  5007 D TrafficStats: tagSocket(73) with statsTag=0xffffff01, statsUid=10104
+12-26 08:28:11.754   487   568 W NativeHelper: Failure copying native libraries [errorCode=-113]
+12-26 08:28:11.758   487   568 D PackageInstallerSession: Marking session 1554171525 as failed: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113
+12-26 08:28:11.788  1351  3629 D TrafficStats: tagSocket(82) with statsTag=0x20001803, statsUid=-1
+12-26 08:28:11.849  2017  5010 D DownloadManager: [4] Starting
+12-26 08:28:11.850   487   568 E PackageInstallerSession: Failed to verify session 1554171525
+12-26 08:28:11.868  2017  5010 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:11.868  2017  5010 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 08:28:11.875  2017  5010 D TrafficStats: tagSocket(78) with statsTag=0xffffff01, statsUid=10104
+12-26 08:28:11.995  1082  3428 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+12-26 08:28:11.996  1082  3428 D BluetoothAdapter: isLeEnabled(): ON
+12-26 08:28:12.000   972   984 D BtGatt.GattService: stopScan() - queue size =2
+12-26 08:28:12.002   972   984 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-26 08:28:12.002   972   984 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+12-26 08:28:12.002   972  1292 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10120]]
+12-26 08:28:12.002   972  1292 D BtGatt.ScanManager: stop gattClientScanNative
+12-26 08:28:12.002   972  1292 I bt_stack: [INFO:le_scanning_manager.cc(154)] Scan in shim layer stopped
+12-26 08:28:12.002   972  1300 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:190 unregister_client: Client unregistered
+12-26 08:28:12.002   972  1300 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:194 unregister_client: Cancelled address rotation alarm
+12-26 08:28:12.003   972  1292 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-26 08:28:12.003   972  1191 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-26 08:28:12.003   972  1191 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-26 08:28:12.003   972  1292 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-26 08:28:12.003   972  1191 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-26 08:28:12.003   972  1191 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-26 08:28:12.003   972  1292 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-26 08:28:12.003   972  1191 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-26 08:28:12.003   972  1191 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-26 08:28:12.003   972  1292 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-26 08:28:12.003   972  1191 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-26 08:28:12.003   972  1191 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-26 08:28:12.003   972  1292 I bt_stack: [INFO:le_scanning_manager.cc(174)] ScanFilterParamSetup in shim layer
+12-26 08:28:12.003   972  1191 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-26 08:28:12.003   972  1191 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-26 08:28:12.003   972  1292 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+12-26 08:28:12.003   972  1292 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+12-26 08:28:12.017   972   984 D BtGatt.GattService: unregisterScanner() - scannerId=2
+12-26 08:28:12.017   972   984 I bt_stack: [INFO:le_scanning_manager.cc(148)] Unregister in shim layer, scanner_id:2
+12-26 08:28:12.018  1082  3428 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+12-26 08:28:12.018  1082  3428 D BluetoothAdapter: isLeEnabled(): ON
+12-26 08:28:12.022   972   984 D BtGatt.GattService: registerScanner() - UUID=19b32f8f-5915-4fd1-9faa-4e7976ba97cd
+12-26 08:28:12.022   972   984 I bt_stack: [INFO:le_scanning_manager.cc(141)] RegisterScanner in shim layer
+12-26 08:28:12.023   972  1191 D BtGatt.GattService: onScannerRegistered() - UUID=19b32f8f-5915-4fd1-9faa-4e7976ba97cd, scannerId=2, status=0
+12-26 08:28:12.023  1082  2482 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-26 08:28:12.029   972   984 D BtGatt.GattService: start scan with filters
+12-26 08:28:12.033   972   984 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null]])
+12-26 08:28:12.037   972   984 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10120]]
+12-26 08:28:12.037   972   984 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-26 08:28:12.037   972   984 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:465 get_profile_interface: get_profile_interface: id = activity_attribution
+12-26 08:28:12.039   972  1292 D BtGatt.ScanManager: handling starting scan
+12-26 08:28:12.087  2017  5007 D DownloadManager: [3] Finished with status SUCCESS
+12-26 08:28:12.170  4240  4995 I ConfigUpdater: Update downloaded, starting installation
+12-26 08:28:12.197  4240  4995 I ConfigUpdater: doneInstall
+12-26 08:28:12.244  2017  2043 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-metadata.txt via provider delete
+12-26 08:28:12.246  1620  1633 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
+12-26 08:28:12.259  1620  1633 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 13ms, 0 inserts 0 updates 0 deletes
+12-26 08:28:12.268  2017  5010 D DownloadManager: [4] Finished with status SUCCESS
+12-26 08:28:12.293  2017  2043 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/08202014-pins.txt via provider delete
+12-26 08:28:12.297  1620  1633 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
+12-26 08:28:12.303  1620  1633 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 6ms, 0 inserts 0 updates 0 deletes
+12-26 08:28:12.308   284   340 I netd    : tetherGetStats() -> {[]} <0.41ms>
+12-26 08:28:12.316   284   340 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+12-26 08:28:12.379   487   947 D OomAdjuster: Not killing cached processes
+12-26 08:28:12.408   487  5018 I ConfigUpdateInstallReceiver: Couldn't find current metadata, assuming first update
+12-26 08:28:12.409  4240  4995 I ConfigUpdater: Update downloaded, starting installation
+12-26 08:28:12.410  4240  4995 I ConfigUpdater: doneInstall
+12-26 08:28:12.410   487  5018 I ConfigUpdateInstallReceiver: Failed to read current content, assuming first update!
+12-26 08:28:12.411   487  5018 I ConfigUpdateInstallReceiver: Found new update, installing...
+12-26 08:28:12.420   487  5018 I ConfigUpdateInstallReceiver: Installation successful
+12-26 08:28:12.426  2017  2043 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt via provider delete
+12-26 08:28:12.434  1620  1633 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
+12-26 08:28:12.442  1620  1633 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 13ms, 0 inserts 0 updates 0 deletes
+12-26 08:28:12.446  2017  2043 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt via provider delete
+12-26 08:28:12.449  1620  1633 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
+12-26 08:28:12.450  1620  1633 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+12-26 08:28:12.478   487  5021 I ConfigUpdateInstallReceiver: Couldn't find current metadata, assuming first update
+12-26 08:28:12.478   487  5021 I ConfigUpdateInstallReceiver: Failed to read current content, assuming first update!
+12-26 08:28:12.478   487  5021 I ConfigUpdateInstallReceiver: Found new update, installing...
+12-26 08:28:12.482   487  5021 I ConfigUpdateInstallReceiver: Installation successful
+12-26 08:28:12.982   778   833 D EGL_emulation: app_time_stats: avg=2749.22ms min=2749.22ms max=2749.22ms count=1
+12-26 08:28:13.215  1831  2664 W A       : [Download] response code: 400
+12-26 08:28:13.471   487   519 W Looper  : Drained
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=0, duration=4383, is_ringtone=0, album_artist=null, resolution=null, orientation=null, artist=pdx, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1725920748, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=1, bitrate=96000, cd_track_number=0, xmp=[], year=null, _data=/product/media/audio/notifications/vega.ogg, _size=29476, album=Unknown, genre=Unknown, is_alarm=0, title=Vega, track=0, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$J8sHyRt4f9G-jpErUkeO-jG4Hmw(Unknown Source:0)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda2.apply(Unknown Source:6)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:935)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$21(MediaProvider.java:4679)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$zUZ633S1gYcQeuZJqLm8-gCBez4(Unknown Source:0)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda51.apply(Unknown Source:13)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:935)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4669)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4651)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5114)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4813)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2485)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5166)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2476)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2230)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:915)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:905)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:811)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:311)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:430)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:393)
+12-26 08:28:13.627  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:382)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:239)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1865)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:28:13.629  1620  2073 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:28:13.981  1620  1732 W MediaProvider: getVolumePath for unknown volume: internal
+12-26 08:28:14.008  1082  1082 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.instantapps.START pkg=com.google.android.gms }
+12-26 08:28:14.274  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.platform.statsd_java_boot) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.275  1082  2354 E bwfc    : Phenotype API error. Event # edax@abff89b3, EventCode: 32 [CONTEXT service_id=51 ]
+12-26 08:28:14.275  1082  2354 E bwfc    : bwdx: 29503
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at bwgv.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:28:14.275  1082  2354 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: operation=SetAppSpecificPropertiesOperationCall, opStatusCode=29503 [CONTEXT service_id=51 ]
+12-26 08:28:14.275  1082  2354 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:28:14.275  1082  2354 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:28:14.287  1082  2347 W bwft    : Succeeded but not registered: com.google.android.gm#com.google.android.gm_Hub [CONTEXT service_id=51 ]
+12-26 08:28:14.289  1082  2859 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.gms.chimera.container.CONTAINER_UPDATED (3184) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 42.152s
+12-26 08:28:14.291  1082  2859 I NewModuleComplete: Received com.google.android.chimera.IntentOperation.NEW_MODULE(com.google.android.gms.chimera.PersistentIntentOperationService,2,true)
+12-26 08:28:14.294  1351  4867 I NewModuleHelper: Received com.google.android.chimera.container.NEW_MODULE_FINALIZE(2/0): com.google.android.gms.chimera.PersistentIntentOperationService,2,true
+--------- beginning of kernel
+12-26 08:28:14.474     0     0 I binder  : 1082:2354 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.486     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 244-0 line 3191
+12-26 08:28:14.300  1082  2347 W bwft    : Succeeded but not registered: com.google.android.libraries.consentverifier#com.google.android.gms [CONTEXT service_id=51 ]
+12-26 08:28:14.445  1082  3451 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.device_performance#com.google.android.youtube) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.446  1082  4450 I bwdg    : No Heterodyne serving version in database [CONTEXT service_id=51 ]
+12-26 08:28:14.455  1082  3451 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
+12-26 08:28:14.458  1082  2354 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
+12-26 08:28:14.497  1082  1091 I .gms.persistent: Compiler allocated 4813KB to compile void bwhy.D(java.util.Set, java.util.List, dmtw, java.lang.String, boolean, dzew, bwhx, java.util.LinkedHashMap, dhlq, boolean, edam)
+12-26 08:28:14.504  1082  3451 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
+12-26 08:28:14.505  1082  3451 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 2411
+12-26 08:28:14.697     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.522  1082  3451 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-26 08:28:14.524  1082  2347 W bwft    : Succeeded but not registered: com.google.android.gms.trustlet_onbody [CONTEXT service_id=51 ]
+12-26 08:28:14.718     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 540-0 line 3191
+12-26 08:28:14.535  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.android.dialer) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.538  3340  3340 I DialerFlags: com.android.dialer.phenotype.Flags.lambda$registerDialerMendelConfigPackage$0:130 phenotype register status: true
+12-26 08:28:14.541  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.android.dialer.directboot#com.google.android.dialer) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.543  3340  3340 I DialerFlags: com.android.dialer.phenotype.Flags.lambda$registerDialerDirectbootMendelConfigPackage$1:142 directboot-aware phenotype register status: true
+12-26 08:28:14.549  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.android.dialershared.directboot#com.google.android.dialer) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.552  3340  3340 I DialerFlags: com.android.dialer.phenotype.Flags.lambda$registerDialerSharedDirectbootMendelConfigPackage$2:156 dialer-shared-directboot-aware phenotype register status: true
+12-26 08:28:14.557  1082  3451 D nativeloader: Configuring classloader-namespace for other apk . target_sdk_version=33, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-26 08:28:14.563   487  1173 D ConnectivityService: requestNetwork for uid/pid:10120/1082 activeRequest: null callbackRequest: 128 [NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:28:14.564   487   721 D ConnectivityService: NetReassign [129 : null → 100] [c 0] [a 0] [i 1]
+12-26 08:28:14.565   487   714 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-26 08:28:14.565   487   714 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-26 08:28:14.565   487   714 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-26 08:28:14.565   487   714 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 10120 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-26 08:28:14.566   487   721 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-26 08:28:14.573  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, gmail_android.user#com.google.android.gm) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.573  3340  3410 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 08:28:14.573  3340  3410 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 08:28:14.769     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 444-0 line 3191
+12-26 08:28:14.576  1082  3451 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-26 08:28:14.774     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.580  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, gmail_android.device#com.google.android.gm) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.786     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.598  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gm#com.google.android.gm_Hub) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.799     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.611   284  5033 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10120 0}
+12-26 08:28:14.611   284  5034 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:28:14.614   284  5035 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 08:28:14.615   284  5035 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7bc65e521170
+12-26 08:28:14.615   284  5035 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-26 08:28:14.619  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.apps.dynamite.device#com.google.android.gm) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.626   284  5034 I resolv  : res_nsend: used send_dg 260 terrno: 0
+12-26 08:28:14.626   284  5034 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-26 08:28:14.631  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.634  3502  3502 I ProvidersCache: Updating roots due to change on user 0at content://com.android.externalstorage.documents/
+12-26 08:28:14.819     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.635  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.642  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.apps.dynamite.user#com.google.android.gm) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.646  3502  5039 I ProvidersCache: Provider returned no roots. Possibly naughty: com.google.android.apps.docs.storage
+12-26 08:28:14.650  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.845     0     0 I binder  : 1082:2347 transaction failed 29189/-22, size 168-0 line 3191
+12-26 08:28:14.652  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.654  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.656  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.657  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.android.libraries.communications.conference.device#com.google.android.gm) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.657  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.659  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.660  1082  5031 D TrafficStats: tagSocket(257) with statsTag=0x1203, statsUid=10120
+12-26 08:28:14.663  1082  2347 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(8, com.google.android.libraries.communications.conference.user#com.google.android.gm) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:28:14.666  1082  2347 W bwft    : Succeeded but not registered: com.google.android.gms.appintegrity [CONTEXT service_id=51 ]
+12-26 08:28:14.678  1082  2347 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
+12-26 08:28:14.759  1620  2073 I MediaProvider: Scanned internal due to REASON_MOUNTED, found 227 items in 43552ms, 223 inserts 4 updates 0 deletes
+12-26 08:28:14.763   487  2844 D CompatibilityChangeReporter: Compat change id reported: 182734110; UID 1000; state: ENABLED
+12-26 08:28:14.766  1620  2073 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/ringtones/Ring_Synth_04.ogg)
+12-26 08:28:14.766  1620  2073 I MediaProvider: Open with lower FS for /product/media/audio/ringtones/Ring_Synth_04.ogg. Uid: 10162
+12-26 08:28:14.770  1620  2073 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/notifications/pixiedust.ogg)
+12-26 08:28:14.770  1620  2073 I MediaProvider: Open with lower FS for /product/media/audio/notifications/pixiedust.ogg. Uid: 10162
+12-26 08:28:14.774  1620  2073 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-26 08:28:14.774  1620  2073 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10162
+12-26 08:28:14.780  1620  2073 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 08:28:14.781  1620  2073 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 08:28:14.788  1620  1732 E StorageManager: Failed to set extended attributes for /storage/emulated/0/Android to set project id.: Operation not permitted
+12-26 08:28:14.788  1620  1732 W MediaProvider: Failed to update quota type for /storage/emulated/0/Android
+12-26 08:28:14.788  1620  1732 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:851)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:826)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider$4.lambda$onInsert$0(MediaProvider.java:880)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider$4.$r8$lambda$DnIEye5Sx8fODP4Bt_qvKpm3U-Q(Unknown Source:0)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda0.run(Unknown Source:6)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at android.os.Looper.loop(Looper.java:288)
+12-26 08:28:14.788  1620  1732 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-26 08:28:14.788  1620  1732 E StorageManager: Failed to set extended attributes for /storage/emulated/0/Android/media to set project id.: Operation not permitted
+12-26 08:28:14.789  1620  1732 W MediaProvider: Failed to update quota type for /storage/emulated/0/Android/media
+12-26 08:28:14.789  1620  1732 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2618)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:851)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:826)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(Unknown Source:0)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider$4.lambda$onInsert$0(MediaProvider.java:880)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider$4.$r8$lambda$DnIEye5Sx8fODP4Bt_qvKpm3U-Q(Unknown Source:0)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at com.android.providers.media.MediaProvider$4$$ExternalSyntheticLambda0.run(Unknown Source:6)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at android.os.Looper.loop(Looper.java:288)
+12-26 08:28:14.789  1620  1732 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-26 08:28:14.792  1620  2073 I MediaProvider: Scanned external_primary due to REASON_MOUNTED, found 15 items in 15ms, 2 inserts 0 updates 0 deletes
+12-26 08:28:14.793  1620  2073 I MediaProvider: End Intent { act=com.android.providers.media.action.SCAN_VOLUME (has extras) }
+12-26 08:28:14.794  1620  2073 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///... flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-26 08:28:14.794  1620  2073 I MediaProvider: Volume MediaVolume name: [external_primary] id: [emulated;0] user: [UserHandle{0}] path: [/storage/emulated/0] externallyManaged: [false] mPublicVolume: [false] already attached
+12-26 08:28:14.794  1620  2073 I MediaProvider: End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///... flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-26 08:28:14.794  1620  2073 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///... flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-26 08:28:14.794  1620  2073 I MediaProvider: Volume MediaVolume name: [external_primary] id: [emulated;0] user: [UserHandle{0}] path: [/storage/emulated/0] externallyManaged: [false] mPublicVolume: [false] already attached
+12-26 08:28:14.794  1620  2073 I MediaProvider: End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///... flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-26 08:28:14.799  1082  4441 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+12-26 08:28:14.805  1082  2463 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+12-26 08:28:14.950  1585  3214 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded 38498810 bytes from https://storage.googleapis.com/captions/aiai-en-US-v3003.zip.
+12-26 08:28:14.951  1585  1982 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 22430 ms. elapsed since start
+12-26 08:28:14.953  1585  1982 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:asr_en-US_v3003, succeeded, size: 38498810
+12-26 08:28:14.969  1585  1982 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-26 08:28:14.983  1585  1982 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-26 08:28:14.983  1585  1585 I SP.AiAi : ====> Starting job {m:b:u:l, bg}
+12-26 08:28:14.988  1585  1982 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 2 scheduled, 2 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-21080420 * {W:b:I:l, bg}
+12-26 08:28:15.129  1585  1982 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-26 08:28:15.137  1585  1982 I SP.AiAi : Scheduling: job start ({m:b:u:l, bg}), 1 started, 0 paused, 1 scheduled, 2 pending: manifests:webref-2-en-us-19071200 @ * {m:b:u:l, bg}, manifests:spelling_correction-21080420 * {W:b:I:l, bg}
+12-26 08:28:15.137  1585  1982 I SP.AiAi : Requesting download of URL https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip to webref-2-en-us-19071200.zip.fetched (constraints: m:b:u:l)

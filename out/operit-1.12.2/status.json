@@ -1,0 +1,10 @@
+{
+  "app": "operit-1.12.2",
+  "pkg": "com.ai.assistance.operit",
+  "steps": [],
+  "apk_bytes": 404265417,
+  "install_rc": 1,
+  "install_out": "Performing Streamed Install\nadb: failed to install app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]\n",
+  "ok": false,
+  "error": "RuntimeError('install failed')"
+}
