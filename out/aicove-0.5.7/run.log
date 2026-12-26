@@ -1,0 +1,44 @@
++ curl -L --fail -o app.apk https://github.com/kuobibulaien/AIcove/releases/download/v0.5.7/AIcove-0.5.7-android.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+ 86 38.3M   86 33.1M    0     0  30.0M      0  0:00:01  0:00:01 --:--:-- 30.0M
+100 38.3M  100 38.3M    0     0  33.9M      0  0:00:01  0:00:01 --:--:--  207M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+ adb: failed to install app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+ERROR install failed
++ adb shell killall -2 screenrecord
+ killall: screenrecord: No such process
+
++ adb pull /sdcard/rec.mp4 out/aicove-0.5.7/rec.mp4
+adb: error: failed to stat remote object '/sdcard/rec.mp4': No such file or directory
+ 
++ adb logcat -d -t 300
+ector: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.268   484   515 E system_server: No package ID 7f found for ID 0x7f0805a7.
+12-26 08:27:23.268   484   515 E system_server: No package ID 7f found for ID 0x7f150421.
+12-26 08:27:23.271  3005  4121 I BugleRcsEngine: [108] bgvy.c: do not delay first event
+12-26 08:27:23.271  3005  3134 I Bugle   : Upgrading shared prefs from -1 to 2
+12-26 08:27:23.291  3005  3186 I Bugle   : BugleStartup: Initializing RCS availability...
+12-26 08:27:23.291  3005  4121 I BugleRcsEngine: [108] bgvu.o: (Sim): Processing an intent
+12-26 08:27:23.291  3005  3135 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.libraries.consentverifier#com.google.android.apps.messaging, using defaults.
+12-26 08:27:23.291  3005  4121 I BugleRcsEngine: [108] bgvu.R: (Sim): SIM state ABSENT
+12-26 08:27:23.291  3005  4121 I BugleRcsEngine: [108] bgvu.I: (Sim): Broadcasting Intent { act=com.google.android.ims.SIM_ABSENT }
+12-26 08:27:23.297  3005  3005 I Bugle   : SimChangeReceiver: action: com.google.android.ims.SIM_ABSENT
+12-26 08:27:23.298  3005  3186 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: NO_HINT
+12-26 08:27:23.298  3005  3186 I BugleRcs: RcsAvailabilityUpdaterRemote: postUpdateRcsAvailability, hint: NO_HINT
+12-26 08:27:23.298  3005  3186 I Bugle   : BugleStartup: Done with RCS availability.
+12-26 08:27:23.298  3005  3186 I Bugle   : BugleStartup: Done initializing with enabled individual init failures.
+12-26 08:27:23.298  3005  3170 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailability, hint: NO_HINT
+12-26 08:27:23.303  3005  3190 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -1
+ 
+{"app": "aicove-0.5.7", "pkg": "com.example.aicove_flutter", "steps": [], "apk_bytes": 40178808, "install_rc": 1, "install_out": "Performing Streamed Install\nadb: failed to install app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]\n", "ok": false, "error": "RuntimeError('install failed')"}

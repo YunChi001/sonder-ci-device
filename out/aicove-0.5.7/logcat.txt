@@ -1,0 +1,552 @@
+ com.google.firebase.iid.Registrar.lambda$getComponents$0(PG:9)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgkk.a(Unknown Source:0)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cggm.a(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cghb.a(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgge.b(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgge.c(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cghk.d(PG:3)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at com.google.firebase.iid.Registrar.lambda$getComponents$1(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgkl.a(Unknown Source:0)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cggm.a(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cghb.a(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgge.b(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgge.c(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cghk.d(PG:3)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at com.google.firebase.messaging.FirebaseMessagingRegistrar.lambda$getComponents$0(PG:3)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgng.a(Unknown Source:0)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cggm.a(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cghb.a(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cggr.e(PG:4)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgdm.h(PG:16)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cgdm.j(PG:29)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at uwo.e(PG:144)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at uwo.b(PG:219)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at uwo.e(PG:145)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at uwo.b(PG:219)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at uwo.e(PG:146)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at uwo.b(PG:219)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at asrv.call(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.478  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.479  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.awaitLoadedLocked(SharedPreferencesImpl.java:275)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.getAll(SharedPreferencesImpl.java:291)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgks.d(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgks.<init>(PG:7)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.<init>(PG:4)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at com.google.firebase.iid.Registrar.lambda$getComponents$0(PG:9)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgkk.a(Unknown Source:0)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cggm.a(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cghb.a(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgge.b(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgge.c(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cghk.d(PG:3)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at com.google.firebase.iid.Registrar.lambda$getComponents$1(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgkl.a(Unknown Source:0)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cggm.a(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cghb.a(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgge.b(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgge.c(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cghk.d(PG:3)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at com.google.firebase.messaging.FirebaseMessagingRegistrar.lambda$getComponents$0(PG:3)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgng.a(Unknown Source:0)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cggm.a(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cghb.a(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cggr.e(PG:4)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgdm.h(PG:16)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cgdm.j(PG:29)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at uwo.e(PG:144)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at uwo.b(PG:219)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cldz.b(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at uwo.e(PG:145)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at uwo.b(PG:219)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at uwo.e(PG:146)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at uwo.b(PG:219)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at asrv.call(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.479  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.490  3005  3005 I RcsClientLib: shouldUseCarrierServicesJibeService: true, CarrierServices rcs service found: true
+12-26 08:27:22.502  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.ActivityThread$AndroidOs.access(ActivityThread.java:7801)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at java.io.UnixFileSystem.checkAccess(UnixFileSystem.java:281)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at java.io.File.exists(File.java:813)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:738)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.502  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.507   484   823 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10138; state: DISABLED
+12-26 08:27:22.508   484   823 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10138; state: DISABLED
+12-26 08:27:22.508  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:269)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7810)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:236)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:186)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.createFileOutputStream(SharedPreferencesImpl.java:702)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:793)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.508  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.509  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskWriteViolation
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onWriteToDisk(StrictMode.java:1614)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:272)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7810)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:236)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:186)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.createFileOutputStream(SharedPreferencesImpl.java:702)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:793)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.509  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:194)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:261)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:563)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:236)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:186)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.createFileOutputStream(SharedPreferencesImpl.java:702)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:793)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.509  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskWriteViolation
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onWriteToDisk(StrictMode.java:1614)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:447)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.io.FileOutputStream.write(FileOutputStream.java:401)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.android.internal.util.FastXmlSerializer.flushBytes(FastXmlSerializer.java:253)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.android.internal.util.FastXmlSerializer.flush(FastXmlSerializer.java:274)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.android.internal.util.FastXmlSerializer.endDocument(FastXmlSerializer.java:219)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.android.internal.util.XmlSerializerWrapper.endDocument(XmlSerializerWrapper.java:68)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.android.internal.util.XmlUtils.writeMapXml(XmlUtils.java:408)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:803)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.509  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.533  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskWriteViolation
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onWriteToDisk(StrictMode.java:1614)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:81)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.system.Os.chmod(Os.java:119)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.os.FileUtils.setPermissions(FileUtils.java:168)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.ContextImpl.setFilePermissionsFromMode(ContextImpl.java:3326)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:812)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.533  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskReadViolation
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1658)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.ActivityThread$AndroidOs.stat(ActivityThread.java:7824)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.system.Os.stat(Os.java:904)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:819)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.533  3005  3210 D StrictMode: StrictMode policy violation: android.os.strictmode.DiskWriteViolation
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.os.StrictMode$AndroidBlockGuardPolicy.onWriteToDisk(StrictMode.java:1614)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at libcore.io.BlockGuardOs.remove(BlockGuardOs.java:365)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at libcore.io.ForwardingOs.remove(ForwardingOs.java:673)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.ActivityThread$AndroidOs.remove(ActivityThread.java:7842)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.io.UnixFileSystem.delete(UnixFileSystem.java:331)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.io.File.delete(File.java:1035)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.writeToFile(SharedPreferencesImpl.java:833)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$mwriteToFile(Unknown Source:0)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$2.run(SharedPreferencesImpl.java:672)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.enqueueDiskWrite(SharedPreferencesImpl.java:691)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl.-$$Nest$menqueueDiskWrite(Unknown Source:0)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at android.app.SharedPreferencesImpl$EditorImpl.commit(SharedPreferencesImpl.java:604)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cgks.f(PG:11)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at com.google.firebase.iid.FirebaseInstanceId.e(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at asrv.call(PG:3)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bzat.a(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at byyd.a(PG:3)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cebx.a(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at ceav.run(PG:4)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at cebz.run(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bkac.run(PG:1)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bjzl.run(PG:2)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:22.533  3005  3210 D StrictMode: 	at bkam.run(PG:5)
+12-26 08:27:22.541   484  2406 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:22.541   484  2406 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:22.553   484  2406 D WifiNl80211Manager: Scan result ready event
+12-26 08:27:22.553   484  2406 D WifiNative: Scan result ready event
+12-26 08:27:22.587  2912  2912 I CarrierServices: [2] gch.onBind: JibeService: onBind in state STARTED, intent action = com.google.android.ims.rcsservice.signup.ISignup
+12-26 08:27:22.589  3005  3132 I RcsClientLib: com.google.android.rcs.client.signup.SignupService connected
+12-26 08:27:22.594   762   846 D EGL_emulation: app_time_stats: avg=817.54ms min=375.72ms max=1259.37ms count=2
+12-26 08:27:22.595  2912  2931 I CarrierServices: [36] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-26 08:27:22.601  3005  3126 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -1
+12-26 08:27:22.601  3005  3126 I Bugle   : CountryCodeDetector: updateMainDeviceCountry from system locale as fallback. detected country: US
+12-26 08:27:22.623  1053  3572 W NearbyMessages: Runnable[onTrimMemory] was delayed for 00:03.551 [CONTEXT service_id=62 ]
+12-26 08:27:22.729  2912  2931 I CarrierServices: [36] fjp.y: Bugle is default SMS app: true
+12-26 08:27:22.732  3005  3132 D MddListenableWorkerFactory: createWorker for class: com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+12-26 08:27:22.741  2912  2931 I CarrierServices: [36] fhf.b: Bugle has minimum required RCS permissions: true
+12-26 08:27:22.747   484  1563 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10138; state: ENABLED
+12-26 08:27:22.753   284  4097 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10110 0}
+12-26 08:27:22.759  2912  2931 I CarrierServices: [36] fjp.x: Rcs is enabled from user settings: true
+12-26 08:27:22.759   284  4099 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 08:27:22.759   284  4099 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x702a62b9ad70
+12-26 08:27:22.759   284  4099 I resolv  : doQuery: rcode=0, ancount=8, return value=182
+12-26 08:27:22.759  3118  4091 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10138; state: ENABLED
+12-26 08:27:22.760   284  4098 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 08:27:22.760  3005  3137 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=ef7aca64-8e4e-4ab3-89f5-250d209f7e1c, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.google.android.apps.messaging.shared.telephony.impl.copyoftelephony.TelephonyOrphanedAttachmentsCollectorTikTokWorkItem } ]
+12-26 08:27:22.760   284  4098 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x702a72b9bd50
+12-26 08:27:22.760   284  4098 I resolv  : doQuery: rcode=0, ancount=8, return value=278
+12-26 08:27:22.765  3005  4093 D TrafficStats: tagSocket(6) with statsTag=0x8001, statsUid=-1
+12-26 08:27:22.769  2457  2469 I .android.as.oss: Background concurrent copying GC freed 77255(7808KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2917KB/5835KB, paused 92.131ms,8us total 373.132ms
+12-26 08:27:22.791   484  3974 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:22.791   484  3974 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:22.803   484  3974 D ConnectivityService: requestNetwork for uid/pid:1000/484 asUid: 10138 activeRequest: null callbackRequest: 116 [NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:27:22.803   484   707 D ConnectivityService: NetReassign [117 : null → 100] [c 0] [a 0] [i 1]
+12-26 08:27:22.804   484   700 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:22.804   484   700 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:22.804   484   700 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:22.804   484   700 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=117, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 08:27:22.811   484  2406 D ConnectivityService: requestNetwork for uid/pid:10138/3118 activeRequest: null callbackRequest: 118 [NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 08:27:22.813   484   700 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-26 08:27:22.813   484   700 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-26 08:27:22.813   484   700 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-26 08:27:22.813   484   707 D ConnectivityService: NetReassign [119 : null → 100] [c 0] [a 0] [i 1]
+12-26 08:27:22.813   484   700 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=119, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10138 RequestorUid: 10138 RequestorPkg: com.google.android.apps.photos UnderlyingNetworks: Null] ]
+12-26 08:27:22.818  2412  2422 W .apps.wallpaper: Suspending all threads took: 22.963ms
+12-26 08:27:22.824  2412  2422 W .apps.wallpaper: Cleared Reference was only reachable from finalizer (only reported once)
+12-26 08:27:22.828  2912  2931 I CarrierServices: [36] fhf.b: Config state is not ACCEPTED, provisioning still in progress
+12-26 08:27:22.831  2912  2931 I CarrierServices: [36] fhf.b: RcsAvailabilityManager: Rcs Availability still DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+12-26 08:27:22.832  3005  3170 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailabilityPostProcess, Get Updated RcsAvailability, RcsAvailability: DISABLED_SIM_ABSENT, SimId: redacted-pii[0-chars]
+12-26 08:27:22.833  3005  3005 I RcsClientLib: Disconnecting SignupService
+12-26 08:27:22.833  3005  3190 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled due to SIM absent, lastAvailability is null, simId hash = 2526868625273186598, isPev3Enabled = false
+12-26 08:27:22.837  1053  1381 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.libraries.consentverifier#com.google.android.apps.docs) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-26 08:27:22.846  2412  2422 I .apps.wallpaper: Background young concurrent copying GC freed 124773(2780KB) AllocSpace objects, 2(96KB) LOS objects, 17% free, 7397KB/9011KB, paused 26us,23.019ms total 199.087ms
+12-26 08:27:22.881   284   284 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-26 08:27:22.888  3005  3210 W BugleUsageStatistics: InstallReferrerFetcher: Bad response code: 2
+12-26 08:27:22.923   284   284 I netd    : tetherGetStats() -> {[]} <0.32ms>
+12-26 08:27:22.924  2912  2931 I CarrierServices: [36] fjp.f: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
+12-26 08:27:22.925   284   284 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-26 08:27:22.934  3005  3153 W BugleUsageStatistics: UptimeTracker: Unable to retrieve SIM operator information for metrics!
+12-26 08:27:22.948   484  2381 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10152; state: DISABLED
+12-26 08:27:22.948   484  2381 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10152; state: DISABLED
+12-26 08:27:22.964  2412  2412 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10152; state: ENABLED
+12-26 08:27:22.965   983  1374 D MmsSmsProvider: getSingleAddressId: insert new canonical_address for xxxxxx, _id=1
+12-26 08:27:22.970  2412  2750 D ThemeSanitizerReceiver: No config existed, skipping theme sanitizer
+12-26 08:27:22.973   983  1374 D MmsSmsProvider: getThreadId: create new thread_id for recipients xxxxxxxx
+12-26 08:27:23.008   983  1374 D MmsSmsProvider: insertThread: created new thread_id 1 for recipientIds xxxxxxx
+12-26 08:27:23.063  3005  4086 E FirebaseInstanceId: Topic sync or token retrieval failed on hard failure exceptions: AUTHENTICATION_FAILED. Won't retry the operation.
+12-26 08:27:23.083   484  2382 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:23.083   484  2382 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:23.084   484  2382 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 08:27:23.084   484  2382 D PackageManager: Clear ephemeral installer activity
+12-26 08:27:23.122  1053  1381 E bwfc    : Phenotype API error. Event # edax@56e71dc9, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 08:27:23.122  1053  1381 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.dialershared.directboot#com.google.android.dialer(change count changed - expected 1  but was 0)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.122  1053  1381 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.131  3005  3126 I BugleDataModel: ExpireWapPushSiMessageAction: no WAP Push SI messages. (empty)
+12-26 08:27:23.136  3005  3186 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=bd0091c0-cd21-42b8-b2b7-da6517df42d4, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim, expire_wap_push_si_message- } ]
+12-26 08:27:23.153  1053  3318 W SystemServiceRegistry: No service published for: contexthub
+12-26 08:27:23.169  1053  1381 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-26 08:27:23.169  1053  1381 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.dialershared.directboot#com.google.android.dialer(change count changed - expected 1  but was 0), resolution=null}]
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.169  1053  1381 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.170   484   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.suggestion.SuggestionAppWidgetProvider} won't be persisted.
+12-26 08:27:23.170   484   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.widget.CakemixAppWidgetProvider} won't be persisted.
+12-26 08:27:23.170   484   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider} won't be persisted.
+12-26 08:27:23.170   484   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.calendar/com.google.android.calendar.widgetmonth.MonthViewWidgetProvider} won't be persisted.
+12-26 08:27:23.170   484   515 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryAppWidgetProvider} won't be persisted.
+12-26 08:27:23.192  1053  3115 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-26 08:27:23.192  1053  3115 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:714)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at bzxd.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:463)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7810)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-26 08:27:23.192  1053  3115 I SemanticLocation: 	... 22 more
+12-26 08:27:23.194  1053  3115 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+12-26 08:27:23.194  1053  3115 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:714)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:245)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:463)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7810)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-26 08:27:23.194  1053  3115 I SemanticLocation: 	... 22 more
+12-26 08:27:23.219  1053  1381 W bwft    : Succeeded but not registered: com.google.android.gms.tron.metrics [CONTEXT service_id=51 ]
+12-26 08:27:23.221  1053  1381 E bwfc    : Phenotype API error. Event # edax@3fd7eb65, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 08:27:23.221  1053  1381 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.dialershared.directboot#com.google.android.dialer(change count changed - expected 1  but was 0)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.221  1053  1381 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-26 08:27:23.221  1053  1381 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.dialershared.directboot#com.google.android.dialer(change count changed - expected 1  but was 0), resolution=null}]
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 08:27:23.221  1053  1381 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.223   484   515 E system_server: No package ID 7f found for ID 0x7f0802b0.
+12-26 08:27:23.224   484   515 E system_server: No package ID 7f found for ID 0x7f150a40.
+12-26 08:27:23.224   484   515 E system_server: No package ID 7f found for ID 0x7f150a40.
+12-26 08:27:23.224   484   515 E system_server: No package ID 7f found for ID 0x7f150a3f.
+12-26 08:27:23.231  1314  2855 I Icing   : Indexing done com.google.android.gms-apps
+12-26 08:27:23.235  3005  3186 I Bugle   : BugleStartup: Registering SIM change receiver...
+12-26 08:27:23.235  3005  3186 I Bugle   : BugleStartup: Updating app config...
+12-26 08:27:23.238   484  2055 E AppOps  : Bad call made by uid 10119. Package "com.google.android.gms" does not belong to uid 10119.
+12-26 08:27:23.242  3005  3186 I Bugle   : BugleStartup: Done with SIM change receiver & app config.
+12-26 08:27:23.242  3005  3186 I Bugle   : BugleStartup: Handling shared prefs upgrade & Load MMS Configuration...
+12-26 08:27:23.242   484   500 E AppOps  : Bad call made by uid 10119. Package "com.google.android.gms" does not belong to uid 10119.
+12-26 08:27:23.243   484  1563 E AppOps  : Bad call made by uid 10119. Package "com.google.android.gms" does not belong to uid 10119.
+12-26 08:27:23.247  3005  4119 W AssistantConfig: appIntegrationDataInBase64 is null
+12-26 08:27:23.248  3005  4119 E AssistantConnector: Couldn't read whether gRPC is supported from public value
+12-26 08:27:23.248  3005  4119 E AssistantConnector: java.lang.IllegalStateException: Failed to query AGSA value. This is most likely caused by a Google signature check failure. Please make sure both of the AGSA app and the client app are either release or dev builds.
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at bhtw.call(PG:17)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at byyi.call(PG:3)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at ceby.a(PG:1)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at ceav.run(PG:4)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at cebz.run(PG:1)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 08:27:23.248  3005  4119 E AssistantConnector: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 08:27:23.268   484   515 E system_server: No package ID 7f found for ID 0x7f0805a7.
+12-26 08:27:23.268   484   515 E system_server: No package ID 7f found for ID 0x7f150421.
+12-26 08:27:23.271  3005  4121 I BugleRcsEngine: [108] bgvy.c: do not delay first event
+12-26 08:27:23.271  3005  3134 I Bugle   : Upgrading shared prefs from -1 to 2
+12-26 08:27:23.291  3005  3186 I Bugle   : BugleStartup: Initializing RCS availability...
+12-26 08:27:23.291  3005  4121 I BugleRcsEngine: [108] bgvu.o: (Sim): Processing an intent
+12-26 08:27:23.291  3005  3135 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.libraries.consentverifier#com.google.android.apps.messaging, using defaults.
+12-26 08:27:23.291  3005  4121 I BugleRcsEngine: [108] bgvu.R: (Sim): SIM state ABSENT
+12-26 08:27:23.291  3005  4121 I BugleRcsEngine: [108] bgvu.I: (Sim): Broadcasting Intent { act=com.google.android.ims.SIM_ABSENT }
+12-26 08:27:23.297  3005  3005 I Bugle   : SimChangeReceiver: action: com.google.android.ims.SIM_ABSENT
+12-26 08:27:23.298  3005  3186 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: NO_HINT
+12-26 08:27:23.298  3005  3186 I BugleRcs: RcsAvailabilityUpdaterRemote: postUpdateRcsAvailability, hint: NO_HINT
+12-26 08:27:23.298  3005  3186 I Bugle   : BugleStartup: Done with RCS availability.
+12-26 08:27:23.298  3005  3186 I Bugle   : BugleStartup: Done initializing with enabled individual init failures.
+12-26 08:27:23.298  3005  3170 I BugleRcs: RcsAvailabilityUpdaterRemote: updateRcsAvailability, hint: NO_HINT
+12-26 08:27:23.303  3005  3190 W Bugle   : SubscriptionMetadataUtils get: invalid subId = -1
