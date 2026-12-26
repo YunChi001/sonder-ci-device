@@ -1,0 +1,455 @@
++ curl -L --fail -o app.apk https://github.com/kuobibulaien/AIcove/releases/download/v0.5.7/AIcove-0.5.7-android.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+  1 38.3M    1  764k    0     0  1484k      0  0:00:26 --:--:--  0:00:26 1484k
+100 38.3M  100 38.3M    0     0  36.3M      0  0:00:01  0:00:01 --:--:-- 69.7M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+Success
+ 
++ adb shell wm size
+Physical size: 1080x1920
+ 
++ adb shell pm grant com.example.aicove_flutter android.permission.POST_NOTIFICATIONS
+ 
+Exception occurred while executing 'grant':
+java.lang.IllegalArgumentException: Unknown permission: android.permission.POST_NOTIFICATIONS
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermissionInternal(PermissionManagerService.java:1451)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:1410)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2287)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:249)
+	at android.os.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:98)
+	at android.os.ShellCommand.exec(ShellCommand.java:44)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:21646)
+	at android.os.Binder.shellCommand(Binder.java:929)
+	at android.os.Binder.onTransact(Binder.java:813)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4603)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:4305)
+	at android.os.Binder.execTransactInternal(Binder.java:1159)
+	at android.os.Binder.execTransact(Binder.java:1123)
+
++ adb shell pm grant com.example.aicove_flutter android.permission.RECORD_AUDIO
+ 
++ adb shell pm grant com.example.aicove_flutter android.permission.CAMERA
+ 
++ adb shell setprop debug.hwui.renderer skiagl
+ 
++ adb shell setprop debug.egl.hw 0
+ 
++ adb shell cmd package resolve-activity --brief com.example.aicove_flutter
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.example.aicove_flutter/.MainActivity
+ 
++ adb shell cmd package resolve-activity --brief com.example.aicove_flutter
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+com.example.aicove_flutter/.MainActivity
+ 
++ adb shell am start -n com.example.aicove_flutter/.MainActivity
+Starting: Intent { cmp=com.example.aicove_flutter/.MainActivity }
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/01-launch.png
+ 
++ adb pull /sdcard/01-launch.png out/aicove-0.5.7/01-launch.png
+/sdcard/01-launch.png: 1 file pulled. 11.2 MB/s (528416 bytes in 0.045s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/01-launch.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.086s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard1.png
+ 
++ adb pull /sdcard/02-onboard1.png out/aicove-0.5.7/02-onboard1.png
+/sdcard/02-onboard1.png: 1 file pulled. 11.2 MB/s (528416 bytes in 0.045s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard1.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.084s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard2.png
+ 
++ adb pull /sdcard/02-onboard2.png out/aicove-0.5.7/02-onboard2.png
+/sdcard/02-onboard2.png: 1 file pulled. 5.9 MB/s (528416 bytes in 0.086s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard2.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.083s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard3.png
+ 
++ adb pull /sdcard/02-onboard3.png out/aicove-0.5.7/02-onboard3.png
+/sdcard/02-onboard3.png: 1 file pulled. 4.0 MB/s (528416 bytes in 0.126s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard3.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.083s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard4.png
+ 
++ adb pull /sdcard/02-onboard4.png out/aicove-0.5.7/02-onboard4.png
+/sdcard/02-onboard4.png: 1 file pulled. 5.9 MB/s (528416 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard4.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (9297 bytes in 0.043s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard5.png
+ 
++ adb pull /sdcard/02-onboard5.png out/aicove-0.5.7/02-onboard5.png
+/sdcard/02-onboard5.png: 1 file pulled. 6.0 MB/s (528416 bytes in 0.084s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard5.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.084s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard6.png
+ 
++ adb pull /sdcard/02-onboard6.png out/aicove-0.5.7/02-onboard6.png
+/sdcard/02-onboard6.png: 1 file pulled. 11.2 MB/s (528416 bytes in 0.045s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard6.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (9297 bytes in 0.043s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard7.png
+ 
++ adb pull /sdcard/02-onboard7.png out/aicove-0.5.7/02-onboard7.png
+/sdcard/02-onboard7.png: 1 file pulled. 5.9 MB/s (528416 bytes in 0.086s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard7.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (9297 bytes in 0.043s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard8.png
+ 
++ adb pull /sdcard/02-onboard8.png out/aicove-0.5.7/02-onboard8.png
+/sdcard/02-onboard8.png: 1 file pulled. 5.8 MB/s (528416 bytes in 0.087s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard8.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (9297 bytes in 0.043s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard9.png
+ 
++ adb pull /sdcard/02-onboard9.png out/aicove-0.5.7/02-onboard9.png
+/sdcard/02-onboard9.png: 1 file pulled. 5.8 MB/s (528767 bytes in 0.087s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard9.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.084s)
+ 
+TAP bottom-right-arrow 961,1776
++ adb shell input tap 961 1776
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard10.png
+ 
++ adb pull /sdcard/02-onboard10.png out/aicove-0.5.7/02-onboard10.png
+/sdcard/02-onboard10.png: 1 file pulled. 5.9 MB/s (528767 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/02-onboard10.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.084s)
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/03-home.png
+ 
++ adb pull /sdcard/03-home.png out/aicove-0.5.7/03-home.png
+/sdcard/03-home.png: 1 file pulled. 5.9 MB/s (528767 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/03-home.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9297 bytes in 0.084s)
+ 
+SWIPE scroll-up0
++ adb shell input swipe 540 1382 540 614 450
+ 
+SWIPE scroll-up1
++ adb shell input swipe 540 1382 540 614 450
+ 
+SWIPE scroll-up2
++ adb shell input swipe 540 1382 540 614 450
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/04-scrolled.png
+ 
++ adb pull /sdcard/04-scrolled.png out/aicove-0.5.7/04-scrolled.png
+/sdcard/04-scrolled.png: 1 file pulled. 2.5 MB/s (219611 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/04-scrolled.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (12679 bytes in 0.043s)
+ 
+SWIPE scroll-down0
++ adb shell input swipe 540 614 540 1382 450
+ 
+SWIPE scroll-down1
++ adb shell input swipe 540 614 540 1382 450
+ 
+TAP bottom-input-fallback 540,1795
++ adb shell input tap 540 1795
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/07-keyboard.png
+ 
++ adb pull /sdcard/07-keyboard.png out/aicove-0.5.7/07-keyboard.png
+/sdcard/07-keyboard.png: 1 file pulled. 4.8 MB/s (219611 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/07-keyboard.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (12679 bytes in 0.043s)
+ 
++ adb shell input text hello
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/08-typed.png
+ 
++ adb pull /sdcard/08-typed.png out/aicove-0.5.7/08-typed.png
+/sdcard/08-typed.png: 1 file pulled. 1.6 MB/s (160928 bytes in 0.096s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/08-typed.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (30147 bytes in 0.084s)
+ 
++ adb shell input keyevent 4
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/09-before-nav.png
+ 
++ adb pull /sdcard/09-before-nav.png out/aicove-0.5.7/09-before-nav.png
+/sdcard/09-before-nav.png: 1 file pulled. 11.4 MB/s (528459 bytes in 0.044s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/09-before-nav.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9296 bytes in 0.083s)
+ 
+TAP nav-fallback0 108,1843
++ adb shell input tap 108 1843
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav0.png
+ 
++ adb pull /sdcard/10-nav0.png out/aicove-0.5.7/10-nav0.png
+/sdcard/10-nav0.png: 1 file pulled. 11.4 MB/s (528459 bytes in 0.044s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav0.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (9296 bytes in 0.043s)
+ 
+TAP nav-fallback1 324,1843
++ adb shell input tap 324 1843
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav1.png
+ 
++ adb pull /sdcard/10-nav1.png out/aicove-0.5.7/10-nav1.png
+/sdcard/10-nav1.png: 1 file pulled. 6.0 MB/s (528459 bytes in 0.084s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav1.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9296 bytes in 0.124s)
+ 
+TAP nav-fallback2 540,1843
++ adb shell input tap 540 1843
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav2.png
+ 
++ adb pull /sdcard/10-nav2.png out/aicove-0.5.7/10-nav2.png
+/sdcard/10-nav2.png: 1 file pulled. 11.2 MB/s (527729 bytes in 0.045s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav2.xml
+/sdcard/ui.xml: 1 file pulled. 0.2 MB/s (9296 bytes in 0.042s)
+ 
+TAP nav-fallback3 756,1843
++ adb shell input tap 756 1843
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav3.png
+ 
++ adb pull /sdcard/10-nav3.png out/aicove-0.5.7/10-nav3.png
+/sdcard/10-nav3.png: 1 file pulled. 4.3 MB/s (384613 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav3.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (6555 bytes in 0.085s)
+ 
+TAP nav-fallback4 972,1843
++ adb shell input tap 972 1843
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav4.png
+ 
++ adb pull /sdcard/10-nav4.png out/aicove-0.5.7/10-nav4.png
+/sdcard/10-nav4.png: 1 file pulled. 0.2 MB/s (20707 bytes in 0.086s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/10-nav4.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9296 bytes in 0.084s)
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/11-final.png
+ 
++ adb pull /sdcard/11-final.png out/aicove-0.5.7/11-final.png
+/sdcard/11-final.png: 1 file pulled. 5.9 MB/s (527729 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/aicove-0.5.7/11-final.xml
+/sdcard/ui.xml: 1 file pulled. 0.1 MB/s (9296 bytes in 0.083s)
+ 
++ adb shell killall -2 screenrecord
+ killall: screenrecord: No such process
+
++ adb pull /sdcard/rec.mp4 out/aicove-0.5.7/rec.mp4
+adb: error: failed to stat remote object '/sdcard/rec.mp4': No such file or directory
+ 
++ adb logcat -d -t 300
+flags=0]
+12-26 09:00:22.790   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+12-26 09:00:22.803   293  6816 I chatty  : uid=1041(audioserver) HwBinder:293_2 identical 1 line
+12-26 09:00:22.834   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+12-26 09:00:22.836  6832  6832 D AndroidRuntime: Shutting down VM
+12-26 09:00:22.851   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+12-26 09:00:24.159   293  6816 I chatty  : uid=1041(audioserver) HwBinder:293_2 identical 74 lines
+12-26 09:00:24.175   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+12-26 09:00:24.181  1330  1387 I PeriodicStatsRunner: PeriodicStatsRunner.call():180 call()
+12-26 09:00:24.181  1330  1387 I PeriodicStatsRunner: PeriodicStatsRunner.call():184 No submit PeriodicStats since input started.
+12-26 09:00:24.189  1418  6737 I GmscoreIpa: Starting mediastore instant index
+12-26 09:00:24.190   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+12-26 09:00:24.738   293  6816 I chatty  : uid=1041(audioserver) HwBinder:293_2 identical 30 lines
+12-26 09:00:24.754   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+12-26 09:00:24.757  1418  6737 I Vision  : Requesting optional module download of ocr.
+12-26 09:00:24.757  1418  6737 I Vision  : Checking for download completion for 251024 -- ocr
+12-26 09:00:24.769   293  6816 W android.hardware.audio.service.ranchu: TinyalsaSource::read:147 pcm_read was late delivering frames, inserting 15238 us of silence
+ 
+{"app": "aicove-0.5.7", "pkg": "com.example.aicove_flutter", "steps": ["tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "tap bottom-right-arrow 961,1776", "swipe scroll-up0", "swipe scroll-up1", "swipe scroll-up2", "swipe scroll-down0", "swipe scroll-down1", "tap bottom-input-fallback 540,1795", "tap nav-fallback0 108,1843", "tap nav-fallback1 324,1843", "tap nav-fallback2 540,1843", "tap nav-fallback3 756,1843", "tap nav-fallback4 972,1843"], "apk_bytes": 40178808, "install_rc": 0, "install_out": "Performing Streamed Install\nSuccess\n", "screen": [1080, 1920], "ok": true}
