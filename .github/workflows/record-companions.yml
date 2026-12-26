@@ -3,6 +3,8 @@ on:
   push:
     branches: [companion-recordings]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   record:
     runs-on: ubuntu-latest
@@ -35,7 +37,7 @@ jobs:
           APK_URL: ${{ matrix.url }}
         with:
           api-level: 35
-          target: google_apis
+          target: google_apis_playstore
           arch: x86_64
           profile: pixel_6
           ram-size: 4096M
@@ -43,7 +45,7 @@ jobs:
           disk-size: 8192M
           emulator-options: -no-snapshot-save -noaudio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none
           disable-animations: false
-          script: python3 scripts/record.py
+          script: mkdir -p out/${{ matrix.app }} && python3 scripts/record.py 2>&1 | tee out/${{ matrix.app }}/run.log; test -f out/${{ matrix.app }}/rec.mp4
       - name: Upload recording
         if: always()
         uses: actions/upload-artifact@v4
@@ -52,3 +54,16 @@ jobs:
           path: out/${{ matrix.app }}/
           if-no-files-found: warn
           retention-days: 7
+
+      - name: Push evidence to branch
+        if: always()
+        run: |
+          ls -lhR out/ || true
+          cat out/${{ matrix.app }}/status.json || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan evidence-${{ matrix.app }}-${{ github.run_number }}
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          git add -f out/
+          git commit -m "evidence ${{ matrix.app }} run ${{ github.run_number }}" || echo "nothing to commit"
+          git push -f origin evidence-${{ matrix.app }}-${{ github.run_number }} || true
