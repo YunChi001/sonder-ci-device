@@ -70,7 +70,7 @@ try:
     else: sh(f"monkey -p {PKG} -c android.intent.category.LAUNCHER 1")
     time.sleep(9); shot("01-launch")
     # onboarding: tap by visible text only
-    pats=[r"同意并进入",r"同意并继续",r"我已阅读并同意",r"同意",r"允许",r"开始使用",r"开始",r"继续",r"跳过",r"下一步",r"进入应用",r"进入",r"我知道了",r"完成",
+    pats=[r"我已阅读并同意",r"同意并进入",r"同意并继续",r"同意",r"允许",r"开始使用",r"开始",r"继续",r"跳过",r"下一步",r"进入应用",r"进入",r"我知道了",r"完成",
           r"Agree",r"Allow",r"Get started",r"Start",r"Continue",r"Skip",r"Next",r"Done",r"OK"]
     avoid=re.compile(r"不同意|登录|注册|API|Key|密钥|付费|购买|Login|Sign in|Sign up",re.I)
     tapped=set()
