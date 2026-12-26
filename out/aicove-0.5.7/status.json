@@ -1,0 +1,10 @@
+{
+  "app": "aicove-0.5.7",
+  "pkg": "com.example.aicove_flutter",
+  "steps": [],
+  "apk_bytes": 40178808,
+  "install_rc": 1,
+  "install_out": "Performing Streamed Install\nerror: more than one device/emulator\nerror: more than one device/emulator\nadb: connect error for write: more than one device/emulator\n",
+  "ok": false,
+  "error": "RuntimeError('install failed')"
+}
