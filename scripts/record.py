@@ -87,6 +87,9 @@ try:
             if hit: break
         if not hit:
             tap(int(W*0.89),int(H*0.925),"bottom-right-arrow"); shot(f"02-onboard{i+1}"); continue
+        if "All files" in hit[1] or "manage all files" in hit[1]:
+            tap(hit[0]["x"],hit[0]["y"],f"onboard:{hit[1]}"); shot(f"02-onboard{i+1}")
+            sh("input keyevent 4"); time.sleep(2); shot(f"02-back{i+1}"); continue
         if hit[1] not in ("Next","下一步","Continue","继续"): tapped.add(hit[1])
         tx=max(60,hit[0]["x1"]-120) if "我已阅读" in hit[1] else hit[0]["x"]
         tap(tx,hit[0]["y"],f"onboard:{hit[1]}")
