@@ -8,7 +8,7 @@ permissions:
 jobs:
   record:
     runs-on: ubuntu-22.04
-    timeout-minutes: 35
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
@@ -16,29 +16,42 @@ jobs:
           - app: aicove-0.5.7
             pkg: com.example.aicove_flutter
             url: https://github.com/kuobibulaien/AIcove/releases/download/v0.5.7/AIcove-0.5.7-android.apk
+          - app: lumenflow-4.1.0
+            pkg: me.huanmeng.lumenflow
+            url: https://github.com/HuanMeng-official/LumenFlow/releases/download/4.1.0/app-arm64-v8a-release.apk
+          - app: emyth-1.1.3
+            pkg: dev.emyth.app.lock
+            url: https://github.com/Xiaoyun0629/emyth/releases/download/latest/Emyth-1.1.3-lock.apk
     steps:
       - uses: actions/checkout@v4
-      - name: Enable KVM
+      - name: Start docker-android emulator
         run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules
-          sudo udevadm trigger --name-match=kvm
-          ls -l /dev/kvm; sudo chmod 666 /dev/kvm; ls -l /dev/kvm
+          ls -l /dev/kvm; sudo chmod 666 /dev/kvm
+          docker pull budtmo/docker-android:emulator_14.0
+          docker run -d --name android --device /dev/kvm -p 5555:5555 \
+            -e EMULATOR_DEVICE="Samsung Galaxy S10" -e WEB_VNC=false \
+            budtmo/docker-android:emulator_14.0
+          for i in $(seq 1 60); do
+            BOOT=$(docker exec android adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            echo "boot check $i: $BOOT"
+            if [ "$BOOT" = "1" ]; then break; fi
+            sleep 10
+          done
+          docker exec android adb shell getprop sys.boot_completed
+          docker exec android adb shell getprop ro.product.cpu.abilist
+          docker exec android adb shell wm size
       - name: Record ${{ matrix.app }}
-        uses: reactivecircus/android-emulator-runner@v2
         env:
           APP_NAME: ${{ matrix.app }}
           PKG: ${{ matrix.pkg }}
           APK_URL: ${{ matrix.url }}
-        with:
-          api-level: 34
-          target: google_apis_playstore
-          arch: x86_64
-          profile: pixel_5
-          emulator-options: -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
-          emulator-boot-timeout: 900
-          disable-animations: true
-          script: mkdir -p out/${{ matrix.app }} && python3 scripts/record.py 2>&1 | tee out/${{ matrix.app }}/run.log; test -f out/${{ matrix.app }}/rec.mp4
+        run: |
+          which adb || (sudo apt-get update -qq && sudo apt-get install -y -qq adb)
+          adb connect localhost:5555
+          adb devices
+          mkdir -p out/${{ matrix.app }}
+          python3 scripts/record.py 2>&1 | tee out/${{ matrix.app }}/run.log
+          test -f out/${{ matrix.app }}/rec.mp4
       - name: Upload recording
         if: always()
         uses: actions/upload-artifact@v4
@@ -47,7 +60,6 @@ jobs:
           path: out/${{ matrix.app }}/
           if-no-files-found: warn
           retention-days: 7
-
       - name: Push evidence to branch
         if: always()
         run: |
