@@ -15,11 +15,12 @@ jobs:
         include:
           - app: aicove-0.5.7
             device: Nexus 5
-            image: emulator_11.0
+            image: emulator_12.0
             pkg: com.example.aicove_flutter
             url: https://github.com/kuobibulaien/AIcove/releases/download/v0.5.7/AIcove-0.5.7-android.apk
           - app: lumenflow-4.1.0
-            image: emulator_11.0
+            device: Nexus 5
+            image: emulator_12.0
             pkg: me.huanmeng.lumenflow
             url: https://github.com/HuanMeng-official/LumenFlow/releases/download/4.1.0/app-x86_64-release.apk
           - app: emyth-1.1.3
