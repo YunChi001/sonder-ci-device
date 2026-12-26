@@ -1,0 +1,33 @@
+{
+  "app": "emyth-1.1.3",
+  "pkg": "dev.emyth.app.lock",
+  "steps": [
+    "tap onboard:我已阅读并同意以上全部内容 824,2640",
+    "tap onboard:我已阅读并同意以上全部内容 824,2640",
+    "tap onboard:我已阅读并同意以上全部内容 824,2640",
+    "tap onboard:我已阅读并同意以上全部内容 824,2640",
+    "tap onboard:我已阅读并同意以上全部内容 824,2640",
+    "swipe scroll-up0",
+    "swipe scroll-up1",
+    "swipe scroll-up2",
+    "swipe scroll-down0",
+    "swipe scroll-down1",
+    "tap bottom-input-fallback 720,2842",
+    "tap nav0:Google app 188,2746",
+    "swipe nav0-scroll",
+    "tap nav1:Search 720,2746",
+    "swipe nav1-scroll",
+    "tap nav2:Voice search 1060,2746",
+    "swipe nav2-scroll",
+    "tap nav3:Google Lens 1252,2746",
+    "swipe nav3-scroll"
+  ],
+  "apk_bytes": 85340044,
+  "install_rc": 0,
+  "install_out": "Performing Streamed Install\nSuccess\n",
+  "screen": [
+    1440,
+    3040
+  ],
+  "ok": true
+}
