@@ -1,0 +1,287 @@
++ curl -L --fail -o app.apk https://github.com/Xiaoyun0629/emyth/releases/download/latest/Emyth-1.1.3-lock.apk
+   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+  0 81.3M    0  512k    0     0  1925k      0  0:00:43 --:--:--  0:00:43 1925k
+100 81.3M  100 81.3M    0     0  64.7M      0  0:00:01  0:00:01 --:--:-- 81.7M
+
++ adb install -r -g app.apk
+Performing Streamed Install
+Success
+ 
++ adb shell wm size
+Physical size: 1440x3040
+ 
++ adb shell pm grant dev.emyth.app.lock android.permission.POST_NOTIFICATIONS
+ 
++ adb shell pm grant dev.emyth.app.lock android.permission.RECORD_AUDIO
+ 
++ adb shell pm grant dev.emyth.app.lock android.permission.CAMERA
+ 
++ adb shell cmd package resolve-activity --brief dev.emyth.app.lock
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+dev.emyth.app.lock/dev.emyth.app.RouteActivity
+ 
++ adb shell am start -n dev.emyth.app.lock/dev.emyth.app.RouteActivity
+Starting: Intent { cmp=dev.emyth.app.lock/dev.emyth.app.RouteActivity }
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/01-launch.png
+ 
++ adb pull /sdcard/01-launch.png out/emyth-1.1.3/01-launch.png
+/sdcard/01-launch.png: 1 file pulled. 10.3 MB/s (522247 bytes in 0.048s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/01-launch.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (12798 bytes in 0.042s)
+ 
+TAP onboard:我已阅读并同意以上全部内容 824,2640
++ adb shell input tap 824 2640
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard1.png
+ 
++ adb pull /sdcard/02-onboard1.png out/emyth-1.1.3/02-onboard1.png
+/sdcard/02-onboard1.png: 1 file pulled. 5.7 MB/s (522247 bytes in 0.088s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/02-onboard1.xml
+/sdcard/ui.xml: 1 file pulled. 12.6 MB/s (12798 bytes in 0.001s)
+ 
+TAP onboard:同意并进入 1060,2880
++ adb shell input tap 1060 2880
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/02-onboard2.png
+ 
++ adb pull /sdcard/02-onboard2.png out/emyth-1.1.3/02-onboard2.png
+/sdcard/02-onboard2.png: 1 file pulled. 10.5 MB/s (522247 bytes in 0.048s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/02-onboard2.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (12798 bytes in 0.043s)
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/03-home.png
+ 
++ adb pull /sdcard/03-home.png out/emyth-1.1.3/03-home.png
+/sdcard/03-home.png: 1 file pulled. 5.9 MB/s (522247 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/03-home.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (12798 bytes in 0.042s)
+ 
+SWIPE scroll-up0
++ adb shell input swipe 720 2188 720 972 450
+ 
+SWIPE scroll-up1
++ adb shell input swipe 720 2188 720 972 450
+ 
+SWIPE scroll-up2
++ adb shell input swipe 720 2188 720 972 450
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/04-scrolled.png
+ 
++ adb pull /sdcard/04-scrolled.png out/emyth-1.1.3/04-scrolled.png
+/sdcard/04-scrolled.png: 1 file pulled. 5.8 MB/s (516817 bytes in 0.085s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/04-scrolled.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (12798 bytes in 0.042s)
+ 
+SWIPE scroll-down0
++ adb shell input swipe 720 972 720 2188 450
+ 
+SWIPE scroll-down1
++ adb shell input swipe 720 972 720 2188 450
+ 
+TAP bottom-input-fallback 720,2842
++ adb shell input tap 720 2842
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/07-keyboard.png
+ 
++ adb pull /sdcard/07-keyboard.png out/emyth-1.1.3/07-keyboard.png
+/sdcard/07-keyboard.png: 1 file pulled. 136.7 MB/s (521570 bytes in 0.004s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/07-keyboard.xml
+/sdcard/ui.xml: 1 file pulled. 12.4 MB/s (12798 bytes in 0.001s)
+ 
++ adb shell input text hello
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/08-typed.png
+ 
++ adb pull /sdcard/08-typed.png out/emyth-1.1.3/08-typed.png
+/sdcard/08-typed.png: 1 file pulled. 11.0 MB/s (521841 bytes in 0.045s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/08-typed.xml
+/sdcard/ui.xml: 1 file pulled. 12.0 MB/s (12797 bytes in 0.001s)
+ 
++ adb shell input keyevent 4
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/09-before-nav.png
+ 
++ adb pull /sdcard/09-before-nav.png out/emyth-1.1.3/09-before-nav.png
+/sdcard/09-before-nav.png: 1 file pulled. 13.8 MB/s (1996441 bytes in 0.138s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/09-before-nav.xml
+/sdcard/ui.xml: 1 file pulled. 0.3 MB/s (11932 bytes in 0.042s)
+ 
+TAP nav0:Google app 188,2746
++ adb shell input tap 188 2746
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav0.png
+ 
++ adb pull /sdcard/10-nav0.png out/emyth-1.1.3/10-nav0.png
+/sdcard/10-nav0.png: 1 file pulled. 2.5 MB/s (113037 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/10-nav0.xml
+/sdcard/ui.xml: 1 file pulled. 22.3 MB/s (23543 bytes in 0.001s)
+ 
+SWIPE nav0-scroll
++ adb shell input swipe 720 2128 720 1216 400
+ 
+TAP nav1:Search 720,2746
++ adb shell input tap 720 2746
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav1.png
+ 
++ adb pull /sdcard/10-nav1.png out/emyth-1.1.3/10-nav1.png
+/sdcard/10-nav1.png: 1 file pulled. 1.2 MB/s (106310 bytes in 0.083s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/10-nav1.xml
+/sdcard/ui.xml: 1 file pulled. 0.5 MB/s (23544 bytes in 0.043s)
+ 
+SWIPE nav1-scroll
++ adb shell input swipe 720 2128 720 1216 400
+ 
+TAP nav2:Voice search 1060,2746
++ adb shell input tap 1060 2746
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav2.png
+ 
++ adb pull /sdcard/10-nav2.png out/emyth-1.1.3/10-nav2.png
+/sdcard/10-nav2.png: 1 file pulled. 60.3 MB/s (106310 bytes in 0.002s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/10-nav2.xml
+/sdcard/ui.xml: 1 file pulled. 0.5 MB/s (23544 bytes in 0.042s)
+ 
+SWIPE nav2-scroll
++ adb shell input swipe 720 2128 720 1216 400
+ 
+TAP nav3:Google Lens 1252,2746
++ adb shell input tap 1252 2746
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/10-nav3.png
+ 
++ adb pull /sdcard/10-nav3.png out/emyth-1.1.3/10-nav3.png
+/sdcard/10-nav3.png: 1 file pulled. 2.4 MB/s (106310 bytes in 0.043s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/10-nav3.xml
+/sdcard/ui.xml: 1 file pulled. 0.5 MB/s (23544 bytes in 0.042s)
+ 
+SWIPE nav3-scroll
++ adb shell input swipe 720 2128 720 1216 400
+ 
++ adb connect localhost:5555
+already connected to localhost:5555
+ 
++ adb shell screencap -p /sdcard/11-final.png
+ 
++ adb pull /sdcard/11-final.png out/emyth-1.1.3/11-final.png
+/sdcard/11-final.png: 1 file pulled. 61.6 MB/s (105675 bytes in 0.002s)
+ 
++ adb shell uiautomator dump /sdcard/ui.xml
+UI hierchary dumped to: /sdcard/ui.xml
+ 
++ adb pull /sdcard/ui.xml out/emyth-1.1.3/11-final.xml
+/sdcard/ui.xml: 1 file pulled. 0.5 MB/s (23544 bytes in 0.042s)
+ 
++ adb shell killall -2 screenrecord
+ 
++ adb pull /sdcard/rec.mp4 out/emyth-1.1.3/rec.mp4
+/sdcard/rec.mp4: 1 file pulled. 22.4 MB/s (2233062 bytes in 0.095s)
+ 
++ adb logcat -d -t 300
+:41:04.705  1599  2412 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:41:04.713   525   546 I ActivityManager: Broadcast completed: result=0
+12-26 08:41:04.718  5045  5045 D ScreenRecord: success
+12-26 08:41:04.725  5045  5045 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 08:41:04.730  5045  5045 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 08:41:04.731   483   889 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7a81ba227378 cached: 0/0M, 0/0% in use; allocs: 195, 98% recycled; transfers: 195, 97% unfetched
+12-26 08:41:04.740  1599  2412 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-26 08:41:05.048     0     0 I binder_alloc: 5045: binder_alloc_buf, no vma
+12-26 08:41:05.049     0     0 I binder  : cannot allocate buffer: vma cleared, target dead or dying
+12-26 08:41:05.049     0     0 I binder  : 400:400 transaction call to 5045:0 failed 675344/29189/-3, size 96-0 line 3406
+12-26 08:41:04.748   400   400 E IPCThreadState: Binder transaction failure: 675344/29189/-3
+12-26 08:41:04.758  5350  6367 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+12-26 08:41:04.761  5350  6366 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+12-26 08:41:05.957   525  2068 D WifiNl80211Manager: Scan result ready event
+12-26 08:41:05.958   525  2068 D WifiNative: Scan result ready event
+ 
+{"app": "emyth-1.1.3", "pkg": "dev.emyth.app.lock", "steps": ["tap onboard:我已阅读并同意以上全部内容 824,2640", "tap onboard:同意并进入 1060,2880", "swipe scroll-up0", "swipe scroll-up1", "swipe scroll-up2", "swipe scroll-down0", "swipe scroll-down1", "tap bottom-input-fallback 720,2842", "tap nav0:Google app 188,2746", "swipe nav0-scroll", "tap nav1:Search 720,2746", "swipe nav1-scroll", "tap nav2:Voice search 1060,2746", "swipe nav2-scroll", "tap nav3:Google Lens 1252,2746", "swipe nav3-scroll"], "apk_bytes": 85340044, "install_rc": 0, "install_out": "Performing Streamed Install\nSuccess\n", "screen": [1440, 3040], "ok": true}
