@@ -1,0 +1,115 @@
+name: record-lumenflow-pilot
+on:
+  push:
+    branches: [lumenflow-pilot-20261229]
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 50
+    steps:
+      - name: Checkout LumenFlow source
+        uses: actions/checkout@v4
+        with:
+          repository: HuanMeng-official/LumenFlow
+          path: lumenflow
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Build x86_64 APK
+        working-directory: lumenflow
+        run: |
+          flutter --version
+          flutter pub get
+          flutter build apk --release --target-platform android-x64
+          ls -lh build/app/outputs/flutter-apk/
+          cp build/app/outputs/flutter-apk/app-release.apk $GITHUB_WORKSPACE/lumenflow-x64.apk
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+      - name: Record on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disk-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none
+          disable-animations: false
+          script: |
+            mkdir -p out
+            adb shell getprop ro.product.cpu.abilist | tee out/abilist.txt
+            adb install -r lumenflow-x64.apk 2>&1 | tee out/install.log
+            adb shell screenrecord --time-limit 110 /sdcard/rec.mp4 &
+            sleep 2
+            adb shell monkey -p me.huanmeng.lumenflow -c android.intent.category.LAUNCHER 1
+            sleep 12
+            adb exec-out screencap -p > out/01-launch.png
+            adb shell input swipe 540 1800 540 700 600
+            sleep 3
+            adb exec-out screencap -p > out/02-scroll.png
+            adb shell input tap 540 1200
+            sleep 3
+            adb exec-out screencap -p > out/03-tap.png
+            adb shell input swipe 900 1200 200 1200 500
+            sleep 3
+            adb exec-out screencap -p > out/04-swipe.png
+            adb shell input keyevent 4
+            sleep 3
+            adb exec-out screencap -p > out/05-back.png
+            adb shell input swipe 540 700 540 1800 600
+            sleep 5
+            adb exec-out screencap -p > out/06-final.png
+            adb shell pidof me.huanmeng.lumenflow > out/pid.txt || echo "app not running" > out/pid.txt
+            adb shell pkill -2 screenrecord || true
+            sleep 4
+            adb pull /sdcard/rec.mp4 out/rec.mp4
+            ls -lh out/
+      - name: Black frame check
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 out/rec.mp4 | tee out/probe.txt
+          ffmpeg -i out/rec.mp4 -vf "blackdetect=d=2:pix_th=0.10" -an -f null - 2>&1 | grep -E "black_start|Duration" | tee out/blackdetect.txt || true
+          ffmpeg -y -v error -ss 15 -i out/rec.mp4 -frames:v 1 out/frame-15s.png
+          ffmpeg -y -v error -ss 30 -i out/rec.mp4 -frames:v 1 out/frame-30s.png
+          python3 - <<'PY'
+          import subprocess, re
+          txt = open('out/blackdetect.txt').read()
+          dur = float(re.search(r'Duration: (\d+):(\d+):([\d.]+)', txt).groups()[2]) if 'Duration' in txt else 0
+          blacks = re.findall(r'black_duration:([\d.]+)', txt)
+          total_black = sum(float(b) for b in blacks)
+          print(f'black_total={total_black:.1f}s')
+          open('out/verdict.txt','w').write(f'black_total={total_black:.1f}s\n')
+          if total_black > 20:
+              raise SystemExit('FAIL: mostly black recording')
+          print('PASS: not mostly black')
+          PY
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lumenflow-pilot-recording
+          path: out/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Push evidence branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan evidence-lumenflow-pilot-${{ github.run_number }}
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          mkdir -p out && echo ok > out/placeholder.txt && git add -f out/
+          git commit -m "evidence lumenflow pilot run ${{ github.run_number }}" || echo "nothing to commit"
+          git push -f origin evidence-lumenflow-pilot-${{ github.run_number }} || true
