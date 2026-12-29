@@ -1,0 +1,2 @@
+  Duration: 00:00:48.68, start: 0.000000, bitrate: 447 kb/s
+[blackdetect @ 0x55e29fdb2bc0] black_start:40.6174 black_end:43.0844 black_duration:2.46704
