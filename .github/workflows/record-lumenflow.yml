@@ -57,16 +57,19 @@ jobs:
           script: |
             mkdir -p out
             adb shell getprop ro.product.cpu.abilist | tee out/abilist.txt
-            adb install -r lumenflow-x64.apk 2>&1 | tee out/install.log
+            adb install -g -r lumenflow-x64.apk 2>&1 | tee out/install.log
+            adb shell pm grant me.huanmeng.lumenflow android.permission.POST_NOTIFICATIONS || true
             adb shell screenrecord --time-limit 110 /sdcard/rec.mp4 &
             sleep 2
             adb shell monkey -p me.huanmeng.lumenflow -c android.intent.category.LAUNCHER 1
             sleep 12
+            adb shell input tap 540 1470
+            sleep 2
             adb exec-out screencap -p > out/01-launch.png
             adb shell input swipe 540 1800 540 700 600
             sleep 3
             adb exec-out screencap -p > out/02-scroll.png
-            adb shell input tap 540 1200
+            adb shell input tap 540 2250
             sleep 3
             adb exec-out screencap -p > out/03-tap.png
             adb shell input swipe 900 1200 200 1200 500
