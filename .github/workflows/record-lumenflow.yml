@@ -35,9 +35,9 @@ jobs:
           yes | $SDKM --install "platforms;android-37" "build-tools;37.0.0" 2>&1 | tail -5 || true
           ls $ANDROID_HOME/platforms/ || true
           flutter pub get 2>&1 | tee $GITHUB_WORKSPACE/out/pubget.log
-          flutter build apk --release --target-platform android-x64 -v 2>&1 | tee $GITHUB_WORKSPACE/out/build.log | tail -40
+          flutter build apk --debug --target-platform android-x64 -v 2>&1 | tee $GITHUB_WORKSPACE/out/build.log | tail -40
           ls -lh build/app/outputs/flutter-apk/
-          cp build/app/outputs/flutter-apk/app-release.apk $GITHUB_WORKSPACE/lumenflow-x64.apk
+          cp build/app/outputs/flutter-apk/app-debug.apk $GITHUB_WORKSPACE/lumenflow-x64.apk
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
