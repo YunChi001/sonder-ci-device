@@ -61,8 +61,11 @@ jobs:
             adb shell pm grant me.huanmeng.lumenflow android.permission.POST_NOTIFICATIONS || true
             adb shell screenrecord --time-limit 110 /sdcard/rec.mp4 &
             sleep 2
+            adb shell pm disable-user --user 0 com.google.android.apps.nexuslauncher || true
             adb shell monkey -p me.huanmeng.lumenflow -c android.intent.category.LAUNCHER 1
             sleep 12
+            adb shell input tap 300 1365
+            sleep 2
             adb shell input tap 540 1470
             sleep 2
             adb exec-out screencap -p > out/01-launch.png
