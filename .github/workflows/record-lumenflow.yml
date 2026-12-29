@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-22.04
     timeout-minutes: 50
     steps:
+      - name: Checkout CI repo
+        uses: actions/checkout@v4
       - name: Checkout LumenFlow source
         uses: actions/checkout@v4
         with:
@@ -26,9 +28,14 @@ jobs:
       - name: Build x86_64 APK
         working-directory: lumenflow
         run: |
+          mkdir -p $GITHUB_WORKSPACE/out
           flutter --version
-          flutter pub get
-          flutter build apk --release --target-platform android-x64
+          yes | flutter doctor --android-licenses || true
+          SDKM=$(find $ANDROID_HOME/cmdline-tools -name sdkmanager | head -1); echo $SDKM
+          yes | $SDKM --install "platforms;android-37" "build-tools;37.0.0" 2>&1 | tail -5 || true
+          ls $ANDROID_HOME/platforms/ || true
+          flutter pub get 2>&1 | tee $GITHUB_WORKSPACE/out/pubget.log
+          flutter build apk --release --target-platform android-x64 -v 2>&1 | tee $GITHUB_WORKSPACE/out/build.log | tail -40
           ls -lh build/app/outputs/flutter-apk/
           cp build/app/outputs/flutter-apk/app-release.apk $GITHUB_WORKSPACE/lumenflow-x64.apk
       - name: Enable KVM
