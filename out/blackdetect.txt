@@ -1,0 +1,1 @@
+  Duration: 00:00:15.42, start: 0.000000, bitrate: 1560 kb/s
